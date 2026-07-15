@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsComision" targetNamespace="http://tempuri.org/dsComision.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsComision.xsd" xmlns:mstns="http://tempuri.org/dsComision.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsComision" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dsComision">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="nombre" type="xs:string" minOccurs="0" />
+							<xs:element name="cantI" type="xs:int" minOccurs="0" />
+							<xs:element name="internacional" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantN" type="xs:int" minOccurs="0" />
+							<xs:element name="nacional" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantT" type="xs:int" minOccurs="0" />
+							<xs:element name="terrestre" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantO" type="xs:int" minOccurs="0" />
+							<xs:element name="Otros" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantIR" type="xs:int" minOccurs="0" />
+							<xs:element name="internacionalR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantNR" type="xs:int" minOccurs="0" />
+							<xs:element name="nacionalR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantTR" type="xs:int" minOccurs="0" />
+							<xs:element name="terrestreR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cantOR" type="xs:int" minOccurs="0" />
+							<xs:element name="OtrosR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="valor" type="xs:decimal" minOccurs="0" />
+							<xs:element name="desde" type="xs:string" minOccurs="0" />
+							<xs:element name="hasta" type="xs:string" minOccurs="0" />
+							<xs:element name="Tipo" type="xs:string" minOccurs="0" />
+							<xs:element name="Agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="moneda" type="xs:int" minOccurs="0" />
+							<xs:element name="ciudad" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

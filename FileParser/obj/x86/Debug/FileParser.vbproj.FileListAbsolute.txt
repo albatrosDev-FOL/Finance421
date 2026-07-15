@@ -1,0 +1,149 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\FileParser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\FileParser.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\FileParser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\FileParser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FileParser\obj\x86\Debug\FileParser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\FileParser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\FileParser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FileParser\obj\x86\Debug\FileParser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\FileParser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\FileParser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FileParser\obj\x86\Debug\FileParser.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\FileParser.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\FileParser.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.dll
+F:\Repositorio\Finance\IntegraProyect\FileParser\obj\x86\Debug\FileParser.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\FileParser.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\FileParser.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\TreasuryAccounts.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\TreasuryAccounts.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\FileParser\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.FixedWith.resources
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.Frm_FileConfiguration.resources
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.Progress_.resources
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.vbproj.Up2Date
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.dll
+F:\financesdocsupport\Finances42\FileParser\obj\x86\Debug\FileParser.pdb

@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dtsReadInvoiceDetail" targetNamespace="http://tempuri.org/dtsReadInvoiceDetail.xsd"
+	elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/dtsReadInvoiceDetail.xsd"
+	xmlns:mstns="http://tempuri.org/dtsReadInvoiceDetail.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dtsReadInvoiceDetail" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="ReadInvoiceDetail">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Indicator" type="xs:string" />
+							<xs:element name="DocumentNumber" type="xs:string" />
+							<xs:element name="DocumentDate" type="xs:dateTime" />
+							<xs:element name="TRM" type="xs:decimal" minOccurs="0" />
+							<xs:element name="CoinIATACode" type="xs:string" />
+							<xs:element name="SaleDate" type="xs:dateTime" />
+							<xs:element name="SaleNumber" type="xs:string" />
+							<xs:element name="invoiceId" type="xs:int" />
+							<xs:element name="invoiceNumber" type="xs:string" />
+							<xs:element name="serviceOrder" type="xs:string" minOccurs="0" />
+							<xs:element name="ExpirationDate" type="xs:dateTime" />
+							<xs:element name="DocStateId" type="xs:int" />
+							<xs:element name="InvoiceDocStateId" type="xs:int" />
+							<xs:element name="InvoiceDate" type="xs:dateTime" />
+							<xs:element name="BalanceValue" type="xs:decimal" minOccurs="0" />
+							<xs:element name="SalesTypeId" type="xs:int" minOccurs="0" />
+							<xs:element name="SalesTypeName" type="xs:string" minOccurs="0" />
+							<xs:element name="CusThirdPartyId" type="xs:int" />
+							<xs:element name="CusName" type="xs:string" minOccurs="0" />
+							<xs:element name="CusDocumentNumber" type="xs:string" />
+							<xs:element name="CusPhoneNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="CusAddress" type="xs:string" minOccurs="0" />
+							<xs:element name="CustomerGroupId" type="xs:int" minOccurs="0" />
+							<xs:element name="CustomerGroupName" type="xs:string" minOccurs="0" />
+							<xs:element name="CustomerReasonCodeId" type="xs:int" minOccurs="0" />
+							<xs:element name="CustomerReasonCodeName" type="xs:string" minOccurs="0" />
+							<xs:element name="CustomerEmployeeId" type="xs:string" minOccurs="0" />
+							<xs:element name="CustomerEmployeeName" type="xs:string" minOccurs="0" />
+							<xs:element name="TravelAgyBranchId" type="xs:int" minOccurs="0" />
+							<xs:element name="TravelAgyBranchName" type="xs:string" />
+							<xs:element name="CityBranchIATA" type="xs:string" minOccurs="0" />
+							<xs:element name="CityBranchName" type="xs:string" />
+							<xs:element name="BranchIataCode" type="xs:string" minOccurs="0" />
+							<xs:element name="AgencyId" type="xs:int" />
+							<xs:element name="AgencyName" type="xs:string" minOccurs="0" />
+							<xs:element name="EmpSalesManId" type="xs:int" minOccurs="0" />
+							<xs:element name="SalesName" type="xs:string" minOccurs="0" />
+							<xs:element name="EmpAgentId" type="xs:int" minOccurs="0" />
+							<xs:element name="AgentName" type="xs:string" minOccurs="0" />
+							<xs:element name="FileDetailId" type="xs:int" />
+							<xs:element name="ProductStateId" type="xs:int" />
+							<xs:element name="Fare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="FareWithTaxes" type="xs:decimal" minOccurs="0" />
+							<xs:element name="AmadeusValidationValue" type="xs:string" minOccurs="0" />
+							<xs:element name="Pax" type="xs:string" minOccurs="0" />
+							<xs:element name="PaxType" type="xs:string" minOccurs="0" />
+							<xs:element name="TourCode" type="xs:string" minOccurs="0" />
+							<xs:element name="ReferenceDate" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="ReferenceValue" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TicketIATACode" type="xs:int" minOccurs="0" />
+							<xs:element name="DestinationId" type="xs:int" minOccurs="0" />
+							<xs:element name="DestinationName" type="xs:string" minOccurs="0" />
+							<xs:element name="supThirdPartyId" type="xs:int" />
+							<xs:element name="supName" type="xs:string" minOccurs="0" />
+							<xs:element name="supDocumentNumber" type="xs:string" />
+							<xs:element name="supAmadeusIATACode" type="xs:string" minOccurs="0" />
+							<xs:element name="supAcronym" type="xs:string" minOccurs="0" />
+							<xs:element name="subProductId" type="xs:int" />
+							<xs:element name="subProductName" type="xs:string" minOccurs="0" />
+							<xs:element name="SubProductTypeid" type="xs:int" minOccurs="0" />
+							<xs:element name="subProductTypeName" type="xs:string" minOccurs="0" />
+							<xs:element name="ProductId" type="xs:int" minOccurs="0" />
+							<xs:element name="ProductName" type="xs:string" minOccurs="0" />
+							<xs:element name="ProductTypeId" type="xs:int" minOccurs="0" />
+							<xs:element name="ProdyctTypeName" type="xs:string" minOccurs="0" />
+							<xs:element name="Itinerary" type="xs:string" minOccurs="0" />
+							<xs:element name="DepartureDate" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="Class" type="xs:string" minOccurs="0" />
+							<xs:element name="SegmentNumber" type="xs:int" minOccurs="0" />
+							<xs:element name="CCostCenterId" type="xs:int" minOccurs="0" />
+							<xs:element name="CostCenter" type="xs:string" minOccurs="0" />
+							<xs:element name="costCenterName" type="xs:string" minOccurs="0" />
+							<xs:element name="CostCenterAddress" type="xs:string" minOccurs="0" />
+							<xs:element name="CostCenterPhone" type="xs:string" minOccurs="0" />
+							<xs:element name="PagoCredito" type="xs:decimal" />
+							<xs:element name="PagoEfectivoCheque" type="xs:decimal" />
+							<xs:element name="PagoCreditoAgencia" type="xs:decimal" />
+							<xs:element name="AdultsNumber" type="xs:int" minOccurs="0" />
+							<xs:element name="ChildrenNumber" type="xs:int" minOccurs="0" />
+							<xs:element name="Localizador" type="xs:string" minOccurs="0" />
+							<xs:element name="PlanSupName" type="xs:string" minOccurs="0" />
+							<xs:element name="IvaValue" type="xs:decimal" />
+							<xs:element name="IvaPercentage" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TasaTaxes" type="xs:decimal" />
+							<xs:element name="GasTaxes" type="xs:decimal" />
+							<xs:element name="OtherTaxes" type="xs:decimal" />
+							<xs:element name="agyCommissionVal" type="xs:decimal" />
+							<xs:element name="agyComission" type="xs:decimal" />
+							<xs:element name="LastRC" type="xs:int" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

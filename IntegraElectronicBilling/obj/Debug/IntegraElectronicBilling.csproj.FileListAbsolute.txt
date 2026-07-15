@@ -1,0 +1,221 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraElectronicBilling.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraServices.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraUtil.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\BasicTables.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraExecDAL.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraServices.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraUtil.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\WebServiceSupplierEB.dll.config
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Newtonsoft.Json.xml
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\BasicTables.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\bin\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\obj\Debug\IntegraE.AFE6DC63.Up2Date
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.dll
+F:\financesdocsupport\Finances42\IntegraElectronicBilling\obj\Debug\IntegraElectronicBilling.pdb

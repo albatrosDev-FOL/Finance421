@@ -1,0 +1,14 @@
+CREATE PROCEDURE [dbo].[AD_ListInvoiceID]
+AS
+BEGIN 
+
+SELECT  distinct   TOP (5)  ITP.InvoiceID,
+GDS.ID AS GDSFILEID
+FROM InvoiceToPDF ITP WITH(NOLOCK)
+INNER JOIN dbo.InvoiceDetails ID ON ID.InvoiceId=ITP.InvoiceID
+INNER JOIN dbo.FileDetails FD ON FD.ID=ID.FileDetailId
+INNER JOIN [FILE] F ON F.ID=FD.FileId
+INNER JOIN dbo.GDSFile GDS ON GDS.FileID=F.ID  
+WHERE ITP.StateID=0
+
+END

@@ -1,0 +1,5 @@
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\Debug\AnalisisOfPortfolio.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\Debug\AnalisisOfPortfolio.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache

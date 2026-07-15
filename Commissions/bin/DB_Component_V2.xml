@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+DB_Component_V2
+</name>
+</assembly>
+<members>
+<member name="M:DB_Component_V2.DataBaseCompV2.clsDbOperation.ExecuteSP_Tx_Result(Microsoft.VisualBasic.Collection@,System.Boolean)">
+ <summary>
+ Ejejcuta una operacion desde una transaccion, teniendo en cuenta el tipo de resultado a retornar [EB] - Cjaramillo 26/12/2018
+ </summary>
+ <param name="Parameters"></param>
+ <param name="bAutoRollBack"></param>
+ <returns></returns>
+</member>
+</members>
+</doc>

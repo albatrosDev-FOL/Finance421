@@ -1,0 +1,2 @@
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\Debug\ConsiBSP.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache

@@ -1,0 +1,764 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\FlashControlV71.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\stdole.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\stdole.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\INTEGRA\Integra\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\stdole.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+F:\Repositorio\Finance\IntegraProyect\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AnalisisOfPortfolio.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Users.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AppUpdater.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Treasury.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Coins.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Accounts.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Customer.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Employees.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Cities.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Concepts.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Interop.s1aPNR.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Interop.k1aHostToolKit.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Remotion.Data.Linq.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\BackOffice.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Integra_Report.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Users.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\TreasuryAccounts.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\clsStatistics.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Treasury.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\PUser.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\PUser.dll.config
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Billing.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Billing.dll.config
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Coins.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\TravelAgencies.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\BasicTables.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CountableCompanies.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraExceptions.xml
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Accounts.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Customer.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Suppliers.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Employees.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\ThirdParties.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AlternatingCodes.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\DatosUniviajes.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Cities.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AmadeusApi.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\LinqToExcel.xml
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\CountableMovement.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Concepts.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\AccountingDocuments.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraElectronicBilling.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraUtil.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraServices.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\WebServiceSupplierEB.dll.config
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\bin\x86\Debug\Newtonsoft.Json.xml
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.AnalisisOfPortfolio.FrmRptAnalisisOfPortfolio.resources
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.Resources.resources
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\Analisis.A72BCA03.Up2Date
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.dll
+F:\financesdocsupport\Finances42\AnalisisOfPortfolio\obj\x86\Debug\AnalisisOfPortfolio.pdb

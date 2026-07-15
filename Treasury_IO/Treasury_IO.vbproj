@@ -1,0 +1,742 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{9EAEB45A-BEBE-4B04-9D00-C60891160358}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Treasury_IO</RootNamespace>
+    <AssemblyName>Treasury_IO</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Treasury_IO.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Treasury_IO.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="ReportDocuments.Designer.vb">
+      <DependentUpon>ReportDocuments.vb</DependentUpon>
+    </Compile>
+    <Compile Include="ReportDocuments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Balance\frmAccountsBalances.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Closing\frmCloseT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Closing\frmSearchClosing.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Closing\frmTreasuryClosing.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\AutomaticConcilation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\BankingConciliation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\CriteriesBankingConciliation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\FrmPrintBankingConciliation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\FrmReportsBankingConciliation.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Conciliation\SaveLastBalance.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Consigment\frmConsigment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Consigment\SearchConsigment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\CustomerForDepositsSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\DepositDevolution.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\DepositToCustomer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\DepositToSupplier.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\frmChangeCustomerDeposit.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\frmCustomerDepositDevolution.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\frmDepositBills.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\frmDepositValueToApply.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\frmViewDetail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Deposit\SearchDeposits.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Notes\frmNotesSettlements.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Notes\frmTreasuryNotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\Amount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\AnularOutCome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\frmRangeOfChecks.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\Outcome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\PrintOutcome.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\PrintRangeOfOutcomes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\OutComes\SearchOutcomes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Payments\frmAnnulPayments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Payments\frmEditSettlements.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Payments\FrmGetDocumentNumber.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Payments\frmPayments.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Payments\frmSupplierBills.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\AnularRC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\BillValueToPay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\BillValueToPayCxP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\CustomerBills.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\FrmPrintRCRange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\PrintRC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RC.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RCCustomerSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RCPrint.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RT\frmNewRT.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RT\frmRTNew.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\RT\frmTRT.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\SearchRC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\RC\TreasuryClassRC.vb" />
+    <Compile Include="Treasury\RC\ValueToPay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\Transfers\frmTransfer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Transfers\frmTransferTC.Designer.vb">
+      <DependentUpon>frmTransferTC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Treasury\Transfers\frmTransferTC.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\Transfers\SearchTransfer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryConcepts\ConceptToAdd.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryConcepts\TreasuryConcepts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\AuxiliarBanksBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\BanksBalance.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\BanksBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\CashMovement.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\dsDeposit.Designer.vb">
+      <DependentUpon>dsDeposit.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\dsPlanilla.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsPlanilla.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\frmDepositThirdParty.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\frmNumberDeposit.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\frmPlanillaCaja.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Treasury\TreasuryReports\rptPlanillaCajaTodas.vb">
+      <DependentUpon>rptPlanillaCajaTodas.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="ReportDocuments.resx">
+      <DependentUpon>ReportDocuments.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Balance\frmAccountsBalances.resx">
+      <DependentUpon>frmAccountsBalances.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Closing\frmCloseT.resx">
+      <DependentUpon>frmCloseT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Closing\frmSearchClosing.resx">
+      <DependentUpon>frmSearchClosing.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Closing\frmTreasuryClosing.resx">
+      <DependentUpon>frmTreasuryClosing.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\AutomaticConcilation.resx">
+      <DependentUpon>AutomaticConcilation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\BankingConciliation.resx">
+      <DependentUpon>BankingConciliation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\CriteriesBankingConciliation.resx">
+      <DependentUpon>CriteriesBankingConciliation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\FrmPrintBankingConciliation.resx">
+      <DependentUpon>FrmPrintBankingConciliation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\FrmReportsBankingConciliation.resx">
+      <DependentUpon>FrmReportsBankingConciliation.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Conciliation\SaveLastBalance.resx">
+      <DependentUpon>SaveLastBalance.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Consigment\frmConsigment.resx">
+      <DependentUpon>frmConsigment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Consigment\SearchConsigment.resx">
+      <DependentUpon>SearchConsigment.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\CustomerForDepositsSearch.resx">
+      <DependentUpon>CustomerForDepositsSearch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\DepositDevolution.resx">
+      <DependentUpon>DepositDevolution.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\DepositToCustomer.resx">
+      <DependentUpon>DepositToCustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\DepositToSupplier.resx">
+      <DependentUpon>DepositToSupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\frmChangeCustomerDeposit.resx">
+      <DependentUpon>frmChangeCustomerDeposit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\frmCustomerDepositDevolution.resx">
+      <DependentUpon>frmCustomerDepositDevolution.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\frmDepositBills.resx">
+      <DependentUpon>frmDepositBills.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\frmDepositValueToApply.resx">
+      <DependentUpon>frmDepositValueToApply.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\frmViewDetail.resx">
+      <DependentUpon>frmViewDetail.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Deposit\SearchDeposits.resx">
+      <DependentUpon>SearchDeposits.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Notes\frmNotesSettlements.resx">
+      <DependentUpon>frmNotesSettlements.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Notes\frmTreasuryNotes.resx">
+      <DependentUpon>frmTreasuryNotes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\Amount.resx">
+      <DependentUpon>Amount.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\AnularOutCome.resx">
+      <DependentUpon>AnularOutCome.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\frmRangeOfChecks.resx">
+      <DependentUpon>frmRangeOfChecks.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\Outcome.resx">
+      <DependentUpon>Outcome.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\PrintOutcome.resx">
+      <DependentUpon>PrintOutcome.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\PrintRangeOfOutcomes.resx">
+      <DependentUpon>PrintRangeOfOutcomes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\OutComes\SearchOutcomes.resx">
+      <DependentUpon>SearchOutcomes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Payments\frmAnnulPayments.resx">
+      <DependentUpon>frmAnnulPayments.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Payments\frmEditSettlements.resx">
+      <DependentUpon>frmEditSettlements.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Payments\FrmGetDocumentNumber.resx">
+      <DependentUpon>FrmGetDocumentNumber.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Payments\frmPayments.resx">
+      <DependentUpon>frmPayments.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Payments\frmSupplierBills.resx">
+      <DependentUpon>frmSupplierBills.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\AnularRC.resx">
+      <DependentUpon>AnularRC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\BillValueToPay.resx">
+      <DependentUpon>BillValueToPay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\BillValueToPayCxP.resx">
+      <DependentUpon>BillValueToPayCxP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\CustomerBills.resx">
+      <DependentUpon>CustomerBills.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\FrmPrintRCRange.resx">
+      <DependentUpon>FrmPrintRCRange.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\PrintRC.resx">
+      <DependentUpon>PrintRC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RC.resx">
+      <DependentUpon>RC.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RCCustomerSearch.resx">
+      <DependentUpon>RCCustomerSearch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RCPrint.resx">
+      <DependentUpon>RCPrint.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RT\frmNewRT.resx">
+      <DependentUpon>frmNewRT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RT\frmRTNew.resx">
+      <DependentUpon>frmRTNew.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\RT\frmTRT.resx">
+      <DependentUpon>frmTRT.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\SearchRC.resx">
+      <DependentUpon>SearchRC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\RC\ValueToPay.resx">
+      <DependentUpon>ValueToPay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Transfers\frmTransfer.resx">
+      <DependentUpon>frmTransfer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Transfers\frmTransferTC.resx">
+      <DependentUpon>frmTransferTC.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\Transfers\SearchTransfer.resx">
+      <DependentUpon>SearchTransfer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryConcepts\ConceptToAdd.resx">
+      <DependentUpon>ConceptToAdd.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryConcepts\TreasuryConcepts.resx">
+      <DependentUpon>TreasuryConcepts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\AuxiliarBanksBook.resx">
+      <DependentUpon>AuxiliarBanksBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\BanksBalance.resx">
+      <DependentUpon>BanksBalance.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\BanksBook.resx">
+      <DependentUpon>BanksBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\CashMovement.resx">
+      <DependentUpon>CashMovement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\frmDepositThirdParty.resx">
+      <DependentUpon>frmDepositThirdParty.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\frmNumberDeposit.resx">
+      <DependentUpon>frmNumberDeposit.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Treasury\TreasuryReports\frmPlanillaCaja.resx">
+      <DependentUpon>frmPlanillaCaja.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <Content Include="Treasury\TreasuryReports\dsDeposit.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDeposit.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Treasury\TreasuryReports\dsDeposit.xsc">
+      <DependentUpon>dsDeposit.xsd</DependentUpon>
+    </None>
+    <None Include="Treasury\TreasuryReports\dsDeposit.xss">
+      <DependentUpon>dsDeposit.xsd</DependentUpon>
+    </None>
+    <None Include="Treasury\TreasuryReports\dsDeposit.xsx">
+      <DependentUpon>dsDeposit.xsd</DependentUpon>
+    </None>
+    <Content Include="Treasury\TreasuryReports\dsPlanilla.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsPlanilla.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Treasury\TreasuryReports\dsPlanilla.xsc">
+      <DependentUpon>dsPlanilla.xsd</DependentUpon>
+    </None>
+    <None Include="Treasury\TreasuryReports\dsPlanilla.xss">
+      <DependentUpon>dsPlanilla.xsd</DependentUpon>
+    </None>
+    <None Include="Treasury\TreasuryReports\dsPlanilla.xsx">
+      <DependentUpon>dsPlanilla.xsd</DependentUpon>
+    </None>
+    <EmbeddedResource Include="Treasury\TreasuryReports\rptPlanillaCajaTodas.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptPlanillaCajaTodas.vb</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382E7D-132E-43AE-826A-D4462829A9FC}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Project>{A2C2D0D4-A24E-4E8C-AC13-F8CE91BCA0F3}</Project>
+      <Name>Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847AB-0BD5-41DF-A4E2-43634173A8B5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Project>{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}</Project>
+      <Name>BasicTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing_TM\Billing_IO.vbproj">
+      <Project>{fc478cb8-ec47-44c3-a947-95dc52533131}</Project>
+      <Name>Billing_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Checks\Checks.vbproj">
+      <Project>{0810986F-BC1B-4034-AB0A-0ACFE3FF929B}</Project>
+      <Name>Checks</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Coins\Coins.vbproj">
+      <Project>{8C2561BF-1E13-48EE-B067-4EE6F976C969}</Project>
+      <Name>Coins</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Concepts\Concepts.vbproj">
+      <Project>{234E8A29-13C5-4DFD-ABDF-7D802970CBF3}</Project>
+      <Name>Concepts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Project>{4AB26963-0048-4863-810C-1E96B61969ED}</Project>
+      <Name>CostCenters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2BA044A4-40F7-4ECA-A04D-8402FBE35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CXP\CXP.vbproj">
+      <Project>{FD07CE6A-9AE1-411C-B59D-125B1BDA4157}</Project>
+      <Name>CXP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Project>{ED8878BB-19E1-4401-BB35-C0F08DD9F9B7}</Project>
+      <Name>Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FileParser\FileParser.vbproj">
+      <Project>{3BC72EDA-EA87-42CB-A39D-9B23124E4E16}</Project>
+      <Name>FileParser</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExceptions\IntegraExceptions.vbproj">
+      <Project>{C8ADB045-8B9F-4511-8CD2-A98A988B29CE}</Project>
+      <Name>IntegraExceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraGlobalVars\IntegraGlobalVars.csproj">
+      <Project>{6775372B-6681-4BFB-BB3D-779C402140AB}</Project>
+      <Name>IntegraGlobalVars</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ED4E20-0216-4DB9-8943-176C2A82B2A4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3FC9677C-15D2-4575-914E-411F07101AC6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Notes\Notes.vbproj">
+      <Project>{d9a19a9e-13b2-4eb1-9737-6a4fe4d26c66}</Project>
+      <Name>Notes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReportFormats\ReportFormats.vbproj">
+      <Project>{6F32DF5F-2E54-4556-A43B-9C0B558A5EAD}</Project>
+      <Name>ReportFormats</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Project>{F82EC351-0315-417D-BD92-775F87AF9B46}</Project>
+      <Name>Rol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Project>{AAB4EC76-22DD-4576-9213-FC89BD6D5276}</Project>
+      <Name>Suppliers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryAccounts\TreasuryAccounts.vbproj">
+      <Project>{2B966DB4-5FE7-4111-8B5B-164D6F03DF86}</Project>
+      <Name>TreasuryAccounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryConciliation\TreasuryConciliation.vbproj">
+      <Project>{78090EB4-D725-4805-BF96-3BC799B3AEF4}</Project>
+      <Name>TreasuryConciliation</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury\Treasury.vbproj">
+      <Project>{58C98A88-5A8B-4A26-BD1F-13F1E6F4C62C}</Project>
+      <Name>Treasury</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4CBD-B67C-F211BB35CE8B}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

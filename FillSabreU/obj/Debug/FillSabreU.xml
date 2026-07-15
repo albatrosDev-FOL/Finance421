@@ -1,0 +1,120 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+FillSabreU
+</name>
+</assembly>
+<members>
+<member name="T:FillSabreU.dsFile">
+<summary>
+Represents a strongly typed in-memory cache of data.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileDetailsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileTaxesDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ItineraryDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.PaymentsDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.TicketDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ReviDataTable">
+<summary>
+Represents the strongly named DataTable class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileDetailsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileTaxesRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ItineraryRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.PaymentsRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.TicketRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ReviRow">
+<summary>
+Represents strongly named DataRow class.
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileDetailsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.FileTaxesRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ItineraryRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.PaymentsRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.TicketRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+<member name="T:FillSabreU.dsFile.ReviRowChangeEvent">
+<summary>
+Row event argument class
+</summary>
+</member>
+</members>
+</doc>

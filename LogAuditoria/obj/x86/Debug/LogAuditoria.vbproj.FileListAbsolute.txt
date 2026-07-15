@@ -1,0 +1,113 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.frmLog.resources
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAudit.F673A8E4.Up2Date
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\LogAuditoria\obj\x86\Debug\LogAuditoria.pdb

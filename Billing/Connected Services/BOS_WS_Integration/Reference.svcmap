@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ReferenceGroup xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" ID="3b5e5137-80d0-4fe3-99d4-eed482b027c6" xmlns="urn:schemas-microsoft-com:xml-wcfservicemap">
+  <ClientOptions>
+    <GenerateAsynchronousMethods>false</GenerateAsynchronousMethods>
+    <EnableDataBinding>true</EnableDataBinding>
+    <ExcludedTypes />
+    <ImportXmlTypes>false</ImportXmlTypes>
+    <GenerateInternalTypes>false</GenerateInternalTypes>
+    <GenerateMessageContracts>false</GenerateMessageContracts>
+    <NamespaceMappings />
+    <CollectionMappings />
+    <GenerateSerializableTypes>true</GenerateSerializableTypes>
+    <Serializer>Auto</Serializer>
+    <UseSerializerForFaults>true</UseSerializerForFaults>
+    <ReferenceAllAssemblies>true</ReferenceAllAssemblies>
+    <ReferencedAssemblies />
+    <ReferencedDataContractTypes />
+    <ServiceContractMappings />
+  </ClientOptions>
+  <MetadataSources>
+    <MetadataSource Address="http://ws_bos_integration.amadeuslatam.net/Amadeus.Latam.BOS_WS_Integration.WS_Integration.svc?wsdl" Protocol="http" SourceId="1" />
+  </MetadataSources>
+  <Metadata>
+    <MetadataFile FileName="WS_Integration.wsdl" MetadataType="Wsdl" ID="fc421996-af9c-42cd-a4d2-9e3d9d3af2d3" SourceId="1" SourceUrl="http://ws_bos_integration.amadeuslatam.net/Amadeus.Latam.BOS_WS_Integration.WS_Integration.svc?wsdl" />
+    <MetadataFile FileName="Amadeus.xsd" MetadataType="Schema" ID="5359a5ec-46b2-4b86-af77-b99c12b9b32b" SourceId="1" SourceUrl="http://ws_bos_integration.amadeuslatam.net/Amadeus.Latam.BOS_WS_Integration.WS_Integration.svc?xsd=xsd0" />
+  </Metadata>
+  <Extensions>
+    <ExtensionFile FileName="configuration91.svcinfo" Name="configuration91.svcinfo" />
+    <ExtensionFile FileName="configuration.svcinfo" Name="configuration.svcinfo" />
+  </Extensions>
+</ReferenceGroup>

@@ -1,0 +1,822 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{FC478CB8-EC47-44C3-A947-95DC52533131}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Billing_IO</RootNamespace>
+    <AssemblyName>Billing_IO</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Billing_IO.xml</DocumentationFile>
+    <NoWarn>
+    </NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <WarningsAsErrors>
+    </WarningsAsErrors>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Billing_IO.xml</DocumentationFile>
+    <NoWarn>
+    </NoWarn>
+    <WarningsAsErrors>
+    </WarningsAsErrors>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>Off</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="AppUpdater">
+      <HintPath>..\..\DLL\AppUpdater.dll</HintPath>
+    </Reference>
+    <Reference Include="ceTe.DynamicPDF.Viewer.40.x86">
+      <HintPath>..\..\DLL\ceTe.DynamicPDF.Viewer.40.x86.dll</HintPath>
+    </Reference>
+    <Reference Include="clsComboBoxColumn">
+      <HintPath>..\..\DLL\clsComboBoxColumn.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.Office.Interop.Excel">
+      <HintPath>..\DLLs\Microsoft.Office.Interop.Excel.dll</HintPath>
+      <EmbedInteropTypes>True</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="Spire.Common">
+      <HintPath>..\packages\Spire.XLS.8.6.6\lib\net40\Spire.Common.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Spire.License">
+      <HintPath>..\packages\Spire.XLS.8.6.6\lib\net40\Spire.License.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Spire.Pdf">
+      <HintPath>..\packages\Spire.XLS.8.6.6\lib\net40\Spire.Pdf.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Spire.XLS">
+      <HintPath>..\packages\Spire.XLS.8.6.6\lib\net40\Spire.XLS.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Billing\clsIssues.vb" />
+    <Compile Include="Billing\clsTicket.vb" />
+    <Compile Include="Billing\frmelAir.Designer.vb">
+      <DependentUpon>frmelAir.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmelAir.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmEBManagement.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmFAManagement.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmFacturaGenerada.Designer.vb">
+      <DependentUpon>frmFacturaGenerada.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmFacturaGenerada.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmReporteFacturas.Designer.vb">
+      <DependentUpon>frmReporteFacturas.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmReporteFacturas.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCheckedTktValue.Designer.vb">
+      <DependentUpon>uscCheckedTktValue.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCheckedTktValue.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmDelFiles.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerObservations.Designer.vb">
+      <DependentUpon>uscCustomerObservations.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerObservations.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerTRM.Designer.vb">
+      <DependentUpon>uscCustomerTRM.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerTRM.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerReasonCodeChange.Designer.vb">
+      <DependentUpon>uscCustomerReasonCodeChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerReasonCodeChange.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerServiceOrder.Designer.vb">
+      <DependentUpon>uscCustomerServiceOrder.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerServiceOrder.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerIDEmployeeChange.Designer.vb">
+      <DependentUpon>uscCustomerIDEmployeeChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerIDEmployeeChange.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerCostCenterChange.Designer.vb">
+      <DependentUpon>uscCustomerCostCenterChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerCostCenterChange.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmInvoiceData.Designer.vb">
+      <DependentUpon>frmInvoiceData.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmInvoiceData.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmInvoiceUC.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmChangeCustomer.Designer.vb">
+      <DependentUpon>frmChangeCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmChangeCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\Encriptar.vb" />
+    <Compile Include="Billing\frmAirSegment.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBaseValue.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBillDeposits.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBillingClosing.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBillReference.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBspReportParameters.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmBuscaVoucher.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmChangeCorporatecustomer.Designer.vb">
+      <DependentUpon>frmChangeCorporatecustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\frmChangeCorporatecustomer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmChangePayment.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmChangeSalesMan.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmChangeSupplier.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmFilesfromCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmInvoice.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmModifyIataOfTicket.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmNewCustomerCCard.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmOtherProduct.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmPlans.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmPrintInvoiceRange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmPrintInvoiceTravelAgencyBranch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmProductType.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmReference.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmRemissionByClient.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmrptSalesWithoutreceipt.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyclient.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyclientFee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyclientSubproduct.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyEmployed.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyEmployedOne.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesByOtherProducts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbySupplier.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbySupplierByProduct.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesbyVoucher.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesExcel.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSalesResume.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSearchAirports.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSearchInvoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSearchReference.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmSecondTicket.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmterrestrialPortion.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\frmVouTCredito.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Billing\rptFacturaSubaT.vb">
+      <DependentUpon>rptFacturaSubaT.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Billing\uscControlBaseChanges.Designer.vb">
+      <DependentUpon>uscControlBaseChanges.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscControlBaseChanges.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscCustomerChange.Designer.vb">
+      <DependentUpon>uscCustomerChange.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscCustomerChange.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Billing\uscmanual.Designer.vb">
+      <DependentUpon>uscmanual.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Billing\uscmanual.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Billing\frmelAir.resx">
+      <DependentUpon>frmelAir.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmEBManagement.resx">
+      <DependentUpon>frmEBManagement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmFAManagement.resx">
+      <DependentUpon>frmFAManagement.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmFacturaGenerada.resx">
+      <DependentUpon>frmFacturaGenerada.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmReporteFacturas.resx">
+      <DependentUpon>frmReporteFacturas.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCheckedTktValue.resx">
+      <DependentUpon>uscCheckedTktValue.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmDelFiles.resx">
+      <DependentUpon>frmDelFiles.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerObservations.resx">
+      <DependentUpon>uscCustomerObservations.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerTRM.resx">
+      <DependentUpon>uscCustomerTRM.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerReasonCodeChange.resx">
+      <DependentUpon>uscCustomerReasonCodeChange.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerServiceOrder.resx">
+      <DependentUpon>uscCustomerServiceOrder.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerIDEmployeeChange.resx">
+      <DependentUpon>uscCustomerIDEmployeeChange.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerCostCenterChange.resx">
+      <DependentUpon>uscCustomerCostCenterChange.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmInvoiceData.resx">
+      <DependentUpon>frmInvoiceData.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmInvoiceUC.resx">
+      <DependentUpon>frmInvoiceUC.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmChangeCustomer.resx">
+      <DependentUpon>frmChangeCustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmAirSegment.resx">
+      <DependentUpon>frmAirSegment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBaseValue.resx">
+      <DependentUpon>frmBaseValue.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBillDeposits.resx">
+      <DependentUpon>frmBillDeposits.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBillingClosing.resx">
+      <DependentUpon>frmBillingClosing.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBillReference.resx">
+      <DependentUpon>frmBillReference.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBspReportParameters.resx">
+      <DependentUpon>frmBspReportParameters.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmBuscaVoucher.resx">
+      <DependentUpon>frmBuscaVoucher.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmChangeCorporatecustomer.resx">
+      <DependentUpon>frmChangeCorporatecustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmChangePayment.resx">
+      <DependentUpon>frmChangePayment.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmChangeSalesMan.resx">
+      <DependentUpon>frmChangeSalesMan.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmChangeSupplier.resx">
+      <DependentUpon>frmChangeSupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmFilesfromCustomer.resx">
+      <DependentUpon>frmFilesfromCustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmInvoice.resx">
+      <DependentUpon>frmInvoice.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmModifyIataOfTicket.resx">
+      <DependentUpon>frmModifyIataOfTicket.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmNewCustomerCCard.resx">
+      <DependentUpon>frmNewCustomerCCard.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmOtherProduct.resx">
+      <DependentUpon>frmOtherProduct.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmPlans.resx">
+      <DependentUpon>frmPlans.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmPrintInvoiceRange.resx">
+      <DependentUpon>frmPrintInvoiceRange.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmPrintInvoiceTravelAgencyBranch.resx">
+      <DependentUpon>frmPrintInvoiceTravelAgencyBranch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmProductType.resx">
+      <DependentUpon>frmProductType.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmReference.resx">
+      <DependentUpon>frmReference.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmRemissionByClient.resx">
+      <DependentUpon>frmRemissionByClient.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmrptSalesWithoutreceipt.resx">
+      <DependentUpon>frmrptSalesWithoutreceipt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyclient.resx">
+      <DependentUpon>frmSalesbyclient.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyclientFee.resx">
+      <DependentUpon>frmSalesbyclientFee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyclientSubproduct.resx">
+      <DependentUpon>frmSalesbyclientSubproduct.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyEmployed.resx">
+      <DependentUpon>frmSalesbyEmployed.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyEmployedOne.resx">
+      <DependentUpon>frmSalesbyEmployedOne.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesByOtherProducts.resx">
+      <DependentUpon>frmSalesByOtherProducts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbySupplier.resx">
+      <DependentUpon>frmSalesbySupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbySupplierByProduct.resx">
+      <DependentUpon>frmSalesbySupplierByProduct.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesbyVoucher.resx">
+      <DependentUpon>frmSalesbyVoucher.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesExcel.resx">
+      <DependentUpon>frmSalesExcel.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSalesResume.resx">
+      <DependentUpon>frmSalesResume.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSearchAirports.resx">
+      <DependentUpon>frmSearchAirports.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSearchInvoice.resx">
+      <DependentUpon>frmSearchInvoice.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSearchReference.resx">
+      <DependentUpon>frmSearchReference.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmSecondTicket.resx">
+      <DependentUpon>frmSecondTicket.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmterrestrialPortion.resx">
+      <DependentUpon>frmterrestrialPortion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\frmVouTCredito.resx">
+      <DependentUpon>frmVouTCredito.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscControlBaseChanges.resx">
+      <DependentUpon>uscControlBaseChanges.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscCustomerChange.resx">
+      <DependentUpon>uscCustomerChange.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Billing\uscmanual.resx">
+      <DependentUpon>uscmanual.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Billing\rptFacturaSubaT.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFacturaSubaT.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382E7D-132E-43AE-826A-D4462829A9FC}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AirPorts\AirPorts.vbproj">
+      <Project>{E2B9D41A-0146-4C2E-88EC-BF9DD74C0652}</Project>
+      <Name>AirPorts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AmadeusApi\AmadeusApi.vbproj">
+      <Project>{8d23888a-93bb-4e77-a896-595a7ed46a80}</Project>
+      <Name>AmadeusApi</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\appAgyBranchParameter\appAgyBranchParameter.vbproj">
+      <Project>{48BC98C0-21A1-4339-B45A-001BE1DCE19C}</Project>
+      <Name>appAgyBranchParameter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847AB-0BD5-41DF-A4E2-43634173A8B5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Project>{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}</Project>
+      <Name>BasicTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing\Billing.vbproj">
+      <Project>{B2AE28B3-95F8-489C-9539-5A4E0506B27E}</Project>
+      <Name>Billing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BusinessUnit\BusinessUnit.vbproj">
+      <Project>{2873d17e-6321-4fec-b1db-4bf590193dbe}</Project>
+      <Name>BusinessUnit</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Cities\Cities.vbproj">
+      <Project>{73B01460-9901-4E46-BA35-D38BA301FE58}</Project>
+      <Name>Cities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClassLibrary1\FeeCliente.vbproj">
+      <Project>{9DD1A260-C56C-4DA3-8267-0C5F5B0678AE}</Project>
+      <Name>FeeCliente</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2BA044A4-40F7-4ECA-A04D-8402FBE35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DatosArchivoTxt\DatosArchivoTxt.vbproj">
+      <Project>{F10F1E16-D31B-404A-8755-516395B21F89}</Project>
+      <Name>DatosArchivoTxt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Project>{ED8878BB-19E1-4401-BB35-C0F08DD9F9B7}</Project>
+      <Name>Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FEEConfiguration\FEEConfiguration.vbproj">
+      <Project>{70D52F93-0993-4771-86A1-6E590DE19319}</Project>
+      <Name>FEEConfiguration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FillSabreU\FillSabreU.vbproj">
+      <Project>{0BD85D36-C174-4313-A6D0-9929EC2D3C54}</Project>
+      <Name>FillSabreU</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExceptions\IntegraExceptions.vbproj">
+      <Project>{C8ADB045-8B9F-4511-8CD2-A98A988B29CE}</Project>
+      <Name>IntegraExceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUC\IntegraMenuUC.csproj">
+      <Project>{a9b9c883-a2dc-4365-b25d-872eebe4007c}</Project>
+      <Name>IntegraMenuUC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ed4e20-0216-4db9-8943-176c2a82b2a4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraServices\IntegraServices.csproj">
+      <Project>{1c38e399-eaf4-4826-bec5-6510af052eed}</Project>
+      <Name>IntegraServices</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Base\Integra_Base.vbproj">
+      <Project>{b8cfc837-f6e0-4870-98b4-f185df8ef604}</Project>
+      <Name>Integra_Base</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3FC9677C-15D2-4575-914E-411F07101AC6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\products\Products.vbproj">
+      <Project>{64C19393-9824-4D52-96B5-E6B4472B555F}</Project>
+      <Name>Products</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Project>{F82EC351-0315-417D-BD92-775F87AF9B46}</Project>
+      <Name>Rol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\StockSpecial\StockSpecial.vbproj">
+      <Project>{CFC446D5-EDBD-4928-BFE4-4A89CFF01F3C}</Project>
+      <Name>StockSpecial</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Project>{AAB4EC76-22DD-4576-9213-FC89BD6D5276}</Project>
+      <Name>Suppliers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TaFeeCalc\TaFeeCalc\TaFeeCalc.vbproj">
+      <Project>{24E077F0-4D31-4E39-AC32-6477AEF2C505}</Project>
+      <Name>TaFeeCalc</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TravelAgencies\TravelAgencies.vbproj">
+      <Project>{FD5324DD-9B48-4B87-AD51-36D7661BE129}</Project>
+      <Name>TravelAgencies</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury\Treasury.vbproj">
+      <Project>{58C98A88-5A8B-4A26-BD1F-13F1E6F4C62C}</Project>
+      <Name>Treasury</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WebServiceSupplierEB\WebServiceSupplierEB.csproj">
+      <Project>{22918d53-62f9-4025-957f-0290df94f305}</Project>
+      <Name>WebServiceSupplierEB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+    <None Include="Resources\printer.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Printer1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Printer11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\icono-impresora.gif" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4CBD-B67C-F211BB35CE8B}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer_29427.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\printer_294271.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\removeitem.jpeg" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

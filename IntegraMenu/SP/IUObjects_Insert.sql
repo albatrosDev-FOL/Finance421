@@ -1,0 +1,10 @@
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Dll')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Reporte')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Store Procedure')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Script')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('XML')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Archivo Plano')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Documento Word')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('Documento Excel')
+INSERT INTO [Backoffice].[dbo].[IUObjectsType]([Description]) VALUES('PDF')
+

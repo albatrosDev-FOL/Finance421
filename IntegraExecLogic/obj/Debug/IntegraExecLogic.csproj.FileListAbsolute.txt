@@ -1,0 +1,38 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.Properties.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.UpdaterScreen.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecLogic.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecLogic.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecDAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Ionic.Zip.DLL
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecDAL.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.Properties.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.UpdaterScreen.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecLogic.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecLogic.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Ionic.Zip.DLL
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.Properties.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.UpdaterScreen.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecLogic\obj\Debug\IntegraExecLogic.pdb

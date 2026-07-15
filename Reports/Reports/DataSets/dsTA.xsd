@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsTA" targetNamespace="http://tempuri.org/dsTA.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsTA.xsd" xmlns:mstns="http://tempuri.org/dsTA.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsTA" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dsTA">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="tkt" type="xs:string" minOccurs="0" />
+							<xs:element name="factura" type="xs:string" minOccurs="0" />
+							<xs:element name="tarifa" type="xs:decimal" minOccurs="0" />
+							<xs:element name="iva" type="xs:decimal" minOccurs="0" />
+							<xs:element name="otros" type="xs:decimal" minOccurs="0" />
+							<xs:element name="total" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TAliquidado" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TAfacturado" type="xs:decimal" minOccurs="0" />
+							<xs:element name="SubProductTypeID" type="xs:int" minOccurs="0" />
+							<xs:element name="fechai" type="xs:string" minOccurs="0" />
+							<xs:element name="fechafin" type="xs:string" minOccurs="0" />
+							<xs:element name="agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="sucursal" type="xs:string" minOccurs="0" />
+							<xs:element name="TAiva" type="xs:decimal"></xs:element>
+							<xs:element name="TAefectivo" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TAtarjeta" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

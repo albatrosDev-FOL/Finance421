@@ -1,0 +1,9 @@
+CREATE TABLE [dbo].[Aut_SecurityQuestions](
+	[IdQuestion] [int] IDENTITY(1,1) NOT NULL,
+	[SecurityQuestions] [varchar](250) NOT NULL,
+ CONSTRAINT [PK_SecurityQuestions] PRIMARY KEY CLUSTERED 
+(
+	[IdQuestion] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+

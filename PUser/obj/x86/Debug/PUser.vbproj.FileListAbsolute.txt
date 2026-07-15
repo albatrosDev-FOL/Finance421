@@ -1,0 +1,161 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\Users.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\bin\x86\Debug\Users.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmConex.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmLogon.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\PUser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\Users.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\bin\x86\Debug\Users.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmConex.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.frmLogon.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\PUser\obj\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\Users.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\bin\x86\Debug\Users.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.frmConex.resources
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.frmLogon.resources
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\PUser\obj\x86\Debug\PUser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\PUser.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\PUser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\PUser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\Users.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\bin\x86\Debug\Users.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.frmConex.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.frmLogon.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\PUser\obj\x86\Debug\PUser.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\PUser.dll.config
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\PUser.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\PUser.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\Users.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\bin\x86\Debug\Users.pdb
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.frmConex.resources
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.frmLogon.resources
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.dll
+F:\Repositorio\Finance\IntegraProyect\PUser\obj\x86\Debug\PUser.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\PUser.dll.config
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\PUser.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\PUser.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\Users.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\PUser\bin\x86\Debug\Users.pdb
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.frmChangePassword.resources
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.frmConex.resources
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.frmLogon.resources
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.Resources.resources
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.vbproj.Up2Date
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.dll
+F:\financesdocsupport\Finances42\PUser\obj\x86\Debug\PUser.pdb

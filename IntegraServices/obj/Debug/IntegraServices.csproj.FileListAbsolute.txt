@@ -1,0 +1,65 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraServices.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraServices.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraTypes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraServices.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraServices.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraServices\obj\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\IntegraServices.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.csproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraServices\obj\Debug\IntegraServices.pdb
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\IntegraServices.dll
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\IntegraServices.pdb
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\Newtonsoft.Json.dll
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\IntegraServices\bin\Debug\Newtonsoft.Json.xml
+F:\financesdocsupport\Finances42\IntegraServices\obj\Debug\IntegraServices.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraServices\obj\Debug\IntegraServices.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraServices\obj\Debug\IntegraS.9537AC25.Up2Date
+F:\financesdocsupport\Finances42\IntegraServices\obj\Debug\IntegraServices.dll
+F:\financesdocsupport\Finances42\IntegraServices\obj\Debug\IntegraServices.pdb

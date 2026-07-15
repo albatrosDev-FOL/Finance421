@@ -1,0 +1,689 @@
+Imports DB_Component_V2
+Imports CrystalDecisions.CrystalReports.Engine
+Imports BackOffice.Backoffice
+Imports System.Windows.Forms
+Imports System.Diagnostics
+Imports Spire.Xls
+Imports Microsoft.Office.Interop
+
+Namespace Billing_IO
+    Public Class frmSalesExcel
+        Inherits IntegraMenuUserC.ucIntegraBase
+        Public Event Desechar(ByVal TagID As Integer)
+        Dim IdCustomer As Integer
+        Dim IdAgency As Integer
+        Dim FecIni As Date
+        Dim FecFin As Date
+        Dim CoinIATA As String
+        Private objDatabase As DataBaseCompV2.clsDbOperation
+        Private objParameters As Collection
+        Private objParametersPA As Collection
+        Private frmPrim As frmMain
+        Friend WithEvents GroupBox1 As System.Windows.Forms.GroupBox
+        Friend WithEvents chkCVS As System.Windows.Forms.CheckBox
+        Friend WithEvents lblEspe As System.Windows.Forms.Label
+        'Friend WithEvents CachedrptUniviajes1 As Global.BackOffice.CachedrptUniviajes
+        Private LocalCoin() As Boolean
+
+#Region " Windows Form Designer generated code "
+
+        Public Sub New()
+            MyBase.New()
+
+            'This call is required by the Windows Form Designer.
+            InitializeComponent()
+
+            'Add any initialization after the InitializeComponent() call
+
+        End Sub
+
+        'Form overrides dispose to clean up the component list.
+        Protected Overloads Overrides Sub Dispose(ByVal disposing As Boolean)
+            If disposing Then
+                If Not (components Is Nothing) Then
+                    components.Dispose()
+                End If
+            End If
+            MyBase.Dispose(disposing)
+        End Sub
+
+        'Required by the Windows Form Designer
+        Private components As System.ComponentModel.IContainer
+        Friend WithEvents grpBox1 As System.Windows.Forms.GroupBox
+        Friend WithEvents Label2 As System.Windows.Forms.Label
+        Private WithEvents dtpFecIni As System.Windows.Forms.DateTimePicker
+        Friend WithEvents Label1 As System.Windows.Forms.Label
+        Friend WithEvents dtpFecFin As System.Windows.Forms.DateTimePicker
+        Friend WithEvents btnAceptar As IntegraMenuUserC.uscIntegraBoton
+        Friend WithEvents btnCancelar As IntegraMenuUserC.uscIntegraBoton
+        Friend WithEvents SaveFileDialog1 As System.Windows.Forms.SaveFileDialog
+        <System.Diagnostics.DebuggerStepThrough()> Private Sub InitializeComponent()
+            Dim resources As System.ComponentModel.ComponentResourceManager = New System.ComponentModel.ComponentResourceManager(GetType(frmSalesExcel))
+            Me.grpBox1 = New System.Windows.Forms.GroupBox()
+            Me.Label2 = New System.Windows.Forms.Label()
+            Me.dtpFecIni = New System.Windows.Forms.DateTimePicker()
+            Me.Label1 = New System.Windows.Forms.Label()
+            Me.dtpFecFin = New System.Windows.Forms.DateTimePicker()
+            Me.btnAceptar = New IntegraMenuUserC.uscIntegraBoton()
+            Me.btnCancelar = New IntegraMenuUserC.uscIntegraBoton()
+            Me.SaveFileDialog1 = New System.Windows.Forms.SaveFileDialog()
+            Me.GroupBox1 = New System.Windows.Forms.GroupBox()
+            Me.lblEspe = New System.Windows.Forms.Label()
+            Me.chkCVS = New System.Windows.Forms.CheckBox()
+            Me.grpBox1.SuspendLayout()
+            Me.GroupBox1.SuspendLayout()
+            Me.SuspendLayout()
+            '
+            'lblTituloControl
+            '
+            'Me.lblTituloControl.Size = New System.Drawing.Size(512, 32)
+            '
+            'imageList1
+            '
+            Me.imageList1.ImageStream = CType(resources.GetObject("imageList1.ImageStream"), System.Windows.Forms.ImageListStreamer)
+            Me.imageList1.Images.SetKeyName(0, "add.png")
+            Me.imageList1.Images.SetKeyName(1, "back.png")
+            Me.imageList1.Images.SetKeyName(2, "cancel.png")
+            Me.imageList1.Images.SetKeyName(3, "delete.png")
+            Me.imageList1.Images.SetKeyName(4, "edit.png")
+            Me.imageList1.Images.SetKeyName(5, "i.png")
+            Me.imageList1.Images.SetKeyName(6, "next.png")
+            Me.imageList1.Images.SetKeyName(7, "play.png")
+            Me.imageList1.Images.SetKeyName(8, "save.png")
+            Me.imageList1.Images.SetKeyName(9, "search.png")
+            Me.imageList1.Images.SetKeyName(10, "settings.png")
+            '
+            'grpBox1
+            '
+            Me.grpBox1.Controls.Add(Me.Label2)
+            Me.grpBox1.Controls.Add(Me.dtpFecIni)
+            Me.grpBox1.Controls.Add(Me.Label1)
+            Me.grpBox1.Controls.Add(Me.dtpFecFin)
+            Me.grpBox1.Location = New System.Drawing.Point(3, 57)
+            Me.grpBox1.Name = "grpBox1"
+            Me.grpBox1.Size = New System.Drawing.Size(498, 52)
+            Me.grpBox1.TabIndex = 7
+            Me.grpBox1.TabStop = False
+            Me.grpBox1.Text = "Incluir Ventas "
+            '
+            'Label2
+            '
+            Me.Label2.Location = New System.Drawing.Point(16, 22)
+            Me.Label2.Name = "Label2"
+            Me.Label2.Size = New System.Drawing.Size(48, 22)
+            Me.Label2.TabIndex = 16
+            Me.Label2.Text = "Desde :"
+            '
+            'dtpFecIni
+            '
+            Me.dtpFecIni.CustomFormat = "MM/dd/yyyy"
+            Me.dtpFecIni.Format = System.Windows.Forms.DateTimePickerFormat.Custom
+            Me.dtpFecIni.Location = New System.Drawing.Point(64, 22)
+            Me.dtpFecIni.Name = "dtpFecIni"
+            Me.dtpFecIni.Size = New System.Drawing.Size(96, 20)
+            Me.dtpFecIni.TabIndex = 1
+            '
+            'Label1
+            '
+            Me.Label1.Location = New System.Drawing.Point(176, 22)
+            Me.Label1.Name = "Label1"
+            Me.Label1.Size = New System.Drawing.Size(48, 22)
+            Me.Label1.TabIndex = 0
+            Me.Label1.Text = "Hasta :"
+            '
+            'dtpFecFin
+            '
+            Me.dtpFecFin.CustomFormat = "MM/dd/yyyy"
+            Me.dtpFecFin.Format = System.Windows.Forms.DateTimePickerFormat.Custom
+            Me.dtpFecFin.Location = New System.Drawing.Point(224, 22)
+            Me.dtpFecFin.Name = "dtpFecFin"
+            Me.dtpFecFin.Size = New System.Drawing.Size(96, 20)
+            Me.dtpFecFin.TabIndex = 2
+            '
+            'btnAceptar
+            '
+            Me.btnAceptar.Location = New System.Drawing.Point(306, 134)
+            Me.btnAceptar.Name = "btnAceptar"
+            Me.btnAceptar.Size = New System.Drawing.Size(88, 21)
+            Me.btnAceptar.TabIndex = 22
+            Me.btnAceptar.Text = "Aceptar"
+            '
+            'btnCancelar
+            '
+            Me.btnCancelar.Location = New System.Drawing.Point(400, 134)
+            Me.btnCancelar.Name = "btnCancelar"
+            Me.btnCancelar.Size = New System.Drawing.Size(88, 21)
+            Me.btnCancelar.TabIndex = 21
+            Me.btnCancelar.Text = "Cancelar"
+            '
+            'SaveFileDialog1
+            '
+            Me.SaveFileDialog1.DefaultExt = "xls"
+            '
+            'GroupBox1
+            '
+            Me.GroupBox1.Controls.Add(Me.lblEspe)
+            Me.GroupBox1.Controls.Add(Me.chkCVS)
+            Me.GroupBox1.Location = New System.Drawing.Point(3, 115)
+            Me.GroupBox1.Name = "GroupBox1"
+            Me.GroupBox1.Size = New System.Drawing.Size(250, 45)
+            Me.GroupBox1.TabIndex = 23
+            Me.GroupBox1.TabStop = False
+            Me.GroupBox1.Text = "Archivo"
+            '
+            'lblEspe
+            '
+            Me.lblEspe.AutoSize = True
+            Me.lblEspe.Font = New System.Drawing.Font("Microsoft Sans Serif", 8.0!, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, CType(0, Byte))
+            Me.lblEspe.Location = New System.Drawing.Point(66, 19)
+            Me.lblEspe.Name = "lblEspe"
+            Me.lblEspe.Size = New System.Drawing.Size(161, 13)
+            Me.lblEspe.TabIndex = 23
+            Me.lblEspe.Text = "ESPERE, PROCESANDO .."
+            Me.lblEspe.Visible = False
+            '
+            'chkCVS
+            '
+            Me.chkCVS.AutoSize = True
+            Me.chkCVS.Location = New System.Drawing.Point(15, 19)
+            Me.chkCVS.Name = "chkCVS"
+            Me.chkCVS.Size = New System.Drawing.Size(50, 17)
+            Me.chkCVS.TabIndex = 0
+            Me.chkCVS.Text = "CSV "
+            Me.chkCVS.UseVisualStyleBackColor = True
+            '
+            'frmSalesExcel
+            '
+            Me.AutoScaleDimensions = New System.Drawing.SizeF(6.0!, 13.0!)
+            Me.Controls.Add(Me.btnAceptar)
+            Me.Controls.Add(Me.btnCancelar)
+            Me.Controls.Add(Me.grpBox1)
+            Me.Controls.Add(Me.GroupBox1)
+            Me.Name = "frmSalesExcel"
+            Me.Size = New System.Drawing.Size(512, 173)
+            Me.Controls.SetChildIndex(Me.GroupBox1, 0)
+            Me.Controls.SetChildIndex(Me.grpBox1, 0)
+            Me.Controls.SetChildIndex(Me.btnCancelar, 0)
+            Me.Controls.SetChildIndex(Me.btnAceptar, 0)
+            Me.grpBox1.ResumeLayout(False)
+            Me.GroupBox1.ResumeLayout(False)
+            Me.GroupBox1.PerformLayout()
+            Me.ResumeLayout(False)
+
+        End Sub
+
+#End Region
+
+
+        Private Sub btnAceptar_Click(ByVal sender As System.Object, ByVal e As System.EventArgs) Handles btnAceptar.Click
+
+
+            FecIni = dtpFecIni.Value
+            FecFin = dtpFecFin.Value
+
+            If Me.chkCVS.Checked = True Then
+                ' atrapar error y redireccionar si no funciona
+                GenCSV(FecIni, FecFin)
+            Else
+                PrintSalesBycliente(FecIni, FecFin)
+            End If
+        End Sub
+
+        Private Function GenCSV(ByVal FecIni As Date, ByVal FecFin As Date)
+
+            lblEspe.Visible = True
+
+            Try
+                Dim objDatabase As New DataBaseCompV2.clsDbOperation
+                ' Dim objDatabasePA As New DataBaseCompV2.clsDbOperation
+
+                objDatabase.SPName = "sp_ExcelFile"
+                objDatabase.UDLFile = System.Environment.SystemDirectory & "\DatabasesConnections\" & gstrBackOfficeUDLName
+                objDatabase.ResultType = DB_Component_V2.DataBaseCompV2.clsDbOperation.enResultType.rtDataset
+                objParameters = New Collection
+                AddParameter("@InitialDate", DbType.DateTime, FecIni, ParameterDirection.Input)
+                AddParameter("@FinalDate", DbType.DateTime, FecFin, ParameterDirection.Input)
+
+                If objDatabase.ExecuteSP(objParameters) Then
+
+                    Dim dsClientes As DataSet
+                    dsClientes = objDatabase.Dataset
+                    Dim saveDialog As New SaveFileDialog
+                    saveDialog.Filter = "Formato xls|*.xls"
+                    If (saveDialog.ShowDialog() = DialogResult.OK) And (saveDialog.FileName.Trim().Length <> 0) Then
+                        Dim fileName As String = saveDialog.FileName
+                        fileName = Replace(fileName, ".xls", "")
+                        fileName = fileName & ".csv"
+                        Dim workbook As Workbook = New Workbook()
+                        Dim sheet As Worksheet = workbook.Worksheets(0)
+                        sheet.InsertDataTable(dsClientes.Tables(0), True, 2, 1, -1, -1)
+                        workbook.SaveToFile(fileName, ExcelVersion.Version2013)
+
+                        Dim xlApp As Excel.Application = New Microsoft.Office.Interop.Excel.Application()
+                        xlApp.DisplayAlerts = False
+                        Dim filePath As String = fileName
+                        Dim xlWorkBook As Excel.Workbook = xlApp.Workbooks.Open(filePath, 0, False, 5, "", "",
+         False, Microsoft.Office.Interop.Excel.XlPlatform.xlWindows, "", True, False, 0,
+         True, False, False)
+                        Dim worksheets As Excel.Sheets = xlWorkBook.Worksheets
+                        Try
+                            worksheets("Evaluation Warning").Delete()
+                        Catch
+                        End Try
+                        Try
+                            worksheets("Sheet2").Delete()
+                        Catch
+                        End Try
+                        Try
+                            worksheets("Sheet3").Delete()
+                        Catch
+                        End Try
+
+                        Try
+                            CType(worksheets("Sheet1"), Microsoft.Office.Interop.Excel.Worksheet).Name = "Reporte Ventas"
+                        Catch
+                        End Try
+
+                        xlWorkBook.Save()
+                        xlWorkBook.Close()
+
+
+
+
+                        GC.Collect()
+                        MessageBox.Show("Generación Completa", "Reportes", MessageBoxButtons.OK, MessageBoxIcon.Exclamation)
+                    End If
+                End If
+
+
+            Catch ex As Exception
+                MsgBox(ex.Message)
+            End Try
+
+        End Function
+
+        Private Function PrintSalesBycliente(ByVal FecIni As Date, ByVal FecFin As Date)
+            Try
+                Dim objDatabase As New DataBaseCompV2.clsDbOperation
+                ' Dim objDatabasePA As New DataBaseCompV2.clsDbOperation
+
+                objDatabase.SPName = "sp_ExcelFile"
+                objDatabase.UDLFile = System.Environment.SystemDirectory & "\DatabasesConnections\" & gstrBackOfficeUDLName
+                objDatabase.ResultType = DB_Component_V2.DataBaseCompV2.clsDbOperation.enResultType.rtDataset
+                objParameters = New Collection
+                AddParameter("@InitialDate", DbType.DateTime, FecIni, ParameterDirection.Input)
+                AddParameter("@FinalDate", DbType.DateTime, FecFin, ParameterDirection.Input)
+
+                If objDatabase.ExecuteSP(objParameters) Then
+
+                    Dim dsClientes As DataSet
+                    dsClientes = objDatabase.Dataset
+<<<<<<< HEAD
+                    Dim oExcel As Object
+                    Dim oBook As Object
+                    Dim oSheet As Object
+                    Dim oSheet2 As Object
+
+                    'Start a new workbook in Excel.
+                    oExcel = CreateObject("Excel.Application")
+                    oBook = oExcel.Workbooks.Add
+
+                    oSheet = oBook.Worksheets(1)
+
+                    oSheet.Cells(1, 1) = "Tipo documento " 'Indicator,
+                    oSheet.Cells(1, 2) = "Numero documento " 'DocumentNumber,
+                    oSheet.Cells(1, 3) = "Fecha documento " 'DocumentDate,
+                    oSheet.Cells(1, 4) = "Estado de documento " 'DocStateId,
+                    oSheet.Cells(1, 5) = "TRM " 'TRM,
+                    oSheet.Cells(1, 6) = "Moneda " 'CoinIATACode,
+                    oSheet.Cells(1, 7) = "Fecha venta-remision " 'SaleDate,
+                    oSheet.Cells(1, 8) = "Numero de venta-remision " 'SaleNumber,
+                    oSheet.Cells(1, 9) = "Factura " 'invoiceNumber,
+                    oSheet.Cells(1, 10) = "Orden de servicio " 'serviceOrder,
+                    oSheet.Cells(1, 11) = "Fecha de expiración " 'ExpirationDate,
+                  
+                    oSheet.Cells(1, 12) = "Estado de factura " 'InvoiceDocStateId,
+                    oSheet.Cells(1, 13) = "Fecha de factura " 'InvoiceDate,
+                    oSheet.Cells(1, 14) = "Valor estado cta " ' BalanceValue,
+                    oSheet.Cells(1, 15) = "Tipo de venta " 'SalesTypeName,
+                    oSheet.Cells(1, 16) = "Cliente " 'CusName,
+                    oSheet.Cells(1, 17) = "Documento cliente " 'CusDocumentNumber,
+                    oSheet.Cells(1, 18) = "Telefono cliente " 'CusPhoneNumber,
+                    oSheet.Cells(1, 19) = "Direccion cliente " 'CusAddress,
+                    oSheet.Cells(1, 20) = "Grupo de cliente " 'CustomerGroup.Name as CustomerGroupName,
+                    oSheet.Cells(1, 21) = "Razon de viaje" ' CustomerReasonCodeName,
+                    oSheet.Cells(1, 22) = "Nombre del empleado del cliente " ' CustomerEmployeeName,
+                    oSheet.Cells(1, 23) = "Sucursal " ' TravelAgyBranchName, 
+                    oSheet.Cells(1, 24) = "Código IATA ciudad " ' CityBranchIATA, 
+                    oSheet.Cells(1, 25) = "Ciudad " 'CityBranchName, 
+                    oSheet.Cells(1, 26) = "Codigo IATA Sucursal " ' BranchIataCode,
+                    oSheet.Cells(1, 27) = "Nombre agencia " 'AgencyName,'
+                    oSheet.Cells(1, 28) = "Vendedor " 'SalesName,
+                    oSheet.Cells(1, 29) = "Tiqueteador " ' AgentName,
+                    oSheet.Cells(1, 30) = "Estado del producto " 'ProductStateId,
+                    oSheet.Cells(1, 31) = "Tarifa " 'Fare,
+                    oSheet.Cells(1, 32) = "Tarifa con impuestos " 'FareWithTaxes,
+                    oSheet.Cells(1, 33) = "Identificador tiquete " 'AmadeusValidationValue,
+                    oSheet.Cells(1, 34) = "Pasajero " 'Pax,
+                    oSheet.Cells(1, 35) = "Tipo pasajero " 'PaxType,
+                    oSheet.Cells(1, 36) = "Convenio " 'TourCode,
+                    oSheet.Cells(1, 37) = "Fecha de la reserva " 'ReferenceDate,
+                    oSheet.Cells(1, 38) = "Valor de la reserva " 'ReferenceValue,
+                    oSheet.Cells(1, 39) = "Codigo IATA Tiquete " ' TicketIATACode,
+                    oSheet.Cells(1, 40) = "Destino " ' DestinationName,
+                    oSheet.Cells(1, 41) = "Proveedor " 'SupName,
+                    oSheet.Cells(1, 42) = "Documento Proveedor " 'SupDocumentNumber,
+                    oSheet.Cells(1, 43) = "Código IATA del proveedor " 'supAmadeusIATACode,
+                    oSheet.Cells(1, 44) = "Acrónimo del proveedor " 'SupAcronym,
+                    oSheet.Cells(1, 45) = "SubProducto " 'SubProductName,
+                    oSheet.Cells(1, 46) = "Tipo SubProducto " 'SubProductTypeName,
+                    oSheet.Cells(1, 47) = "Producto " 'ProductId,
+                    oSheet.Cells(1, 48) = "Tipo Producto " 'ProductName,
+                    oSheet.Cells(1, 49) = "Itinerario " 'ProductTypeId,
+                    oSheet.Cells(1, 50) = "Fecha salida " 'ProdyctTypeName,
+                    oSheet.Cells(1, 51) = "Clase " 'Itinerary, 
+                    oSheet.Cells(1, 52) = "Número de trayectos " 'DepartureDate,
+                    oSheet.Cells(1, 53) = "Cento de costo " 'Class, 
+                    oSheet.Cells(1, 54) = "Nombre centro costo " 'SegmentNumber,
+                    oSheet.Cells(1, 55) = "Direccion centro costo " 'CCostCenterId,
+                    oSheet.Cells(1, 56) = "Telefono centro costo " 'costCenterName,
+                    oSheet.Cells(1, 57) = "Pago Credito " ' CostCenterAddress, 
+                    oSheet.Cells(1, 58) = "Pago Efectivo-Cheque " ' CostCenterPhone,
+                    oSheet.Cells(1, 59) = "Pago Credito Agencia " 'PagoCredito, 
+                    oSheet.Cells(1, 60) = "Numero adultos " 'PagoEfectivoCheque, 
+                    oSheet.Cells(1, 61) = "Numero niños " 'PagoCreditoAgencia, 
+                    oSheet.Cells(1, 62) = "Localizador " 'Localizador,
+                    oSheet.Cells(1, 63) = "Proveedor del servicio " ' PlanSupName,
+                    oSheet.Cells(1, 64) = "IVA " 'IvaValue, 
+                    oSheet.Cells(1, 65) = "Porcentaje IVA " ' IvaPercentage,
+                    oSheet.Cells(1, 66) = "Tasa impuestos " ' TasaTaxes, 
+                    oSheet.Cells(1, 67) = "Impuestos Gasolina " ' GasTaxes, 
+                    oSheet.Cells(1, 68) = "Otros impuestos " ' OtherTaxes, 
+                    oSheet.Cells(1, 69) = "Comision agencia " ' AgyCommissionVal, 
+                    oSheet.Cells(1, 70) = "Porcentaje Comision agencia " 'AgyComission,
+                    oSheet.Cells(1, 71) = "Ultimo Recibo " 'LastRC
+                    oSheet.Cells(1, 72) = "Pasajero Adicional " 'Pasajero Adicional
+                    oSheet.Cells(1, 73) = "No. Identificacion Pasajero Adicional  " 'Pasajero Adicional
+                    oSheet.Cells(1, 74) = "Tipo Identificación Pasajero Adicional  " 'Pasajero Adicional
+                    oSheet.Cells(1, 75) = "Observaciones de la Factura " 'ObservationInvoice
+                    oSheet.Cells(1, 76) = "Pasajeros Adicionales " ' Aditional pax
+                    oSheet.Cells(1, 77) = "Numero de Noches " 'Nights
+                    oSheet.Cells(1, 78) = "Numero de Dias " 'Days
+                    oSheet.Cells(1, 79) = "Fecha de Ingreso " 'Initial Date
+                    oSheet.Cells(1, 80) = "Fecha de Salida " 'Final Date
+                    oSheet.Cells(1, 81) = "Acomodacion " 'Accomodation
+                    oSheet.Cells(1, 82) = "Observaciones " 'Observations
+                    oSheet.Cells(1, 83) = "Vaucher " 'VoucherNumber
+                    oSheet.Cells(1, 84) = "Autorizacion " 'Authorization
+
+
+                    Dim pos As Integer = 2
+
+                    For i As Integer = 0 To dsClientes.Tables(0).Rows.Count - 1
+                        LlenarCeldas(dsClientes, oSheet, i, pos)
+
+                        ' objDatabasePA.SPName = "sp_ReadPasajerosAdicionales"
+
+                        ' objDatabasePA.UDLFile = System.Environment.SystemDirectory & "\DatabasesConnections\" & gstrBackOfficeUDLName
+                        '  objDatabasePA.ResultType = DB_Component_V2.DataBaseCompV2.clsDbOperation.enResultType.rtDataset
+                        objParametersPA = New Collection
+                        objParametersPA.Clear()
+                        AddParameterPA("@FileDetailsId", DbType.Int32, dsClientes.Tables(0).Rows(i)("FileDetailId"), ParameterDirection.Input)
+
+                        'If objDatabasePA.ExecuteSP(objParametersPA) Then
+
+                        '    Dim dsClientesPA As DataSet
+                        '    dsClientesPA = objDatabasePA.Dataset
+
+                        '    For ipa As Integer = 0 To dsClientesPA.Tables(0).Rows.Count - 1
+                        '        oSheet.Cells(i + pos, 72) = dsClientesPA.Tables(0).Rows(ipa)("NombreApellido")
+                        '        oSheet.Cells(i + pos, 73) = dsClientesPA.Tables(0).Rows(ipa)("NoDocumento")
+                        '        oSheet.Cells(i + pos, 74) = dsClientesPA.Tables(0).Rows(ipa)("TipoDocValue")
+                        '        If ipa < dsClientesPA.Tables(0).Rows.Count - 1 Then
+                        '            pos += 1
+                        '            LlenarCeldas(dsClientes, oSheet, i, pos)
+                        '            oSheet.Cells(i + pos, 31) = 0
+                        '            oSheet.Cells(i + pos, 32) = 0
+                        '            oSheet.Cells(i + pos, 38) = 0
+                        '            oSheet.Cells(i + pos, 57) = 0
+                        '            oSheet.Cells(i + pos, 58) = 0
+                        '            oSheet.Cells(i + pos, 59) = 0
+                        '            oSheet.Cells(i + pos, 64) = 0
+                        '            oSheet.Cells(i + pos, 65) = 0
+                        '            oSheet.Cells(i + pos, 66) = 0
+                        '            oSheet.Cells(i + pos, 67) = 0
+                        '            oSheet.Cells(i + pos, 68) = 0
+                        '            oSheet.Cells(i + pos, 69) = 0
+                        '            oSheet.Cells(i + pos, 70) = 0
+                        '        End If
+                        '    Next
+                        'End If
+                    Next
+                    oSheet.Cells.Select()
+                    oSheet.Cells.EntireColumn.AutoFit()
+
+=======
+>>>>>>> Version 2.4
+                    Dim saveDialog As New SaveFileDialog
+                    saveDialog.Filter = "Formato xls|*.xls"
+                    If (saveDialog.ShowDialog() = DialogResult.OK) And (saveDialog.FileName.Trim().Length <> 0) Then
+                        Dim fileName As String = saveDialog.FileName
+                        fileName = Replace(fileName, ".xls", "")
+                        fileName = fileName & ".xlsx"
+                        Dim workbook As Workbook = New Workbook()
+                        Dim sheet As Worksheet = workbook.Worksheets(0)
+                        sheet.InsertDataTable(dsClientes.Tables(0), True, 2, 1, -1, -1)
+                        workbook.SaveToFile(fileName, ExcelVersion.Version2013)
+
+                        Dim xlApp As Excel.Application = New Microsoft.Office.Interop.Excel.Application()
+                        xlApp.DisplayAlerts = False
+                        Dim filePath As String = fileName
+                        Dim xlWorkBook As Excel.Workbook = xlApp.Workbooks.Open(filePath, 0, False, 5, "", "",
+         False, Microsoft.Office.Interop.Excel.XlPlatform.xlWindows, "", True, False, 0,
+         True, False, False)
+                        Dim worksheets As Excel.Sheets = xlWorkBook.Worksheets
+                        Try
+                            worksheets("Evaluation Warning").Delete()
+                        Catch
+                        End Try
+                        Try
+                            worksheets("Sheet2").Delete()
+                        Catch
+                        End Try
+                        Try
+                            worksheets("Sheet3").Delete()
+                        Catch
+                        End Try
+
+                        Try
+                            CType(worksheets("Sheet1"), Microsoft.Office.Interop.Excel.Worksheet).Name = "Reporte Ventas"
+                        Catch
+                        End Try
+
+                        xlWorkBook.Save()
+                        xlWorkBook.Close()
+
+
+
+
+                        GC.Collect()
+                        MessageBox.Show("Generación Completa", "Reportes", MessageBoxButtons.OK, MessageBoxIcon.Exclamation)
+                    End If
+                End If
+
+
+            Catch ex As Exception
+                MsgBox(ex.Message)
+            End Try
+
+        End Function
+
+        Private Function AddParameter(ByVal Name As String, ByVal Type As DbType, ByVal Value As String, ByVal Direction As Data.ParameterDirection)
+            Dim oParam = New SqlClient.SqlParameter
+
+            oParam.ParameterName = Name
+            oParam.DbType = Type
+            oParam.Value = Value
+            oParam.Direction = Direction
+            objParameters.Add(oParam)
+
+        End Function
+
+        Private Function AddParameterPA(ByVal Name As String, ByVal Type As DbType, ByVal Value As String, ByVal Direction As Data.ParameterDirection)
+            Dim oParam = New SqlClient.SqlParameter
+
+            oParam.ParameterName = Name
+            oParam.DbType = Type
+            oParam.Value = Value
+            oParam.Direction = Direction
+            objParametersPA.Add(oParam)
+
+        End Function
+
+
+
+        Public Overrides Sub ToolBarClick(ByVal intButtomIndex As Integer)
+
+            Select Case intButtomIndex
+
+                Case 10 'Salir
+
+                    RaiseEvent Desechar(Me.tagID)
+                    Me.Dispose()
+
+            End Select
+
+        End Sub
+
+
+<<<<<<< HEAD
+                'oSheet.Cells(i + pos, 1) = dsClientes.Tables(0).Rows(i)("Indicator")
+                oSheet.Cells(i + pos, 2) = dsClientes.Tables(0).Rows(i)("DocumentNumber")
+                oSheet.Cells(i + pos, 3) = CDate(CDate(dsClientes.Tables(0).Rows(i)("DocumentDate")).ToString("dd/MM/yyyy"))
+                 Select Case dsClientes.Tables(0).Rows(i)("DocStateId")
+                    Case "1"
+                        oSheet.Cells(i + pos, 4) = "Activo"
+                    Case "2"
+                        oSheet.Cells(i + pos, 4) = "Anulado"
+                    Case "3"
+                        oSheet.Cells(i + pos, 4) = "Facturada"
+                End Select
+                oSheet.Cells(i + pos, 5) = dsClientes.Tables(0).Rows(i)("TRM")
+                oSheet.Cells(i + pos, 6) = dsClientes.Tables(0).Rows(i)("CoinIATACode")
+                oSheet.Cells(i + pos, 7) = CDate(CDate(dsClientes.Tables(0).Rows(i)("SaleDate")).ToString("dd/MM/yyyy"))
+                oSheet.Cells(i + pos, 8) = dsClientes.Tables(0).Rows(i)("SaleNumber")
+                oSheet.Cells(i + pos, 9) = dsClientes.Tables(0).Rows(i)("invoiceNumber")
+                oSheet.Cells(i + pos, 10) = dsClientes.Tables(0).Rows(i)("serviceOrder")
+                oSheet.Cells(i + pos, 11) = dsClientes.Tables(0).Rows(i)("ExpirationDate")
+                'oSheet.Cells(i + pos, 11) = dsClientes.Tables(0).Rows(i)("DocStateId")
+
+               
+                'oSheet.Cells(i + pos, 12) = dsClientes.Tables(0).Rows(i)("InvoiceDocStateId")
+
+                Select Case dsClientes.Tables(0).Rows(i)("InvoiceDocStateId")
+                    Case "1"
+                        oSheet.Cells(i + pos, 12) = "Activo"
+                    Case "2"
+                        oSheet.Cells(i + pos, 12) = "Anulado"
+                    Case "3"
+                        oSheet.Cells(i + pos, 12) = "Facturada"
+                End Select
+                oSheet.Cells(i + pos, 13) = dsClientes.Tables(0).Rows(i)("InvoiceDate")
+                oSheet.Cells(i + pos, 14) = dsClientes.Tables(0).Rows(i)("BalanceValue")
+                oSheet.Cells(i + pos, 15) = dsClientes.Tables(0).Rows(i)("SalesTypeName")
+                oSheet.Cells(i + pos, 16) = dsClientes.Tables(0).Rows(i)("CusName")
+                oSheet.Cells(i + pos, 17) = dsClientes.Tables(0).Rows(i)("CusDocumentNumber")
+                oSheet.Cells(i + pos, 18) = dsClientes.Tables(0).Rows(i)("CusPhoneNumber")
+                oSheet.Cells(i + pos, 19) = dsClientes.Tables(0).Rows(i)("CusAddress")
+                oSheet.Cells(i + pos, 20) = dsClientes.Tables(0).Rows(i)("CustomerGroupName")
+                oSheet.Cells(i + pos, 21) = dsClientes.Tables(0).Rows(i)("CustomerReasonCodeName")
+                oSheet.Cells(i + pos, 22) = dsClientes.Tables(0).Rows(i)("CustomerEmployeeName")
+                oSheet.Cells(i + pos, 23) = dsClientes.Tables(0).Rows(i)("TravelAgyBranchName")
+                oSheet.Cells(i + pos, 24) = dsClientes.Tables(0).Rows(i)("CityBranchIATA")
+                oSheet.Cells(i + pos, 25) = dsClientes.Tables(0).Rows(i)("CityBranchName")
+                oSheet.Cells(i + pos, 26) = dsClientes.Tables(0).Rows(i)("BranchIataCode")
+                oSheet.Cells(i + pos, 27) = dsClientes.Tables(0).Rows(i)("AgencyName")
+                oSheet.Cells(i + pos, 28) = dsClientes.Tables(0).Rows(i)("SalesName")
+                oSheet.Cells(i + pos, 29) = dsClientes.Tables(0).Rows(i)("AgentName")
+                'oSheet.Cells(i + pos, 30) = dsClientes.Tables(0).Rows(i)("ProductStateId")
+                Select Case dsClientes.Tables(0).Rows(i)("ProductStateId")
+                    Case "1"
+                        oSheet.Cells(i + pos, 30) = "Facturado"
+                    Case "2"
+                        oSheet.Cells(i + pos, 30) = "Por Facturar"
+                    Case "3"
+                        oSheet.Cells(i + pos, 30) = "Anulado"
+                    Case "4"
+                        oSheet.Cells(i + pos, 30) = "Reembolsado"
+                    Case "5"
+                        oSheet.Cells(i + pos, 30) = "En Proceso"
+                    Case "6"
+                        oSheet.Cells(i + pos, 30) = "Anulado Manualmente"
+                    Case "7"
+                        oSheet.Cells(i + pos, 30) = "Refacturado"
+                End Select
+                oSheet.Cells(i + pos, 31) = dsClientes.Tables(0).Rows(i)("Fare")
+                oSheet.Cells(i + pos, 32) = dsClientes.Tables(0).Rows(i)("FareWithTaxes")
+                oSheet.Cells(i + pos, 33) = dsClientes.Tables(0).Rows(i)("AmadeusValidationValue")
+                oSheet.Cells(i + pos, 34) = dsClientes.Tables(0).Rows(i)("Pax")
+                oSheet.Cells(i + pos, 35) = dsClientes.Tables(0).Rows(i)("PaxType")
+                oSheet.Cells(i + pos, 36) = dsClientes.Tables(0).Rows(i)("TourCode")
+                oSheet.Cells(i + pos, 37) = dsClientes.Tables(0).Rows(i)("ReferenceDate")
+                oSheet.Cells(i + pos, 38) = dsClientes.Tables(0).Rows(i)("ReferenceValue")
+                oSheet.Cells(i + pos, 39) = dsClientes.Tables(0).Rows(i)("TicketIATACode")
+                oSheet.Cells(i + pos, 40) = dsClientes.Tables(0).Rows(i)("DestinationName")
+                oSheet.Cells(i + pos, 41) = dsClientes.Tables(0).Rows(i)("SupName")
+                oSheet.Cells(i + pos, 42) = dsClientes.Tables(0).Rows(i)("SupDocumentNumber")
+                oSheet.Cells(i + pos, 43) = dsClientes.Tables(0).Rows(i)("supAmadeusIATACode")
+                oSheet.Cells(i + pos, 44) = dsClientes.Tables(0).Rows(i)("SupAcronym")
+                oSheet.Cells(i + pos, 45) = dsClientes.Tables(0).Rows(i)("SubProductName")
+                oSheet.Cells(i + pos, 46) = dsClientes.Tables(0).Rows(i)("SubProductTypeName")
+                oSheet.Cells(i + pos, 47) = dsClientes.Tables(0).Rows(i)("ProductName")
+                oSheet.Cells(i + pos, 48) = dsClientes.Tables(0).Rows(i)("ProdyctTypeName")
+                oSheet.Cells(i + pos, 49) = dsClientes.Tables(0).Rows(i)("Itinerary")
+                oSheet.Cells(i + pos, 50) = dsClientes.Tables(0).Rows(i)("DepartureDate")
+                oSheet.Cells(i + pos, 51) = dsClientes.Tables(0).Rows(i)("Class")
+                oSheet.Cells(i + pos, 52) = dsClientes.Tables(0).Rows(i)("SegmentNumber")
+                oSheet.Cells(i + pos, 53) = dsClientes.Tables(0).Rows(i)("CCostCenterId")
+                oSheet.Cells(i + pos, 54) = dsClientes.Tables(0).Rows(i)("costCenterName")
+                oSheet.Cells(i + pos, 55) = dsClientes.Tables(0).Rows(i)("CostCenterAddress")
+                oSheet.Cells(i + pos, 56) = dsClientes.Tables(0).Rows(i)("CostCenterPhone")
+                oSheet.Cells(i + pos, 57) = dsClientes.Tables(0).Rows(i)("PagoCredito")
+                oSheet.Cells(i + pos, 58) = dsClientes.Tables(0).Rows(i)("PagoEfectivoCheque")
+                oSheet.Cells(i + pos, 59) = dsClientes.Tables(0).Rows(i)("PagoCreditoAgencia")
+                oSheet.Cells(i + pos, 60) = dsClientes.Tables(0).Rows(i)("AdultsNumber")
+                oSheet.Cells(i + pos, 61) = dsClientes.Tables(0).Rows(i)("ChildrenNumber")
+                oSheet.Cells(i + pos, 62) = dsClientes.Tables(0).Rows(i)("Localizador")
+                oSheet.Cells(i + pos, 63) = dsClientes.Tables(0).Rows(i)("PlanSupName")
+                oSheet.Cells(i + pos, 64) = dsClientes.Tables(0).Rows(i)("IvaValue")
+                oSheet.Cells(i + pos, 65) = dsClientes.Tables(0).Rows(i)("IvaPercentage")
+                oSheet.Cells(i + pos, 66) = dsClientes.Tables(0).Rows(i)("TasaTaxes")
+                oSheet.Cells(i + pos, 67) = dsClientes.Tables(0).Rows(i)("GasTaxes")
+                oSheet.Cells(i + pos, 68) = dsClientes.Tables(0).Rows(i)("OtherTaxes")
+                oSheet.Cells(i + pos, 69) = dsClientes.Tables(0).Rows(i)("AgyCommissionVal")
+                oSheet.Cells(i + pos, 70) = dsClientes.Tables(0).Rows(i)("AgyComission")
+                oSheet.Cells(i + pos, 71) = dsClientes.Tables(0).Rows(i)("LastRC")
+                oSheet.Cells(i + pos, 75) = dsClientes.Tables(0).Rows(i)("ObservationInvoice")
+                oSheet.Cells(i + pos, 76) = dsClientes.Tables(0).Rows(i)("AditionalPax")
+                oSheet.Cells(i + pos, 77) = dsClientes.Tables(0).Rows(i)("Nights")
+                oSheet.Cells(i + pos, 78) = dsClientes.Tables(0).Rows(i)("Days")
+                oSheet.Cells(i + pos, 79) = dsClientes.Tables(0).Rows(i)("InitialDate")
+                oSheet.Cells(i + pos, 80) = dsClientes.Tables(0).Rows(i)("FinalDate")
+                oSheet.Cells(i + pos, 81) = dsClientes.Tables(0).Rows(i)("Accomodation")
+                oSheet.Cells(i + pos, 82) = dsClientes.Tables(0).Rows(i)("Observations")
+                oSheet.Cells(i + pos, 83) = dsClientes.Tables(0).Rows(i)("Voucher")
+                oSheet.Cells(i + pos, 84) = dsClientes.Tables(0).Rows(i)("VoucherAutorization")
+
+            Catch e As Exception
+            End Try
+        End Function
+
+
+        Private Sub btnCancelar_Click(sender As System.Object, e As System.EventArgs) Handles btnCancelar.Click
+
+        End Sub
+=======
+>>>>>>> Version 2.4
+    End Class
+End Namespace
+

@@ -1,0 +1,572 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>8.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{0C046720-6916-49DE-AEDC-F4A417A18C93}</ProjectGuid>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>AITM</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>VBScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE32Nav30</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>WinExe</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>AITM</RootNamespace>
+    <StartupObject>AITM.AITM.Initial</StartupObject>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>WindowsFormsWithCustomSubMain</MyType>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <TargetFrameworkProfile />
+    <PublishUrl>publish\</PublishUrl>
+    <Install>false</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>AITM.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile>app.config</ConfigurationOverrideFile>
+    <DefineConstants />
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>x86</PlatformTarget>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>AITM.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationManifest>My Project\app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Name>AccountingDocuments</Name>
+      <Project>{30382E7D-132E-43AE-826A-D4462829A9FC}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounting\Accounting.vbproj">
+      <Project>{3B844A62-B2F0-4BA2-A820-2EECEECCA2DE}</Project>
+      <Name>Accounting</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Name>Accounts</Name>
+      <Project>{A2C2D0D4-A24E-4E8C-AC13-F8CE91BCA0F3}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ActivitiesEconomics\ActivitiesEconomics.vbproj">
+      <Name>ActivitiesEconomics</Name>
+      <Project>{49041CC0-93DB-4847-8DBA-BC1491357E6A}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Administration\Administration.vbproj">
+      <Project>{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}</Project>
+      <Name>Administration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AirPorts\AirPorts.vbproj">
+      <Name>AirPorts</Name>
+      <Project>{E2B9D41A-0146-4C2E-88EC-BF9DD74C0652}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\AlternatingCodes\AlternatingCodes.vbproj">
+      <Name>AlternatingCodes</Name>
+      <Project>{45EF985C-2890-4331-B95E-B8B35466CF96}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\AnalisisOfPortfolio\AnalisisOfPortfolio.vbproj">
+      <Project>{76139D59-0CF2-44C1-8391-45919728A27B}</Project>
+      <Name>AnalisisOfPortfolio</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\appAgyBranchParameter\appAgyBranchParameter.vbproj">
+      <Name>appAgyBranchParameter</Name>
+      <Project>{48BC98C0-21A1-4339-B45A-001BE1DCE19C}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\AutomaticUpdate\AutomaticUpdate.vbproj">
+      <Project>{13468704-FE86-4A76-A224-6214D40B34AD}</Project>
+      <Name>AutomaticUpdate</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847AB-0BD5-41DF-A4E2-43634173A8B5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Name>BasicTables</Name>
+      <Project>{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing\Billing.vbproj">
+      <Project>{B2AE28B3-95F8-489C-9539-5A4E0506B27E}</Project>
+      <Name>Billing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing_TM\Billing_IO.vbproj">
+      <Project>{FC478CB8-EC47-44C3-A947-95DC52533131}</Project>
+      <Name>Billing_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Checks\Checks.vbproj">
+      <Name>Checks</Name>
+      <Project>{0810986F-BC1B-4034-AB0A-0ACFE3FF929B}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Cities\Cities.vbproj">
+      <Name>Cities</Name>
+      <Project>{73B01460-9901-4E46-BA35-D38BA301FE58}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ClassLibrary1\FeeCliente.vbproj">
+      <Project>{9DD1A260-C56C-4DA3-8267-0C5F5B0678AE}</Project>
+      <Name>FeeCliente</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\clsStatistics\clsStatistics.vbproj">
+      <Name>clsStatistics</Name>
+      <Project>{1A7E636D-042A-4198-B71D-FE8BE82FEE1E}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Coins\Coins.vbproj">
+      <Name>Coins</Name>
+      <Project>{8C2561BF-1E13-48EE-B067-4EE6F976C969}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Commision\Commision.vbproj">
+      <Project>{1EEDE843-8C83-432C-83E7-B9D25D0B9BDA}</Project>
+      <Name>Commision</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Commissions\Commissions.vbproj">
+      <Name>Commissions</Name>
+      <Project>{FA8F567D-A606-4086-8954-CF35C2FEB186}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Concepts\Concepts.vbproj">
+      <Name>Concepts</Name>
+      <Project>{234E8A29-13C5-4DFD-ABDF-7D802970CBF3}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ConsiBSP\ConsiBSP.vbproj">
+      <Name>ConsiBSP</Name>
+      <Project>{0CCF2BB8-0C28-4821-919B-AAEF5E91D977}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Name>CostCenters</Name>
+      <Project>{4AB26963-0048-4863-810C-1E96B61969ED}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableBudget\CountableBudget.vbproj">
+      <Name>CountableBudget</Name>
+      <Project>{FD98762A-1347-4B1E-B646-B89478370F44}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableCompanies\CountableCompanies.vbproj">
+      <Name>CountableCompanies</Name>
+      <Project>{7AB6A12F-BAE5-4B9F-88DE-F872EEF337FE}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Name>CountableMovement</Name>
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableReports\CountableReports.vbproj">
+      <Name>CountableReports</Name>
+      <Project>{72D8FFAE-9F73-47B8-A145-8E3612287FDF}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Countries\Countries.vbproj">
+      <Name>Countries</Name>
+      <Project>{112330B1-687E-455C-99BE-DD493A8812F1}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Name>Customer</Name>
+      <Project>{2BA044A4-40F7-4ECA-A04D-8402FBE35077}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CXP\CXP.vbproj">
+      <Name>CXP</Name>
+      <Project>{FD07CE6A-9AE1-411C-B59D-125B1BDA4157}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\CXP_IO\CXP_IO.vbproj">
+      <Project>{5B3AFFFC-EE7B-4B24-AD15-D6441E2C8DF8}</Project>
+      <Name>CXP_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DatosArchivoTxt\DatosArchivoTxt.vbproj">
+      <Name>DatosArchivoTxt</Name>
+      <Project>{F10F1E16-D31B-404A-8755-516395B21F89}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\DatosUniviajes\DatosUniviajes.vbproj">
+      <Name>DatosUniviajes</Name>
+      <Project>{93B354D3-552C-430C-BF88-23B6896A5436}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EmployeesCommissions\clsEmployeeCommission.vbproj">
+      <Name>clsEmployeeCommission</Name>
+      <Project>{7277E7BB-3AE1-4EFE-BC7C-73AF5F1B9C07}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Name>Employees</Name>
+      <Project>{ED8878BB-19E1-4401-BB35-C0F08DD9F9B7}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\FEEConfiguration\FEEConfiguration.vbproj">
+      <Name>FEEConfiguration</Name>
+      <Project>{70D52F93-0993-4771-86A1-6E590DE19319}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\FileDian\FileDian.vbproj">
+      <Name>FileDian</Name>
+      <Project>{1F84879E-F51B-4AB1-BEFF-1EED76A1D11A}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\FileParser\FileParser.vbproj">
+      <Name>FileParser</Name>
+      <Project>{3BC72EDA-EA87-42CB-A39D-9B23124E4E16}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\FillSabreU\FillSabreU.vbproj">
+      <Name>FillSabreU</Name>
+      <Project>{0BD85D36-C174-4313-A6D0-9929EC2D3C54}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\GenExcel\GenExcel.vbproj">
+      <Name>GenExcel</Name>
+      <Project>{6EF6406E-DF36-4BED-9179-5B579FC074CC}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\IATATables\IATATables.vbproj">
+      <Name>IATATables</Name>
+      <Project>{2F087194-8399-48C6-8676-9C07F1A68255}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ImportAccounting\ImportAccounting.vbproj">
+      <Name>ImportAccounting</Name>
+      <Project>{04F6BB40-30B8-4307-B225-3A286C944986}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Inflation\Inflation.vbproj">
+      <Name>Inflation</Name>
+      <Project>{338E501F-D08C-4E6A-ABF5-EB093F336AA3}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraConfiguration\IntegraConfiguration.vbproj">
+      <Project>{74503AE5-D153-4249-A733-D82F7B50CF7F}</Project>
+      <Name>IntegraConfiguration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Base\Integra_Base.vbproj">
+      <Project>{B8CFC837-F6E0-4870-98B4-F185DF8EF604}</Project>
+      <Name>Integra_Base</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Name>LogAuditoria</Name>
+      <Project>{3FC9677C-15D2-4575-914E-411F07101AC6}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\NewTreasury\NewTreasury.vbproj">
+      <Project>{F0FDCE41-9CF9-4705-AF7A-0893E86B1DD4}</Project>
+      <Name>NewTreasury</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Notes\Notes.vbproj">
+      <Project>{D9A19A9E-13B2-4EB1-9737-6A4FE4D26C66}</Project>
+      <Name>Notes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PortafolioManagement\PortafolioManagement.vbproj">
+      <Project>{01B86FFB-483E-4E0B-835C-74A4D05D68FC}</Project>
+      <Name>PortafolioManagement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\products\Products.vbproj">
+      <Name>Products</Name>
+      <Project>{64C19393-9824-4D52-96B5-E6B4472B555F}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\PUser\PUser.vbproj">
+      <Project>{1A4F8A3E-87D6-4F33-94A2-BF4D4E6D8F21}</Project>
+      <Name>PUser</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Registries\Registries.vbproj">
+      <Name>Registries</Name>
+      <Project>{65415543-1015-4FC6-83E7-A73D4E4D2C26}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ReportFormats\ReportFormats.vbproj">
+      <Name>ReportFormats</Name>
+      <Project>{6F32DF5F-2E54-4556-A43B-9C0B558A5EAD}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ReportsSales\ReportsSales.vbproj">
+      <Name>ReportsSales</Name>
+      <Project>{E1BEB45B-E9F9-48EE-910D-C9596A8E5807}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Reports\Reports.vbproj">
+      <Project>{ED40229C-D3F4-4560-B0F7-3624F3985461}</Project>
+      <Name>Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Name>Rol</Name>
+      <Project>{F82EC351-0315-417D-BD92-775F87AF9B46}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Sabre_IO\Sabre_IO.vbproj">
+      <Project>{BB343A4C-8B00-4580-ADD7-037360582627}</Project>
+      <Name>Sabre_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SalesBudget\SalesBudget.vbproj">
+      <Name>SalesBudget</Name>
+      <Project>{49083DE1-A594-4D4B-9C47-8E70F7C22093}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\SalesBudget_IO\SalesBudget_IO.vbproj">
+      <Project>{11CCBB94-8CB3-4D23-BAF2-AF37F460CE49}</Project>
+      <Name>SalesBudget_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\StockSpecial\StockSpecial.vbproj">
+      <Name>StockSpecial</Name>
+      <Project>{CFC446D5-EDBD-4928-BFE4-4A89CFF01F3C}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\StockTicket\StockTicket.vbproj">
+      <Name>StockTicket</Name>
+      <Project>{5D88B71A-45BF-431D-A083-B5A3F842259A}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Name>Suppliers</Name>
+      <Project>{AAB4EC76-22DD-4576-9213-FC89BD6D5276}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\TAReport\TAReport.vbproj">
+      <Project>{D5344254-396E-458B-8F5E-E91FB0AA8270}</Project>
+      <Name>TAReport</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Taxes\Taxes.vbproj">
+      <Name>Taxes</Name>
+      <Project>{C71A9EC5-2642-4546-84F3-A9F5DE5C0081}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Tesoreria\Tesoreria.vbproj">
+      <Name>Tesoreria</Name>
+      <Project>{A1D87C27-3132-4EEB-9AAD-8BF2A5A388D5}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Name>ThirdParties</Name>
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Transactions\Transactions.vbproj">
+      <Name>Transactions</Name>
+      <Project>{F22CA4B3-1FA0-4D18-A266-7D966A57784F}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\TravelAgencies\TravelAgencies.vbproj">
+      <Name>TravelAgencies</Name>
+      <Project>{FD5324DD-9B48-4B87-AD51-36D7661BE129}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryAccounts\TreasuryAccounts.vbproj">
+      <Name>TreasuryAccounts</Name>
+      <Project>{2B966DB4-5FE7-4111-8B5B-164D6F03DF86}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryConciliation\TreasuryConciliation.vbproj">
+      <Name>TreasuryConciliation</Name>
+      <Project>{78090EB4-D725-4805-BF96-3BC799B3AEF4}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury\Treasury.vbproj">
+      <Name>Treasury</Name>
+      <Project>{58C98A88-5A8B-4A26-BD1F-13F1E6F4C62C}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury_IO\Treasury_IO.vbproj">
+      <Project>{9EAEB45A-BEBE-4B04-9D00-C60891160358}</Project>
+      <Name>Treasury_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Users\Users.vbproj">
+      <Name>Users</Name>
+      <Project>{4F407DB5-58E8-43D8-A27D-E20B35DE0D40}</Project>
+      <Package>{F184B08F-C81C-45F6-A57F-5ABD9991F28F}</Package>
+    </ProjectReference>
+    <Reference Include="AppUpdater">
+      <Name>appupdater</Name>
+      <HintPath>..\References\appupdater.dll</HintPath>
+    </Reference>
+    <Reference Include="clsComboBoxColumn">
+      <Name>clsComboBoxColumn</Name>
+      <HintPath>..\References\clsComboBoxColumn.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.2000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <Private>True</Private>
+    </Reference>
+    <Reference Include="Interop.CRUFLntl">
+      <HintPath>..\..\..\BOS_INTEGRA\IntegraSolution\BACKOFFICE\bin\Interop.CRUFLntl.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Data.OracleClient" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing">
+      <Name>System.Drawing</Name>
+    </Reference>
+    <Reference Include="System.Management" />
+    <Reference Include="System.Windows.Forms">
+      <Name>System.Windows.Forms</Name>
+    </Reference>
+    <Reference Include="System.XML" />
+    <Reference Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Drawing" />
+    <Import Include="System.Windows.Forms" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Modules\Initial.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.config">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="My Project\app.manifest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+    <Service Include="{CF845C55-C321-4742-B673-E6212D061ED9}" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup />
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent />
+  </PropertyGroup>
+</Project>

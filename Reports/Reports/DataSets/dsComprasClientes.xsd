@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsComprasClientes" targetNamespace="http://tempuri.org/dsComprasClientes.xsd"
+	elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/dsComprasClientes.xsd"
+	xmlns:mstns="http://tempuri.org/dsComprasClientes.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsComprasClientes" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="ComprasClientes">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="AgencyName" type="xs:string" minOccurs="0" />
+							<xs:element name="CusName" type="xs:string" minOccurs="0" />
+							<xs:element name="CusDocumentNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="ProductTypename" type="xs:string" minOccurs="0" />
+							<xs:element name="Anio" type="xs:int" minOccurs="0" />
+							<xs:element name="Mes" type="xs:int" minOccurs="0" />
+							<xs:element name="Fare" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

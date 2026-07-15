@@ -1,0 +1,14 @@
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\bin\Debug\IntegraMenuUC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\bin\Debug\IntegraMenuUC.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\Controls\BarMenuControl.baml
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\Controls\BarMenuControl.g.cs
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\GeneratedInternalTypeHelper.g.cs
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC_MarkupCompile.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC_MarkupCompile.lref
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\Themes\Generic.baml
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.g.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.Properties.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\Debug\IntegraMenuUC.pdb

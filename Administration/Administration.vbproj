@@ -1,0 +1,1199 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Administration</RootNamespace>
+    <AssemblyName>Administration</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Administration.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Administration.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>Off</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>Off</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+    <UseWinFormsOutOfProcDesigner>True</UseWinFormsOutOfProcDesigner>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Amadeus.LATAM.MBO.DAL">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\Amadeus.LATAM.MBO.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="Amadeus.LATAM.MBO.Utilites">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\Amadeus.LATAM.MBO.Utilites.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Model">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.PDF">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.PDF.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Print">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Print.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Printing">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Printing.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="log4net, Version=1.2.10.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\Users\omar.rojas\Desktop\Office\Mercado_41\Entrega1\Paquete\Integra41\log4net.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Administration\AccountingDocuments\AccountingDocuments.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\AccountingDocuments\frmSearchOption.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ActivitiesEconomicas\ActivitiesEconomicas.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Airports\AirPorts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Airports\FrmSearchAirPorts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\BasicTable\BasicTable.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\BasicTable\DataDianElectronicBilling.Designer.vb">
+      <DependentUpon>DataDianElectronicBilling.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\BasicTable\DataDianElectronicBilling.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\BasicTable\ErrorEB21.Designer.vb">
+      <DependentUpon>ErrorEB21.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\BasicTable\ErrorEB21.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\BasicTable\ReenvioEB21.Designer.vb">
+      <DependentUpon>ReenvioEB21.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\BasicTable\ReenvioEB21.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\BasicTable\SendDocs.vb" />
+    <Compile Include="Administration\BasicTable\SendErrors.vb" />
+    <Compile Include="Administration\Budget of Sales\BudgetOfSales.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Cities\Cities.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Cities\CodigoDANE.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Cobro FEE\frmFEEConfiguration.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Commision\Agency\CommisionAgency.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Commision\Employee\CommisionEmployees.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Commision\Employee\CommisionEmployeesOne.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Commision\Employee\frmEmployeeCommission.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Commision\Employee\ValuesOfCommissionsOfEmployees.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Concepts\Concepts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Concepts\SearchConcepts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Consecutives\ConsecutiveOfDocuments.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\AccountCharacteristics\frmAccountCharacteristics.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Accounts\frmAccounts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Accounts\frmListConceptsBankAccountsPerAccount.Designer.vb">
+      <DependentUpon>frmListConceptsBankAccountsPerAccount.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Countable\Accounts\frmListConceptsBankAccountsPerAccount.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Accounts\frmSearchAccounts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\AlternatingCodes\frmAlternatingCodes.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\BusinessUnit\frmBusinessUnit.Designer.vb">
+      <DependentUpon>frmBusinessUnit.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Countable\BusinessUnit\frmBusinessUnit.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\CCAgency\frmAgencyCards.Designer.vb">
+      <DependentUpon>frmAgencyCards.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Countable\CCAgency\frmAgencyCards.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Companies\Budget\frmBudget.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Companies\frmCompanies.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\CostCenters\frmCenterCosts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Inflation\frmInflation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\InitialCountableBalances\frmInitialCountableBalances.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\LostAndUtilityAccounts\frmLostAndUtilityAccounts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Registries\frmRegistries.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Transactions\frmDifferedTransaction.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Transactions\frmDifferedTransactionsDetail.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Transactions\frmFixedTransactions.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countable\Transactions\frmTransactionsCountable.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Countries\Country.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\Customer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerCards.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerCenterCost.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerEmployeeID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerFEE.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerFeeSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerReasonCode.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerSub.Designer.vb">
+      <DependentUpon>CustomerSub.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Customer\CustomerSub.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\PersonLegalInfo.Designer.vb">
+      <DependentUpon>PersonLegalInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Customer\PersonLegalInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\PersonNaturalInfo.Designer.vb">
+      <DependentUpon>PersonNaturalInfo.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Customer\PersonNaturalInfo.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Customer\SubCustomer.Designer.vb">
+      <DependentUpon>SubCustomer.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Customer\SubCustomer.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Listados\frmOrderList.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Listados\frmOrderListClient.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Listados\ListReportAdmon.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Offices\Offices.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Products\frmListSubProductDescByProduct.Designer.vb">
+      <DependentUpon>frmListSubProductDescByProduct.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Products\frmListSubProductDescByProduct.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Products\frmPlanIncentivo.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Products\Products.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Products\SubProducts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Products\SubProductsBySupplier.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ResolutionChangeAgencyBranch\frmResolutionChangeAgencyBranch.designer.vb">
+      <DependentUpon>frmResolutionChangeAgencyBranch.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\ResolutionChangeAgencyBranch\frmResolutionChangeAgencyBranch.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ResolutionEB\frmSupporDocumentFE.Designer.vb">
+      <DependentUpon>frmSupporDocumentFE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\ResolutionEB\frmSupporDocumentFE.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ResolutionEB\frmResolutionEB.Designer.vb">
+      <DependentUpon>frmResolutionEB.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\ResolutionEB\frmResolutionEB.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Rol\frmRol.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\SalesOnline\frmRemarks.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\StockEspecial\FrmStockSpecial.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\AnnulTktRev.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\DeleteStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\frmAnulaTkt.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\NewStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\SearchStock.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\StockTicket\StockTicket.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmStatesFE.Designer.vb">
+      <DependentUpon>frmStatesFE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmStatesFE.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmSupplierFE.Designer.vb">
+      <DependentUpon>frmSupplierFE.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmSupplierFE.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmSupplierLogWebService.Designer.vb">
+      <DependentUpon>frmSupplierLogWebService.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\SupplierFE\frmSupplierLogWebService.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Supplier\Suppliers.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Supplier\SupplierSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Supplier\SupplierSub.Designer.vb">
+      <DependentUpon>SupplierSub.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Supplier\SupplierSub.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Taxes\Taxes.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ThirdPartiesModify\ThirdPartiesModify.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\ThirdPartiesModify\ThirdPartiesUnify.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyBranch\clsTASetup.vb" />
+    <Compile Include="Administration\SalesOnline\frmOfficeID.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\SalesOnline\frmOnline.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyBranch\frmTASetup.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyBranch\FrmTravelAgencyBranch.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\SalesOnline\frmSign.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyEmployees\EmployeeAdministrator.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyEmployees\Employees.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyEmployees\EmployeeSearch.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyEmployees\EmployeeSearchOne.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\TravelAgencyEmployees\EmployeesOne.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\Treasury\BankingAccounts.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Treasury\CheckStock.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Treasury\frmChecksFormats.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\TRM\clsTRM.vb" />
+    <Compile Include="Administration\TRM\frmTRM.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\UserMAC\frmSearchMAC.Designer.vb">
+      <DependentUpon>frmSearchMAC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\UserMAC\frmSearchMAC.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Administration\UserMAC\frmUserMAC.Designer.vb">
+      <DependentUpon>frmUserMAC.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\UserMAC\frmUserMAC.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Users\frmChangePasswordUser.designer.vb">
+      <DependentUpon>frmChangePasswordUser.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Administration\Users\frmChangePasswordUser.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Users\frmUsersRoles.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Administration\Users\rptUserRoles.vb">
+      <DependentUpon>rptUserRoles.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Administration\Users\Users.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Administration\AccountingDocuments\AccountingDocuments.resx">
+      <DependentUpon>AccountingDocuments.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\AccountingDocuments\frmSearchOption.resx">
+      <DependentUpon>frmSearchOption.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ActivitiesEconomicas\ActivitiesEconomicas.resx">
+      <DependentUpon>ActivitiesEconomicas.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Airports\AirPorts.resx">
+      <DependentUpon>AirPorts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Airports\FrmSearchAirPorts.resx">
+      <DependentUpon>FrmSearchAirPorts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\BasicTable\BasicTable.resx">
+      <DependentUpon>BasicTable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\BasicTable\DataDianElectronicBilling.resx">
+      <DependentUpon>DataDianElectronicBilling.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\BasicTable\ErrorEB21.resx">
+      <DependentUpon>ErrorEB21.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\BasicTable\ReenvioEB21.resx">
+      <DependentUpon>ReenvioEB21.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Budget of Sales\BudgetOfSales.resx">
+      <DependentUpon>BudgetOfSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Cities\Cities.resx">
+      <DependentUpon>Cities.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Cities\CodigoDANE.resx">
+      <DependentUpon>CodigoDANE.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Cobro FEE\frmFEEConfiguration.resx">
+      <DependentUpon>frmFEEConfiguration.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Commision\Agency\CommisionAgency.resx">
+      <DependentUpon>CommisionAgency.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Commision\Employee\CommisionEmployees.resx">
+      <DependentUpon>CommisionEmployees.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Commision\Employee\CommisionEmployeesOne.resx">
+      <DependentUpon>CommisionEmployeesOne.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Commision\Employee\frmEmployeeCommission.resx">
+      <DependentUpon>frmEmployeeCommission.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Commision\Employee\ValuesOfCommissionsOfEmployees.resx">
+      <DependentUpon>ValuesOfCommissionsOfEmployees.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Concepts\Concepts.resx">
+      <DependentUpon>Concepts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Concepts\SearchConcepts.resx">
+      <DependentUpon>SearchConcepts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Consecutives\ConsecutiveOfDocuments.resx">
+      <DependentUpon>ConsecutiveOfDocuments.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\AccountCharacteristics\frmAccountCharacteristics.resx">
+      <DependentUpon>frmAccountCharacteristics.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Accounts\frmAccounts.resx">
+      <DependentUpon>frmAccounts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Accounts\frmListConceptsBankAccountsPerAccount.resx">
+      <DependentUpon>frmListConceptsBankAccountsPerAccount.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Accounts\frmSearchAccounts.resx">
+      <DependentUpon>frmSearchAccounts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\AlternatingCodes\frmAlternatingCodes.resx">
+      <DependentUpon>frmAlternatingCodes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\BusinessUnit\frmBusinessUnit.resx">
+      <DependentUpon>frmBusinessUnit.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\CCAgency\frmAgencyCards.resx">
+      <DependentUpon>frmAgencyCards.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Companies\Budget\frmBudget.resx">
+      <DependentUpon>frmBudget.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Companies\frmCompanies.resx">
+      <DependentUpon>frmCompanies.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\CostCenters\frmCenterCosts.resx">
+      <DependentUpon>frmCenterCosts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Inflation\frmInflation.resx">
+      <DependentUpon>frmInflation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\InitialCountableBalances\frmInitialCountableBalances.resx">
+      <DependentUpon>frmInitialCountableBalances.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\LostAndUtilityAccounts\frmLostAndUtilityAccounts.resx">
+      <DependentUpon>frmLostAndUtilityAccounts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Registries\frmRegistries.resx">
+      <DependentUpon>frmRegistries.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Transactions\frmDifferedTransaction.resx">
+      <DependentUpon>frmDifferedTransaction.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Transactions\frmDifferedTransactionsDetail.resx">
+      <DependentUpon>frmDifferedTransactionsDetail.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Transactions\frmFixedTransactions.resx">
+      <DependentUpon>frmFixedTransactions.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countable\Transactions\frmTransactionsCountable.resx">
+      <DependentUpon>frmTransactionsCountable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Countries\Country.resx">
+      <DependentUpon>Country.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\Customer.resx">
+      <DependentUpon>Customer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerCards.resx">
+      <DependentUpon>CustomerCards.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerCenterCost.resx">
+      <DependentUpon>CustomerCenterCost.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerEmployeeID.resx">
+      <DependentUpon>CustomerEmployeeID.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerFEE.resx">
+      <DependentUpon>CustomerFEE.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerFeeSearch.resx">
+      <DependentUpon>CustomerFeeSearch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerReasonCode.resx">
+      <DependentUpon>CustomerReasonCode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerSearch.resx">
+      <DependentUpon>CustomerSearch.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\CustomerSub.resx">
+      <DependentUpon>CustomerSub.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\PersonLegalInfo.resx">
+      <DependentUpon>PersonLegalInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\PersonNaturalInfo.resx">
+      <DependentUpon>PersonNaturalInfo.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Customer\SubCustomer.resx">
+      <DependentUpon>SubCustomer.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Listados\frmOrderList.resx">
+      <DependentUpon>frmOrderList.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Listados\frmOrderListClient.resx">
+      <DependentUpon>frmOrderListClient.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Listados\ListReportAdmon.resx">
+      <DependentUpon>ListReportAdmon.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Offices\Offices.resx">
+      <DependentUpon>Offices.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Products\frmListSubProductDescByProduct.resx">
+      <DependentUpon>frmListSubProductDescByProduct.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Products\frmPlanIncentivo.resx">
+      <DependentUpon>frmPlanIncentivo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Products\Products.resx">
+      <DependentUpon>Products.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Products\SubProducts.resx">
+      <DependentUpon>SubProducts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Products\SubProductsBySupplier.resx">
+      <DependentUpon>SubProductsBySupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ResolutionChangeAgencyBranch\frmResolutionChangeAgencyBranch.resx">
+      <DependentUpon>frmResolutionChangeAgencyBranch.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ResolutionEB\frmSupporDocumentFE.resx">
+      <DependentUpon>frmSupporDocumentFE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ResolutionEB\frmResolutionEB.resx">
+      <DependentUpon>frmResolutionEB.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Rol\frmRol.resx">
+      <DependentUpon>frmRol.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SalesOnline\frmRemarks.resx">
+      <DependentUpon>frmRemarks.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockEspecial\FrmStockSpecial.resx">
+      <DependentUpon>FrmStockSpecial.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\AnnulTktRev.resx">
+      <DependentUpon>AnnulTktRev.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\DeleteStock.resx">
+      <DependentUpon>DeleteStock.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\frmAnulaTkt.resx">
+      <DependentUpon>frmAnulaTkt.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\NewStock.resx">
+      <DependentUpon>NewStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\SearchStock.resx">
+      <DependentUpon>SearchStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\StockTicket\StockTicket.resx">
+      <DependentUpon>StockTicket.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SupplierFE\frmSupplierFEStandar.resx">
+      <DependentUpon>frmSupplierFEStandar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SupplierFE\frmStatesFE.resx">
+      <DependentUpon>frmStatesFE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SupplierFE\frmSupplierFE.resx">
+      <DependentUpon>frmSupplierFE.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SupplierFE\frmSupplierLogWebService.resx">
+      <DependentUpon>frmSupplierLogWebService.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Supplier\Suppliers.resx">
+      <DependentUpon>Suppliers.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Supplier\SupplierSearch.resx">
+      <DependentUpon>SupplierSearch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Supplier\SupplierSub.resx">
+      <DependentUpon>SupplierSub.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Taxes\Taxes.resx">
+      <DependentUpon>Taxes.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ThirdPartiesModify\ThirdPartiesModify.resx">
+      <DependentUpon>ThirdPartiesModify.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\ThirdPartiesModify\ThirdPartiesUnify.resx">
+      <DependentUpon>ThirdPartiesUnify.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SalesOnline\frmOfficeID.resx">
+      <DependentUpon>frmOfficeID.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SalesOnline\frmOnline.resx">
+      <DependentUpon>frmOnline.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyBranch\frmTASetup.resx">
+      <DependentUpon>frmTASetup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyBranch\FrmTravelAgencyBranch.resx">
+      <DependentUpon>FrmTravelAgencyBranch.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\SalesOnline\frmSign.resx">
+      <DependentUpon>frmSign.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyEmployees\EmployeeAdministrator.resx">
+      <DependentUpon>EmployeeAdministrator.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyEmployees\Employees.resx">
+      <DependentUpon>Employees.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyEmployees\EmployeeSearch.resx">
+      <DependentUpon>EmployeeSearch.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyEmployees\EmployeeSearchOne.resx">
+      <DependentUpon>EmployeeSearchOne.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TravelAgencyEmployees\EmployeesOne.resx">
+      <DependentUpon>EmployeesOne.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Treasury\BankingAccounts.resx">
+      <DependentUpon>BankingAccounts.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Treasury\CheckStock.resx">
+      <DependentUpon>CheckStock.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Treasury\frmChecksFormats.resx">
+      <DependentUpon>frmChecksFormats.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\TRM\frmTRM.resx">
+      <DependentUpon>frmTRM.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\UserMAC\frmSearchMAC.resx">
+      <DependentUpon>frmSearchMAC.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\UserMAC\frmUserMAC.resx">
+      <DependentUpon>frmUserMAC.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Users\frmChangePasswordUser.resx">
+      <DependentUpon>frmChangePasswordUser.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Users\frmUsersRoles.resx">
+      <DependentUpon>frmUsersRoles.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Administration\Users\Users.resx">
+      <DependentUpon>Users.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Administration\Users\rptUserRoles.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptUserRoles.vb</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="app.config" />
+    <None Include="ClassDiagram1.cd" />
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="Administration\StockEspecial\MAIL03.ICO" />
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4CBD-B67C-F211BB35CE8B}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="bin\Debug\" />
+    <Folder Include="bin\Release\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382e7d-132e-43ae-826a-d4462829a9fc}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounting\Accounting.vbproj">
+      <Project>{3b844a62-b2f0-4ba2-a820-2eeceecca2de}</Project>
+      <Name>Accounting</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Project>{a2c2d0d4-a24e-4e8c-ac13-f8ce91bca0f3}</Project>
+      <Name>Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ActivitiesEconomics\ActivitiesEconomics.vbproj">
+      <Project>{49041cc0-93db-4847-8dba-bc1491357e6a}</Project>
+      <Name>ActivitiesEconomics</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AirPorts\AirPorts.vbproj">
+      <Project>{e2b9d41a-0146-4c2e-88ec-bf9dd74c0652}</Project>
+      <Name>AirPorts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AlternatingCodes\AlternatingCodes.vbproj">
+      <Project>{45ef985c-2890-4331-b95e-b8b35466cf96}</Project>
+      <Name>AlternatingCodes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AmadeusApi\AmadeusApi.vbproj">
+      <Project>{8d23888a-93bb-4e77-a896-595a7ed46a80}</Project>
+      <Name>AmadeusApi</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ApiDian\DianApiClient\DianApiClient.csproj">
+      <Project>{7ff3644d-0618-4950-9c5d-f010bd0c0393}</Project>
+      <Name>DianApiClient</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\appAgyBranchParameter\appAgyBranchParameter.vbproj">
+      <Project>{48bc98c0-21a1-4339-b45a-001be1dce19c}</Project>
+      <Name>appAgyBranchParameter</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847ab-0bd5-41df-a4e2-43634173a8b5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Project>{88bfda5f-28f9-412a-acb4-55f0f2b3ebfc}</Project>
+      <Name>BasicTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing\Billing.vbproj">
+      <Project>{b2ae28b3-95f8-489c-9539-5a4e0506b27e}</Project>
+      <Name>Billing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing_TM\Billing_IO.vbproj">
+      <Project>{fc478cb8-ec47-44c3-a947-95dc52533131}</Project>
+      <Name>Billing_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BusinessUnit\BusinessUnit.vbproj">
+      <Project>{2873d17e-6321-4fec-b1db-4bf590193dbe}</Project>
+      <Name>BusinessUnit</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Checks\Checks.vbproj">
+      <Project>{0810986f-bc1b-4034-ab0a-0acfe3ff929b}</Project>
+      <Name>Checks</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Cities\Cities.vbproj">
+      <Project>{73b01460-9901-4e46-ba35-d38ba301fe58}</Project>
+      <Name>Cities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ClassLibrary1\FeeCliente.vbproj">
+      <Project>{9dd1a260-c56c-4da3-8267-0c5f5b0678ae}</Project>
+      <Name>FeeCliente</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Commissions\Commissions.vbproj">
+      <Project>{fa8f567d-a606-4086-8954-cf35c2feb186}</Project>
+      <Name>Commissions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Concepts\Concepts.vbproj">
+      <Project>{234e8a29-13c5-4dfd-abdf-7d802970cbf3}</Project>
+      <Name>Concepts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Project>{4ab26963-0048-4863-810c-1e96b61969ed}</Project>
+      <Name>CostCenters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableBudget\CountableBudget.vbproj">
+      <Project>{fd98762a-1347-4b1e-b646-b89478370f44}</Project>
+      <Name>CountableBudget</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableCompanies\CountableCompanies.vbproj">
+      <Project>{7ab6a12f-bae5-4b9f-88de-f872eef337fe}</Project>
+      <Name>CountableCompanies</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{bc4309e8-7d37-4a56-a416-16399341e55b}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Countries\Countries.vbproj">
+      <Project>{112330b1-687e-455c-99be-dd493a8812f1}</Project>
+      <Name>Countries</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2ba044a4-40f7-4eca-a04d-8402fbe35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{d4c2bbfa-a036-4ae1-8312-0a16000def15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\EmployeesCommissions\clsEmployeeCommission.vbproj">
+      <Project>{7277e7bb-3ae1-4efe-bc7c-73af5f1b9c07}</Project>
+      <Name>clsEmployeeCommission</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Project>{ed8878bb-19e1-4401-bb35-c0f08dd9f9b7}</Project>
+      <Name>Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FEEConfiguration\FEEConfiguration.vbproj">
+      <Project>{70D52F93-0993-4771-86A1-6E590DE19319}</Project>
+      <Name>FEEConfiguration</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FError\FError.vbproj">
+      <Project>{b88d768f-8d75-416a-aff4-dae0a34327d9}</Project>
+      <Name>FError</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IATATables\IATATables.vbproj">
+      <Project>{2f087194-8399-48c6-8676-9c07f1a68255}</Project>
+      <Name>IATATables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Inflation\Inflation.vbproj">
+      <Project>{338e501f-d08c-4e6a-abf5-eb093f336aa3}</Project>
+      <Name>Inflation</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraElectronicBilling\IntegraElectronicBilling.csproj">
+      <Project>{FE154F8C-EACD-4A06-B653-C3C94CC7578E}</Project>
+      <Name>IntegraElectronicBilling</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExceptions\IntegraExceptions.vbproj">
+      <Project>{c8adb045-8b9f-4511-8cd2-a98a988b29ce}</Project>
+      <Name>IntegraExceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUC\IntegraMenuUC.csproj">
+      <Project>{a9b9c883-a2dc-4365-b25d-872eebe4007c}</Project>
+      <Name>IntegraMenuUC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ed4e20-0216-4db9-8943-176c2a82b2a4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraServices\IntegraServices.csproj">
+      <Project>{1c38e399-eaf4-4826-bec5-6510af052eed}</Project>
+      <Name>IntegraServices</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraTypes\IntegraTypes.csproj">
+      <Project>{1386492A-1112-4218-951E-121E16C1BE28}</Project>
+      <Name>IntegraTypes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraUtil\IntegraUtil.csproj">
+      <Project>{9e24ea2e-69e7-47b7-bb87-5020f0c19634}</Project>
+      <Name>IntegraUtil</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Base\Integra_Base.vbproj">
+      <Project>{b8cfc837-f6e0-4870-98b4-f185df8ef604}</Project>
+      <Name>Integra_Base</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127de481-879e-4206-9d60-e767d9c3fc04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3fc9677c-15d2-4575-914e-411f07101ac6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\products\Products.vbproj">
+      <Project>{64c19393-9824-4d52-96b5-e6b4472b555f}</Project>
+      <Name>Products</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\PUser\PUser.vbproj">
+      <Project>{1a4f8a3e-87d6-4f33-94a2-bf4d4e6d8f21}</Project>
+      <Name>PUser</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\RCOnline\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj">
+      <Project>{51CBEA03-D3AB-4630-8700-C32931774A5F}</Project>
+      <Name>AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Registries\Registries.vbproj">
+      <Project>{65415543-1015-4fc6-83e7-a73d4e4d2c26}</Project>
+      <Name>Registries</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Reports\Reports.vbproj">
+      <Project>{ED40229C-D3F4-4560-B0F7-3624F3985461}</Project>
+      <Name>Reports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Project>{f82ec351-0315-417d-bd92-775f87af9b46}</Project>
+      <Name>Rol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SalesOnline\SalesOnline.vbproj">
+      <Project>{CDB1C194-990F-4E75-8EB7-45157FC1ECE9}</Project>
+      <Name>SalesOnline</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\StockSpecial\StockSpecial.vbproj">
+      <Project>{cfc446d5-edbd-4928-bfe4-4a89cff01f3c}</Project>
+      <Name>StockSpecial</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\StockTicket\StockTicket.vbproj">
+      <Project>{5d88b71a-45bf-431d-a083-b5a3f842259a}</Project>
+      <Name>StockTicket</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Project>{aab4ec76-22dd-4576-9213-fc89bd6d5276}</Project>
+      <Name>Suppliers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Taxes\Taxes.vbproj">
+      <Project>{c71a9ec5-2642-4546-84f3-a9f5de5c0081}</Project>
+      <Name>Taxes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{e031525b-72c4-4023-873a-e16036cda835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Transactions\Transactions.vbproj">
+      <Project>{f22ca4b3-1fa0-4d18-a266-7d966a57784f}</Project>
+      <Name>Transactions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TravelAgencies\TravelAgencies.vbproj">
+      <Project>{fd5324dd-9b48-4b87-ad51-36d7661be129}</Project>
+      <Name>TravelAgencies</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryAccounts\TreasuryAccounts.vbproj">
+      <Project>{2b966db4-5fe7-4111-8b5b-164d6f03df86}</Project>
+      <Name>TreasuryAccounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Users\Users.vbproj">
+      <Project>{4f407db5-58e8-43d8-a27d-e20b35de0d40}</Project>
+      <Name>Users</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WebServiceSupplierEB\WebServiceSupplierEB.csproj">
+      <Project>{22918d53-62f9-4025-957f-0290df94f305}</Project>
+      <Name>WebServiceSupplierEB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

@@ -1,0 +1,658 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="Administration.Administration.frmAccountingDocuments" Collapsed="true">
+    <Position X="12.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQBBAEAEMCAAQBAACQCAAhiCAAAYAQIAACAAAECgBAQ=</HashCode>
+      <FileName>Administration\AccountingDocuments\AccountingDocuments.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchOption" Collapsed="true">
+    <Position X="14.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACgAQAAAAACAAAACAAAAAAAAAAAAAEBIQAA=</HashCode>
+      <FileName>Administration\AccountingDocuments\frmSearchOption.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.FrmActivitiesEconomicas" Collapsed="true">
+    <Position X="16.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CAFgAAAEMCIASAAAiQGBAgACAAQ4oQAAACBAAEAgBAA=</HashCode>
+      <FileName>Administration\ActivitiesEconomicas\ActivitiesEconomicas.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmAirports" Collapsed="true">
+    <Position X="0.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAgIEICAAQgYACACAAggCAgE4IwIAACgAAECiAAQ=</HashCode>
+      <FileName>Administration\Airports\AirPorts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.FrmsearchAirport" Collapsed="true">
+    <Position X="5.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAEAgCAAAAAACQCBAAEGIIAQYAAgAAgAAACIAAA=</HashCode>
+      <FileName>Administration\Airports\FrmSearchAirPorts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmBasicTable" Collapsed="true">
+    <Position X="7.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQBBQEAEICAAQBAACQCAAgiCAAAYAQIAACAAA0AgBAU=</HashCode>
+      <FileName>Administration\BasicTable\BasicTable.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmBudgetOfSales" Collapsed="true">
+    <Position X="11" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EQBAAAAEACAAYAAACQCAAkoCAAA4AQIAACAAAAAgAAQ=</HashCode>
+      <FileName>Administration\Budget of Sales\BudgetOfSales.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCities" Collapsed="true">
+    <Position X="2.35" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAJAoABEICAAQmAAiRCQQggCAAA4IwIAACAAAECgCAQ=</HashCode>
+      <FileName>Administration\Cities\Cities.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCodigoDANE" Collapsed="true">
+    <Position X="4" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABQoAAEICAAQAEACBCAAgAKAAD4IQYAAAFAAkCACAA=</HashCode>
+      <FileName>Administration\Cities\CodigoDANE.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmFEEConfiguration" Collapsed="true">
+    <Position X="5.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAAAAAIAECIAUIgARACIAAASAACAICEAAABAAEAACAA=</HashCode>
+      <FileName>Administration\Cobro FEE\frmFEEConfiguration.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCommisionAgency" Collapsed="true">
+    <Position X="5.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CCBAgAoFMCAASAIACACAAggCBhV4IQAACGgAAAAqAAA=</HashCode>
+      <FileName>Administration\Commision\Agency\CommisionAgency.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCommisionEmployees" Collapsed="true">
+    <Position X="7.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EhBQIAAUYiAAQDIBiAGBAkYCD4X4IZAACCAEAgAogAg=</HashCode>
+      <FileName>Administration\Commision\Employee\CommisionEmployees.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCommisionEmployeesOne" Collapsed="true">
+    <Position X="9.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EhBQIAAUYiAAQDIBCAGBAgYCDwX4IZAACCAEAgAoAAg=</HashCode>
+      <FileName>Administration\Commision\Employee\CommisionEmployeesOne.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmEmployeeCommission" Collapsed="true">
+    <Position X="14.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>aXZDHCQMCKAYSBBASAbBZ5FGIgz8CwjkACSAQEjcBgE=</HashCode>
+      <FileName>Administration\Commision\Employee\frmEmployeeCommission.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmValuesOfCommissionsOfEmployees" Collapsed="true">
+    <Position X="14.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABAAAAAECAASAAACBCAAgACgAz4AwAAAgBAilAIAwA=</HashCode>
+      <FileName>Administration\Commision\Employee\ValuesOfCommissionsOfEmployees.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmConcepts" Collapsed="true">
+    <Position X="12.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ECZMAMAldCEAQAAACQCAA4wDAB74IxBBACCEAVEoxqQ=</HashCode>
+      <FileName>Administration\Concepts\Concepts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchConcepts" Collapsed="true">
+    <Position X="7.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAAAAIAAAKQgBAAAAACQAQAGAABAIIAAAAAAAAgAEAA=</HashCode>
+      <FileName>Administration\Concepts\SearchConcepts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmConsecutiveOfDocuments" Collapsed="true">
+    <Position X="14.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABAJAIMACAAQJgACQSAAiAKAAB4AQAoACgAAEAgAAA=</HashCode>
+      <FileName>Administration\Consecutives\ConsecutiveOfDocuments.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmAccountCharacteristics" Collapsed="true">
+    <Position X="11" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kABFAAAEACAAQAAIiQSAAgAKAAAoIQEAACAAIUAgECQ=</HashCode>
+      <FileName>Administration\Countable\AccountCharacteristics\frmAccountCharacteristics.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmAccounts" Collapsed="true">
+    <Position X="14.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kR5JcCIEkrAC/wApCaaDE2DmeCeYuwSEMSMaPUQwkC0=</HashCode>
+      <FileName>Administration\Countable\Accounts\frmAccounts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmListConceptsBankAccountsPerAccount" Collapsed="true">
+    <Position X="12.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAACAAKAAAAgABACAQBACAAAAAAAAAAAAAAEAAAA=</HashCode>
+      <FileName>Administration\Countable\Accounts\frmListConceptsBankAccountsPerAccount.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchAccounts" Collapsed="true">
+    <Position X="4" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAABAABAGAgAAAAAACQAAACAAABoACAAAACAAEAAAA=</HashCode>
+      <FileName>Administration\Countable\Accounts\frmSearchAccounts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmAlternatingCodes" Collapsed="true">
+    <Position X="2.35" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kQBBAAAEACAAQAAIiQSAAgAKAABoIQIAACAAAEAgECQ=</HashCode>
+      <FileName>Administration\Countable\AlternatingCodes\frmAlternatingCodes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmBudget" Collapsed="true">
+    <Position X="9.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ADtIGAA8EiAGQBBAWQCkpyHCgo34MwhgAmDgZkMyA0I=</HashCode>
+      <FileName>Administration\Countable\Companies\Budget\frmBudget.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCompanies" Collapsed="true">
+    <Position X="11" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kABBAwAEFCAgQIAomQSCggBKABD4IwAEAiAAAEAgECQ=</HashCode>
+      <FileName>Administration\Countable\Companies\frmCompanies.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCenterCosts" Collapsed="true">
+    <Position X="12.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kQBBAAAEACAAQAAIiQSEAgAKAAB4IQIAACAAAEAgECQ=</HashCode>
+      <FileName>Administration\Countable\CostCenters\frmCenterCosts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmInflation" Collapsed="true">
+    <Position X="9.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kABBgAAEECAAQAAIiQzAAgAKAAF4IQAAAGCACEAgGAA=</HashCode>
+      <FileName>Administration\Countable\Inflation\frmInflation.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmInitialCountableBalances" Collapsed="true">
+    <Position X="11" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>NvEBACUIVycCS4XgwASxC4COAC37O0lEJQSCAUcIFBQ=</HashCode>
+      <FileName>Administration\Countable\InitialCountableBalances\frmInitialCountableBalances.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmLostAndUtilityAccounts" Collapsed="true">
+    <Position X="0.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAgCAAFSAISAgAAgChQEsCABBACIyE7AUAAUEKEAA=</HashCode>
+      <FileName>Administration\Countable\LostAndUtilityAccounts\frmLostAndUtilityAccounts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmRegistries" Collapsed="true">
+    <Position X="16.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EAhNgIEEMCAASAAAiQKAAwACAAb4IwAAEGACBFAgACQ=</HashCode>
+      <FileName>Administration\Countable\Registries\frmRegistries.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmDifferedTransaction" Collapsed="true">
+    <Position X="11" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ETBBAohMEKCAW4IA2UCEg6sKAg74owKkCKABAAAwASY=</HashCode>
+      <FileName>Administration\Countable\Transactions\frmDifferedTransaction.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmDifferedTransactionsDetail" Collapsed="true">
+    <Position X="12.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAoIACIiRCCJAAJFCECUwAACBgAAIAHgAIIABQFIACA=</HashCode>
+      <FileName>Administration\Countable\Transactions\frmDifferedTransactionsDetail.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmFixedTransactions" Collapsed="true">
+    <Position X="7.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>FKRJIAAWMTIAQIAEmwCQI0BCAg75IwJgACCCBEAgQGQ=</HashCode>
+      <FileName>Administration\Countable\Transactions\frmFixedTransactions.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmTransactionsCountable" Collapsed="true">
+    <Position X="2.35" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kQBBAAAEACAAQAAIiQSAAgAKAAA4IQIAACAAAEAhECQ=</HashCode>
+      <FileName>Administration\Countable\Transactions\frmTransactionsCountable.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCountry" Collapsed="true">
+    <Position X="16.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQBAAAAEcCAAQACACQGAAgACAAAYIQMAIGCAAEAgAAQ=</HashCode>
+      <FileName>Administration\Countries\Country.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCustomer" Collapsed="true">
+    <Position X="0.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>wCdbjiqs8qBJRYzoCYayXwkWAhD7IEgwgiAMAEZ8HRA=</HashCode>
+      <FileName>Administration\Customer\Customer.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCustomerCards" Collapsed="true">
+    <Position X="2.35" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>9CBMEIgFJCgAYQBQCQCIAgASUBD8KRgSAaAAAAAgEEQ=</HashCode>
+      <FileName>Administration\Customer\CustomerCards.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCustomerCenterCost" Collapsed="true">
+    <Position X="4" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ESJCAAAkNCECYQAgCYCABgAKRAj4AxAAACgQAAAgAAQ=</HashCode>
+      <FileName>Administration\Customer\CustomerCenterCost.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCustomerEmployeeID" Collapsed="true">
+    <Position X="5.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ESNAAAEkNCEAYQAACwCAhiACQAD4IRAAACAAAAAgAAY=</HashCode>
+      <FileName>Administration\Customer\CustomerEmployeeID.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.CustomerFEE" Collapsed="true">
+    <Position X="7.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ECBQIQQFEDAAWABoGCSABgAKgJD4IQgAAyIAGEAAQgQ=</HashCode>
+      <FileName>Administration\Customer\CustomerFEE.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.CustomerFeeSearch" Collapsed="true">
+    <Position X="9.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAACMgAAAAAACQAAACAAAAoAAAAIACAAEAAAA=</HashCode>
+      <FileName>Administration\Customer\CustomerFeeSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCustomerReasonCode" Collapsed="true">
+    <Position X="7.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ESJAAAAkJCEAYQAACQCABgACwEH4IZAAACAAAAEgBQQ=</HashCode>
+      <FileName>Administration\Customer\CustomerReasonCode.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchCustomer" Collapsed="true">
+    <Position X="9.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAMAAACMgAAACAACQoAACAAAAqAAAAICCAAEAAAA=</HashCode>
+      <FileName>Administration\Customer\CustomerSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmOrderList" Collapsed="true">
+    <Position X="9.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AIEAAAAQACIAAAkBJACAAECCAABACAIAAUQAEgAAEAA=</HashCode>
+      <FileName>Administration\Listados\frmOrderList.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmOrderListClient" Collapsed="true">
+    <Position X="11" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AoEEADIQTGIACAkJJAOABQCGAABQaAIEAUQCEgAAECM=</HashCode>
+      <FileName>Administration\Listados\frmOrderListClient.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmListReportAdmon" Collapsed="true">
+    <Position X="14.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CoACCAQQCDIAaCiJBAGZCAACBAAAggqODAiAEEAMkAE=</HashCode>
+      <FileName>Administration\Listados\ListReportAdmon.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmOffices" Collapsed="true">
+    <Position X="5.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kwXhQMB0GKg6QEAgCQKAM0ADACD5IICgADkEkEAAAAQ=</HashCode>
+      <FileName>Administration\Offices\Offices.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmListSubProductDescByProduct" Collapsed="true">
+    <Position X="16.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAgABACIAACCAAAAIAAIAAAAgAAAAAA=</HashCode>
+      <FileName>Administration\Products\frmListSubProductDescByProduct.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmPlanIncentivo" Collapsed="true">
+    <Position X="12.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CQBAEAwEACIAWABQCQCAAwACgAD4JTBAACIAAEBAAgA=</HashCode>
+      <FileName>Administration\Products\frmPlanIncentivo.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmProducts" Collapsed="true">
+    <Position X="14.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EmJAgIAWICAAYAAACQiEAggCAAI4IAAAACAQAEAwAAA=</HashCode>
+      <FileName>Administration\Products\Products.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSubProducts" Collapsed="true">
+    <Position X="5.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EmJOiKAkMCAwQCMAiQCIQwgCQQ74K5AAACgEkNKyRAA=</HashCode>
+      <FileName>Administration\Products\SubProducts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSubProductsBySupplier" Collapsed="true">
+    <Position X="7.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>HABAAQSMsCgAQKIBSACACwAGBQX4IQAECCAEAEAoCAA=</HashCode>
+      <FileName>Administration\Products\SubProductsBySupplier.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmResolutionChangeAgencyBranch" Collapsed="true">
+    <Position X="0.5" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABBBAAEMCAESAAAjQCAAgAiAAA4IQAAACAAAEEABAQ=</HashCode>
+      <FileName>Administration\ResolutionChangeAgencyBranch\frmResolutionChangeAgencyBranch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmRol" Collapsed="true">
+    <Position X="2.35" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AACBgKAANSAlQAAAiACAAgACAAA4AEAgAAAAcEAAGAA=</HashCode>
+      <FileName>Administration\Rol\frmRol.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmOfficeID" Collapsed="true">
+    <Position X="4" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAiIAAAAAAACQAAgCAACAQAAAEIAgAAAAAAA=</HashCode>
+      <FileName>Administration\SalesOnline\frmOfficeID.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmOnline" Collapsed="true">
+    <Position X="7.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>SqJDbKhBACFAV4JEKEDBgSAjS5AHZANQAJQuME6fAaE=</HashCode>
+      <FileName>Administration\SalesOnline\frmOnline.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSign" Collapsed="true">
+    <Position X="0.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAAgAAECIAAAgABACQAAACAQAAAQAAAIAgAAAAAAA=</HashCode>
+      <FileName>Administration\SalesOnline\frmSign.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.FrmStockSpecial" Collapsed="true">
+    <Position X="2.35" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>CABBEAAEMCAQSAAQCQGMAgEaBQV5ISBgCjQAAFBoAAA=</HashCode>
+      <FileName>Administration\StockEspecial\FrmStockSpecial.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.AnnulTktRev" Collapsed="true">
+    <Position X="0.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAADAhMCAAQABAAAGAAAACBAAAoABAAAEAEFEAAAA=</HashCode>
+      <FileName>Administration\StockTicket\AnnulTktRev.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmDeleteStock" Collapsed="true">
+    <Position X="9.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BWiEBBkANCAgAQAAEBCQIRACYQSAIQQAAAAiEBAIAAA=</HashCode>
+      <FileName>Administration\StockTicket\DeleteStock.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmAnulaTkt" Collapsed="true">
+    <Position X="4" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAiCBAhMCAQQADAgAGCGBACBACSoABAAAEBEFUACAA=</HashCode>
+      <FileName>Administration\StockTicket\frmAnulaTkt.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmNewStock" Collapsed="true">
+    <Position X="2.35" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>oAwAEACAICggACCQIACUICAjBAYAJAAoAKIAAAIJAQk=</HashCode>
+      <FileName>Administration\StockTicket\NewStock.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchStock" Collapsed="true">
+    <Position X="16.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AMIAABAiZCAgAAAAAACQAAICIAAAIQQgAAAAEAAgAEA=</HashCode>
+      <FileName>Administration\StockTicket\SearchStock.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmStockTicket" Collapsed="true">
+    <Position X="4" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MyBBAAAEACASQCAAKQGAAggCAAz4CwAAFCAAAEAkAQQ=</HashCode>
+      <FileName>Administration\StockTicket\StockTicket.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSuppliers" Collapsed="true">
+    <Position X="9.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABDAAgMMKAAQAAACQaCBkiSFhC6IwJwhCSNIEIlEAA=</HashCode>
+      <FileName>Administration\Supplier\Suppliers.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSupplierSearch" Collapsed="true">
+    <Position X="11" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAAACMgAAAAAACQAAACAAAAoAAAAIACAAEAAAA=</HashCode>
+      <FileName>Administration\Supplier\SupplierSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmTaxes" Collapsed="true">
+    <Position X="14.5" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EQBUgAAksiQAQBIACACYQggKAAV4JQEABiCAAEEgIAQ=</HashCode>
+      <FileName>Administration\Taxes\Taxes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmThirdPartiesModify" Collapsed="true">
+    <Position X="0.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>BABIAAQAMCAAQAEACACAAAACIgABAAAEAACEAEAIgAA=</HashCode>
+      <FileName>Administration\ThirdPartiesModify\ThirdPartiesModify.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.ThirdPartiesUnify" Collapsed="true">
+    <Position X="2.35" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>DADIAAQAOCAAQAEAAgCEABAiIgABAQAAAEAAAEAgAAA=</HashCode>
+      <FileName>Administration\ThirdPartiesModify\ThirdPartiesUnify.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.clsTASetup" Collapsed="true">
+    <Position X="4" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAIAAAAAAACAAAAQAAAAAAAAAIAIAAAAAABAAAAA=</HashCode>
+      <FileName>Administration\TravelAgencyBranch\clsTASetup.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmTASetup" Collapsed="true">
+    <Position X="12.75" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAABgAoCECAAQCBBAQCACAASAAQAIAAgAEgAAEAAVAA=</HashCode>
+      <FileName>Administration\TravelAgencyBranch\frmTASetup.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.FrmTravelAgencyBranch" Collapsed="true">
+    <Position X="4" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>FSFAAIQdMCAAaKIqCAWAAoACCDz/IQBgYiACAEMBARA=</HashCode>
+      <FileName>Administration\TravelAgencyBranch\FrmTravelAgencyBranch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmThirdParties" Collapsed="true">
+    <Position X="16.25" Y="7.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>UABJIAgcICCASAAACQaSBgASApD6IAC4ACQIAkAkEAA=</HashCode>
+      <FileName>Administration\TravelAgencyEmployees\EmployeeAdministrator.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmEmployees" Collapsed="true">
+    <Position X="16.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ECDRAAgcKCIAQAAAiQaDBggSA5D6IAk4AGGIAkAmUQQ=</HashCode>
+      <FileName>Administration\TravelAgencyEmployees\Employees.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmEmployeeSearch" Collapsed="true">
+    <Position X="0.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAQACEgAAAAAACQAAQCAAACoAAAAAACAgEAAAA=</HashCode>
+      <FileName>Administration\TravelAgencyEmployees\EmployeeSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmEmployeeSearchOne" Collapsed="true">
+    <Position X="2.35" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>QAAAAAAQACEgAAACAACQAAQCAAACoAAAAAACAgEBAAA=</HashCode>
+      <FileName>Administration\TravelAgencyEmployees\EmployeeSearchOne.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmEmployeesOne" Collapsed="true">
+    <Position X="4" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ECBRAAkcMCIAQAAAiQaDBggSA5D6IAg4AGGICgAmEAQ=</HashCode>
+      <FileName>Administration\TravelAgencyEmployees\EmployeesOne.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmBankingAccounts" Collapsed="true">
+    <Position X="5.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>sABAAIEFECACcYCYKAaAAgwCAU34owhgAKARAUEoGGQ=</HashCode>
+      <FileName>Administration\Treasury\BankingAccounts.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmCheckStock" Collapsed="true">
+    <Position X="0.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>MCBYAQAkACAQWQJgGQCAAwBCAFz4IwAgAGCIAEAwEAA=</HashCode>
+      <FileName>Administration\Treasury\CheckStock.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmChecksFormats" Collapsed="true">
+    <Position X="16.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABIAoEkECAEQAIgKQCBAgiCBAR4YwAAACAAAFEmBAA=</HashCode>
+      <FileName>Administration\Treasury\frmChecksFormats.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.clsTRM" Collapsed="true">
+    <Position X="5.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACgIAAAAAAAGAAAAAAAAQgABAAIAJAAAAAABCABAA=</HashCode>
+      <FileName>Administration\TRM\clsTRM.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmTRM" Collapsed="true">
+    <Position X="5.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABEESGAQABCAACQAAACACQQIAAgAEAAAkBBQEA=</HashCode>
+      <FileName>Administration\TRM\frmTRM.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmSearchMAC" Collapsed="true">
+    <Position X="12.75" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAIAIFFgADAAAAAABACQkgESAAz4IwABgQAHAAACAAA=</HashCode>
+      <FileName>Administration\UserMAC\frmSearchMAC.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmUserMAC" Collapsed="true">
+    <Position X="7.5" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AABAcAAEIDAAQgQICAGCAggCAgH4IxAAACEAAEAiAgg=</HashCode>
+      <FileName>Administration\UserMAC\frmUserMAC.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmChangePasswordUser" Collapsed="true">
+    <Position X="14.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABARIAAAACQcQECAAACgDEAKEAQAMAACAAEgKMAABAA=</HashCode>
+      <FileName>Administration\Users\frmChangePasswordUser.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmUsersRoles" Collapsed="true">
+    <Position X="12.75" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AMAACAAAACBAQAhAhACAAAACAACABAAAAAaAAEAAAAA=</HashCode>
+      <FileName>Administration\Users\frmUsersRoles.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.Administration.frmUsers" Collapsed="true">
+    <Position X="11" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>GAjBWAEMIagAcMCISQCBUgi2gIR4IQAzByQQGUAgoAA=</HashCode>
+      <FileName>Administration\Users\Users.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.frmSearchMAC" Collapsed="true">
+    <Position X="11" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.frmUserMAC" Collapsed="true">
+    <Position X="9.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.rptUserRoles" Collapsed="true">
+    <Position X="0.5" Y="9.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAEAAJAAAQAAAAAAAIgAAAAAAEAAAACAABAAAABAI=</HashCode>
+      <FileName>Administration\Users\rptUserRoles.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="Administration.CachedrptUserRoles" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="2.35" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAFAEAAAAAAAAAAAACAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Administration\Users\rptUserRoles.vb</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="Administration.My.MySettings" Collapsed="true">
+    <Position X="16.25" Y="8.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAEAAAAAAAABAAAAAAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Class>
+  <Module Name="Administration.My.Resources.Resources" Collapsed="true">
+    <Position X="2.35" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAABEAAAAQAAAAAAAAAAAAAAAIA=</HashCode>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="Administration.My.MySettingsProperty" Collapsed="true">
+    <Position X="0.5" Y="10.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAgAAAAAAAAAA=</HashCode>
+    </TypeIdentifier>
+  </Module>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

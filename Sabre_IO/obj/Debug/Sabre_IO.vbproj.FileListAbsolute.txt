@@ -1,0 +1,5 @@
+F:\Repositorio\Finance\IntegraProyect\Sabre_IO\obj\Debug\Sabre_IO.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\Sabre_IO\obj\Debug\Sabre_IO.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Sabre_IO\obj\Debug\Sabre_IO.Sabre_IO.frmSabre.resources
+F:\Repositorio\Finance\IntegraProyect\Sabre_IO\obj\Debug\Sabre_IO.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Sabre_IO\obj\Debug\Sabre_IO.vbproj.CoreCompileInputs.cache

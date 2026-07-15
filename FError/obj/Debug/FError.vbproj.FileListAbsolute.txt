@@ -1,0 +1,111 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\FError.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\FError.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\FError.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\bin\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\FError\obj\Debug\FError.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\FError.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\FError.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\FError.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\FError\obj\Debug\FError.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\FError.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\FError.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\FError.xml
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.dll
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.xml
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\FError\obj\Debug\FError.vbprojAssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\FError.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\FError.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\FError.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\FError\obj\Debug\FError.pdb
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\FError.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\FError.pdb
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\FError.xml
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\FError\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.dll
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.xml
+F:\Repositorio\Finance\IntegraProyect\FError\obj\Debug\FError.pdb
+F:\financesdocsupport\Finances42\FError\bin\Debug\FError.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\FError.pdb
+F:\financesdocsupport\Finances42\FError\bin\Debug\FError.xml
+F:\financesdocsupport\Finances42\FError\bin\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\FError\bin\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\FError\bin\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\FError\bin\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.Resources.resources
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.vbproj.Up2Date
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.dll
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.xml
+F:\financesdocsupport\Finances42\FError\obj\Debug\FError.pdb

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsPlanilla" targetNamespace="http://tempuri.org/dsPlanilla.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsPlanilla.xsd" xmlns:mstns="http://tempuri.org/dsPlanilla.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsPlanilla" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dsPlanilla">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="documento" type="xs:string" minOccurs="0" />
+							<xs:element name="nit" type="xs:string" minOccurs="0" />
+							<xs:element name="nombre" type="xs:string" minOccurs="0" />
+							<xs:element name="tipoMov" type="xs:integer" minOccurs="0" />
+							<xs:element name="valor" type="xs:decimal" minOccurs="0" />
+							<xs:element name="efectivo" type="xs:decimal" minOccurs="0" />
+							<xs:element name="cheque" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tc" type="xs:decimal" minOccurs="0" />
+							<xs:element name="agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="sucursal" type="xs:string" minOccurs="0" />
+							<xs:element name="direccion" type="xs:string" minOccurs="0" />
+							<xs:element name="fechaIni" type="xs:string" minOccurs="0" />
+							<xs:element name="fechaFin" type="xs:string" minOccurs="0" />
+							<xs:element name="saldo" type="xs:decimal" minOccurs="0" />
+							<xs:element name="salCheque" type="xs:decimal" minOccurs="0" />
+							<xs:element name="salContado" type="xs:decimal" minOccurs="0" />
+							<xs:element name="salTar" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Obsv" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

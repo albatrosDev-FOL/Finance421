@@ -1,0 +1,5 @@
+F:\Repositorio\Finance\IntegraProyect\IntegraGlobalVars\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraGlobalVars\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraGlobalVars\obj\Debug\IntegraGlobalVars.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraGlobalVars\obj\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraGlobalVars\obj\Debug\IntegraGlobalVars.pdb

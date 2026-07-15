@@ -1,0 +1,77 @@
+﻿<configuration>
+  <startup useLegacyV2RuntimeActivationPolicy="true">
+    <supportedRuntime version="v4.0" sku=".NETFramework,Version=v4.0" />
+  </startup>
+  <appSettings>
+    <add key="ClientSettingsProvider.ServiceUri" value="" />
+<<<<<<< HEAD
+    <add key="PathDlls" value="C:\D\SOPORTE\Bin Amadeus\Integra 2.1\" />
+    <add key="PathReports" value="C:\D\SOPORTE\Bin Amadeus\Integra 2.1\Reports\" />
+    <add key="PathReportsShorts" value="C:\D\SOPORTE\Bin Amadeus\Integra 2.1\" />
+    <add key="ConexBOS" value="vlcmtgc¡W|rFK0cffO:k,l2Gbjf{uCrdlk0n@F2j)spXtO\I_Ze/P(?c(j,%NS*MD98x-Q/vVm7Is,w)m8;Zh" />
+    <add key="ConexAut" value="A6iMdHiPq$C.8WiBBo¿v_6Euc9B'f:Ce6vWTQ.E9+(jsdow%S?%J;5z3dFC8$'7#uD=go;RHwjIs*W?KS3|*;_p5" />
+=======
+    <add key="ConexBOS" value="B,ZY9IZwtle{|EZHcR-_Z,*0]7eE:99G¡fNo*Hj@P#rhLJe3:5)RktndKz/Wzh1ZVvuGBy6i adx[SpN;8!7./TvT" />
+    <add key="ConexAut" value=" _/4O%/[d6h'$t/xiZgS/_=W#0ht¿OOuPB]U=x9Qa¡Cy;zhJ¿N+Zv/Zm4'M$¿#U6_wpsIBfbN4Ec+hRJu9#_;ZWQj'I'" />
+>>>>>>> Version 2.4
+    <add key="ConexBOSH" value="" />
+    <add key="ConexAutH" value="" />
+    <add key="UserID" value="jY" />
+    <add key="PWD" value="3gDChKn)2" />
+    <add key="DSN" value=";rEb02B1E4dyVnHeU" />
+    <add key="PWD" value=":Gc1-!Bb." />
+    <add key="DSN" value="jI¡xX0wcVuv.y=T.0k3 nc¿!" />
+    <add key="IsReportCopied" value="True" />
+    <add key="ReportD" value="5" />
+    <add key="LD" value="BIN" />
+    <add key="SD" value="BIN" />
+    <add key="EMP" value="1" />
+    <add key="ERROR" value="0" />
+    <add key="SI_Cargados" value="0" />
+    <add key="Isto" value="0" />
+    <add key="TimeOut" value="200000" />
+    <add key="DOC" value="" />
+    <add key="DQFC" value="" />
+  </appSettings>
+  <system.web>
+    <membership defaultProvider="ClientAuthenticationMembershipProvider">
+      <providers>
+        <add name="ClientAuthenticationMembershipProvider" type="System.Web.ClientServices.Providers.ClientFormsAuthenticationMembershipProvider, System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" serviceUri="" />
+      </providers>
+    </membership>
+    <roleManager defaultProvider="ClientRoleProvider" enabled="true">
+      <providers>
+        <add name="ClientRoleProvider" type="System.Web.ClientServices.Providers.ClientRoleProvider, System.Web.Extensions, Version=4.0.0.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35" serviceUri="" cacheTimeout="86400" />
+      </providers>
+    </roleManager>
+  </system.web>
+
+  <system.serviceModel>
+    <bindings>
+
+      <wsHttpBinding>
+        <binding name="WSHttpBinding_IService">
+          <security mode="None">
+            <transport clientCredentialType="Windows" />
+            <message clientCredentialType="Windows" />
+          </security>
+        </binding>
+      </wsHttpBinding>
+    </bindings>
+    <client>
+      <endpoint address="http://www.integravalidationproduct.amadeus.net.co/Service.svc" binding="wsHttpBinding" bindingConfiguration="WSHttpBinding_IService" contract="ServiceValidates.IService" name="WSHttpBinding_IService">
+
+        <identity>
+          <dns value="localhost" />
+        </identity>
+      </endpoint>
+      <endpoint address="http://10.181.0.10:7800/Accounting/Services/FECrearResoluciones"
+                 binding="basicHttpBinding" bindingConfiguration=""
+                 contract="ClientResolutionEB.FECrearResolucionesPortType"/>
+      <endpoint address="http://10.181.0.10:7800/Accounting/Services/FEGenerarCufe"
+                binding="basicHttpBinding" bindingConfiguration=""
+                contract="ClientCufeEB.FECufePortType" name="" />
+    </client>
+
+  </system.serviceModel>
+</configuration>

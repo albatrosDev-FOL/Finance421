@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsCountableMovement" targetNamespace="http://tempuri.org/dsCountableMovement.xsd"
+	elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/dsCountableMovement.xsd"
+	xmlns:mstns="http://tempuri.org/dsCountableMovement.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsCountableMovement" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="CountableMovement">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="ID" msdata:ReadOnly="true" msdata:AutoIncrement="true" type="xs:int" />
+							<xs:element name="CompanyID" type="xs:int" minOccurs="0" />
+							<xs:element name="AgencyBranchID" type="xs:int" minOccurs="0" />
+							<xs:element name="DocumentID" type="xs:int" minOccurs="0" />
+							<xs:element name="DocumentNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="Date" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="Month" type="xs:int" minOccurs="0" />
+							<xs:element name="Year" type="xs:int" minOccurs="0" />
+							<xs:element name="AccountID" type="xs:int" minOccurs="0" />
+							<xs:element name="AccountClass" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGroup" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGreater" type="xs:string" minOccurs="0" />
+							<xs:element name="SubAccount" type="xs:string" minOccurs="0" />
+							<xs:element name="AuxiliarAccount" type="xs:string" minOccurs="0" />
+							<xs:element name="ThirdPartyID" type="xs:int" minOccurs="0" />
+							<xs:element name="CenterCostID" type="xs:int" minOccurs="0" />
+							<xs:element name="MovementType" type="xs:string" minOccurs="0" />
+							<xs:element name="Value" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Base" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Detail" type="xs:string" minOccurs="0" />
+							<xs:element name="Closed" type="xs:boolean" minOccurs="0" />
+							<xs:element name="TransactionID" type="xs:int" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+		<xs:unique name="dsCountableMovementKey1" msdata:PrimaryKey="true">
+			<xs:selector xpath=".//mstns:CountableMovement" />
+			<xs:field xpath="mstns:ID" />
+		</xs:unique>
+	</xs:element>
+</xs:schema>

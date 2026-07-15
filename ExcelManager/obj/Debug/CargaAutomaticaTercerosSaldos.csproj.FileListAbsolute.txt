@@ -1,0 +1,47 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb
+F:\Repositorio\Finance\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+F:\Repositorio\Finance\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+F:\Repositorio\Finance\IntegraProyect\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+F:\Repositorio\Finance\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+F:\Repositorio\Finance\IntegraProyect\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb
+F:\financesdocsupport\Finances42\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll.config
+F:\financesdocsupport\Finances42\CargaAutomaticaTerceros\CargaAutomaticaTerceros.dll
+F:\financesdocsupport\Finances42\CargaAutomaticaTerceros\CargaAutomaticaTerceros.pdb
+F:\financesdocsupport\Finances42\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\ExcelManager\obj\Debug\CargaAutomaticaTercerosSaldos.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\ExcelManager\obj\Debug\CargaAut.32B71326.Up2Date
+F:\financesdocsupport\Finances42\ExcelManager\obj\Debug\CargaAutomaticaTerceros.dll
+F:\financesdocsupport\Finances42\ExcelManager\obj\Debug\CargaAutomaticaTerceros.pdb

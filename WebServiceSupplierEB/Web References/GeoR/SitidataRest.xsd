@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xsd:schema xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:tns="http://10.181.11.133/webservices/ColComercio/wsSitidata" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:soapenv11="http://schemas.xmlsoap.org/soap/envelope/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:SOAP-ENC="http://schemas.xmlsoap.org/soap/encoding/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/" targetNamespace="http://10.181.11.133/webservices/ColComercio/wsSitidata" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <xsd:import schemaLocation="http://10.181.0.10:7800/Customer/Services/SitidataRest?xsd=xsd1" namespace="http://schemas.xmlsoap.org/soap/encoding/" />
+  <xsd:complexType name="arrayData">
+    <xsd:complexContent mixed="false">
+      <xsd:restriction base="SOAP-ENC:Array">
+        <xsd:attribute wsdl:arrayType="xsd:string[]" ref="SOAP-ENC:arrayType" />
+      </xsd:restriction>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:complexType name="headerArray">
+    <xsd:all>
+      <xsd:element name="key" type="xsd:string" />
+      <xsd:element name="addressOrCoordinate" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+  <xsd:complexType name="arrayOfString">
+    <xsd:complexContent mixed="false">
+      <xsd:restriction base="SOAP-ENC:Array">
+        <xsd:attribute wsdl:arrayType="tns:headerArray[]" ref="SOAP-ENC:arrayType" />
+      </xsd:restriction>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:complexType name="sequence">
+    <xsd:all>
+      <xsd:element name="key" type="xsd:string" />
+      <xsd:element name="sequence" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+  <xsd:complexType name="arrayOfSequence">
+    <xsd:complexContent mixed="false">
+      <xsd:restriction base="SOAP-ENC:Array">
+        <xsd:attribute wsdl:arrayType="tns:sequence[]" ref="SOAP-ENC:arrayType" />
+      </xsd:restriction>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:complexType name="itinerary">
+    <xsd:all>
+      <xsd:element name="text" type="xsd:string" />
+      <xsd:element name="cx" type="xsd:string" />
+      <xsd:element name="cy" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+  <xsd:complexType name="arrayOfItinerary">
+    <xsd:complexContent mixed="false">
+      <xsd:restriction base="SOAP-ENC:Array">
+        <xsd:attribute wsdl:arrayType="tns:itinerary[]" ref="SOAP-ENC:arrayType" />
+      </xsd:restriction>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:complexType name="invalid">
+    <xsd:all>
+      <xsd:element name="key" type="xsd:string" />
+      <xsd:element name="address" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+  <xsd:complexType name="arrayOfInvalid">
+    <xsd:complexContent mixed="false">
+      <xsd:restriction base="SOAP-ENC:Array">
+        <xsd:attribute wsdl:arrayType="tns:invalid[]" ref="SOAP-ENC:arrayType" />
+      </xsd:restriction>
+    </xsd:complexContent>
+  </xsd:complexType>
+  <xsd:complexType name="arrayresult">
+    <xsd:all>
+      <xsd:element name="sequence" type="tns:arrayOfSequence" />
+      <xsd:element name="itinerary" type="tns:arrayOfItinerary" />
+      <xsd:element name="invalid" type="tns:arrayOfInvalid" />
+      <xsd:element name="message" type="xsd:string" />
+      <xsd:element name="totalTime" type="xsd:string" />
+      <xsd:element name="totalDistanceCalculated" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+  <xsd:complexType name="arrayresult2">
+    <xsd:all>
+      <xsd:element name="geo" type="tns:arrayData" />
+      <xsd:element name="message" type="xsd:string" />
+    </xsd:all>
+  </xsd:complexType>
+</xsd:schema>

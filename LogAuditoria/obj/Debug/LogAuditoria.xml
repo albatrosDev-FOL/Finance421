@@ -1,0 +1,42 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+LogAuditoria
+</name>
+</assembly>
+<members>
+<member name="M:LogAuditoria.clsLog.SaveLogEB(System.Int32,System.String,System.String,System.DateTime,System.DateTime,System.Boolean,System.String,System.Boolean,System.String,System.String)">
+ <summary>
+ En el log de guardado de la respuesta del WS, se guarda la firma XML del resultado.
+ </summary>
+ <param name="originid"></param>
+ <param name="request"></param>
+ <param name="response"></param>
+ <param name="datereq"></param>
+ <param name="dateres"></param>
+ <param name="state"></param>
+ <param name="Identifiation"></param>
+ <param name="ResponseValid"></param>
+ <param name="ValorXML"></param>
+ <param name="ValorFirmaXML"></param>
+ <returns></returns>
+</member>
+<member name="M:LogAuditoria.clsLog.SaveLogEB(System.Int32,System.String,System.String,System.DateTime,System.DateTime,System.Boolean,System.String,System.Boolean,System.String,System.String,System.String,System.String)">
+ <summary>
+ Se anade el request y response Json
+ </summary>
+ <param name="originid"></param>
+ <param name="request"></param>
+ <param name="response"></param>
+ <param name="datereq"></param>
+ <param name="dateres"></param>
+ <param name="state"></param>
+ <param name="Identifiation"></param>
+ <param name="ResponseValid"></param>
+ <param name="ValorXML"></param>
+ <param name="ValorFirmaXML"></param>
+ <returns></returns>
+</member>
+</members>
+</doc>

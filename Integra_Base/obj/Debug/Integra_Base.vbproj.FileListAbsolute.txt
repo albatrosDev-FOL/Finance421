@@ -1,0 +1,15 @@
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\Integra_Base.xml
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.xml
+F:\Repositorio\Finance\IntegraProyect\Integra_Base\obj\Debug\Integra_Base.pdb

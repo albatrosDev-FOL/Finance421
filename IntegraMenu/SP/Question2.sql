@@ -1,0 +1,1 @@
+update [Aut_User_Times] set Question1 ='', Question2='', Question3='', Answer1='',Answer2='',Answer3=''

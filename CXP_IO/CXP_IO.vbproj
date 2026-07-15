@@ -1,0 +1,364 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{5B3AFFFC-EE7B-4B24-AD15-D6441E2C8DF8}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>CXP_IO</RootNamespace>
+    <AssemblyName>CXP_IO</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>CXP_IO.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>CXP_IO.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CXP\BillsSuppliers.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\CXPCommission.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\CXPItems.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\CXPProducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmAfecta.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmAfectaD.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmCxPDeposits.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmCxPProducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmNotesCxP.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CXP\frmNotesCxPD.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="CXP\FrmPrintNotesRange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmPrintSupplierInvoiceRange.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmSearchSupplierInvoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmSearchSupplierNotes.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmSearchSupplierNotesDeb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\frmvlrapliDeb.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\PaymentForSupplier.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="CXP\ValuePay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="CXP\BillsSuppliers.resx">
+      <DependentUpon>BillsSuppliers.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\CXPCommission.resx">
+      <DependentUpon>CXPCommission.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\CXPItems.resx">
+      <DependentUpon>CXPItems.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\CXPProducts.resx">
+      <DependentUpon>CXPProducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmAfecta.resx">
+      <DependentUpon>frmAfecta.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmAfectaD.resx">
+      <DependentUpon>frmAfectaD.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmCxPDeposits.resx">
+      <DependentUpon>frmCxPDeposits.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmCxPProducts.resx">
+      <DependentUpon>frmCxPProducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmNotesCxP.resx">
+      <DependentUpon>frmNotesCxP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmNotesCxPD.resx">
+      <DependentUpon>frmNotesCxPD.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\FrmPrintNotesRange.resx">
+      <DependentUpon>FrmPrintNotesRange.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmPrintSupplierInvoiceRange.resx">
+      <DependentUpon>frmPrintSupplierInvoiceRange.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmSearchSupplierInvoice.resx">
+      <DependentUpon>frmSearchSupplierInvoice.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmSearchSupplierNotes.resx">
+      <DependentUpon>frmSearchSupplierNotes.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmSearchSupplierNotesDeb.resx">
+      <DependentUpon>frmSearchSupplierNotesDeb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\frmvlrapliDeb.resx">
+      <DependentUpon>frmvlrapliDeb.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\PaymentForSupplier.resx">
+      <DependentUpon>PaymentForSupplier.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="CXP\ValuePay.resx">
+      <DependentUpon>ValuePay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382E7D-132E-43AE-826A-D4462829A9FC}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Project>{A2C2D0D4-A24E-4E8C-AC13-F8CE91BCA0F3}</Project>
+      <Name>Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847AB-0BD5-41DF-A4E2-43634173A8B5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing\Billing.vbproj">
+      <Project>{B2AE28B3-95F8-489C-9539-5A4E0506B27E}</Project>
+      <Name>Billing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Checks\Checks.vbproj">
+      <Project>{0810986F-BC1B-4034-AB0A-0ACFE3FF929B}</Project>
+      <Name>Checks</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Project>{4AB26963-0048-4863-810C-1E96B61969ED}</Project>
+      <Name>CostCenters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2BA044A4-40F7-4ECA-A04D-8402FBE35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CXP\CXP.vbproj">
+      <Project>{FD07CE6A-9AE1-411C-B59D-125B1BDA4157}</Project>
+      <Name>CXP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Project>{ED8878BB-19E1-4401-BB35-C0F08DD9F9B7}</Project>
+      <Name>Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExceptions\IntegraExceptions.vbproj">
+      <Project>{C8ADB045-8B9F-4511-8CD2-A98A988B29CE}</Project>
+      <Name>IntegraExceptions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ED4E20-0216-4DB9-8943-176C2A82B2A4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Notes\Notes.vbproj">
+      <Project>{D9A19A9E-13B2-4EB1-9737-6A4FE4D26C66}</Project>
+      <Name>Notes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\products\Products.vbproj">
+      <Project>{64C19393-9824-4D52-96B5-E6B4472B555F}</Project>
+      <Name>Products</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Project>{AAB4EC76-22DD-4576-9213-FC89BD6D5276}</Project>
+      <Name>Suppliers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Taxes\Taxes.vbproj">
+      <Project>{C71A9EC5-2642-4546-84F3-A9F5DE5C0081}</Project>
+      <Name>Taxes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TreasuryAccounts\TreasuryAccounts.vbproj">
+      <Project>{2B966DB4-5FE7-4111-8B5B-164D6F03DF86}</Project>
+      <Name>TreasuryAccounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury\Treasury.vbproj">
+      <Project>{58C98A88-5A8B-4A26-BD1F-13F1E6F4C62C}</Project>
+      <Name>Treasury</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury_IO\Treasury_IO.vbproj">
+      <Project>{9EAEB45A-BEBE-4B04-9D00-C60891160358}</Project>
+      <Name>Treasury_IO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

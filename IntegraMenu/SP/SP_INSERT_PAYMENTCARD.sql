@@ -1,0 +1,30 @@
+﻿CREATE PROCEDURE [dbo].[SP_INSERT_PAYMENTCARD]
+@CUSTOMERID INT,
+@CUSTOMERNAME VARCHAR(30),
+@CARDNUMBER VARCHAR(30),
+@CARDCLASSCODE VARCHAR(2),
+@EXDATE DATETIME,
+@paymentcardid int output
+AS
+
+DECLARE @CARDCLASSID INT
+SELECT @CARDCLASSID=ID FROM PAYMENTCARDCLASSES
+WHERE CODE=@CARDCLASSCODE
+
+select @paymentcardid=Id from PAYMENTCARDS where CustomerID = @CUSTOMERID and Number = @CARDNUMBER
+
+If @paymentcardid =0
+Begin
+INSERT INTO  PAYMENTCARDS
+	(CustomerID,  OwnerName, IssuerBankID, Number, CardTypeID,  CardClassID, IssueDate, ExpirationDate)
+VALUES
+	(@CUSTOMERID , @CUSTOMERNAME, NULL, @CARDNUMBER,2,@CARDCLASSID,NULL,@EXDATE)
+
+
+select @paymentcardid=Id from PAYMENTCARDS where CustomerID = @CUSTOMERID and Number = @CARDNUMBER
+end
+EXEC SP_UpdateTCNumber
+--select @paymentcardid
+
+return @paymentcardid
+

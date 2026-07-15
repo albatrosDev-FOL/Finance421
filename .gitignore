@@ -1,0 +1,4 @@
+*.bak 
+*.nupkg 
+packages/ 
+Script/BD plantilla/

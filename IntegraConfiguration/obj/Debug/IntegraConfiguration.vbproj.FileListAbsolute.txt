@@ -1,0 +1,8 @@
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.frmChooseaProgram.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.frmConexSS.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.frmConex.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.frmPaso2.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraConfiguration\obj\Debug\IntegraConfiguration.vbproj.CoreCompileInputs.cache

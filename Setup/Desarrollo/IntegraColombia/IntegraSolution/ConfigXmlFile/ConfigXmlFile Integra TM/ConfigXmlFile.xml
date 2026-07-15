@@ -1,0 +1,6 @@
+<?xml version="1.0"?><!--This is a configuration file for AABM--><!--ConfigXmlFile.xml in root dir-->
+<Integra>
+	<ProductName>Integra</ProductName>
+	<Splash>\Imagen\splash_Billing.jpg</Splash>
+	<Background>\Imagen\background_billing.jpg</Background>
+</Integra>

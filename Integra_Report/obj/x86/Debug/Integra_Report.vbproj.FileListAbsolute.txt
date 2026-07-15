@@ -1,0 +1,110 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\Integra_Report.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\FlashControlV71.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\stdole.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\stdole.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\Integra\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\x86\Debug\stdole.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\x86\Debug\Integra_Report.pdb
+F:\financesdocsupport\Finances42\Integra_Report\bin\x86\Debug\Integra_Report.dll
+F:\financesdocsupport\Finances42\Integra_Report\bin\x86\Debug\Integra_Report.pdb
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.Resources.resources
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.dll
+F:\financesdocsupport\Finances42\Integra_Report\obj\x86\Debug\Integra_Report.pdb

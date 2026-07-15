@@ -1,0 +1,56 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.Properties.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.Resource1.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.exe.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.exe
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecLogic.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecDAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\Ionic.Zip.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecLogic.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecDAL.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.exe
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.exe.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.exe
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExec.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecLogic.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\Ionic.Zip.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecLogic.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.Properties.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.Resource1.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.exe
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExec\obj\Debug\IntegraExec.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExec.exe.config
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExec.exe
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExec.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExecLogic.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExecDAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\Ionic.Zip.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExecLogic.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\bin\Debug\IntegraExecDAL.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.Properties.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.Resource1.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.csproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.exe
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExec\obj\Debug\IntegraExec.pdb

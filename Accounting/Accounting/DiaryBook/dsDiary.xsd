@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsDiary" targetNamespace="http://tempuri.org/dsDiary.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsDiary.xsd" xmlns:mstns="http://tempuri.org/dsDiary.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsDiary" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dsDiary1">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+							<xs:element name="Title" type="xs:string" minOccurs="0" />
+							<xs:element name="InitialDate" type="xs:string" minOccurs="0" />
+							<xs:element name="FinalDate" type="xs:string" minOccurs="0" />
+							<xs:element name="Group1Title" type="xs:string" minOccurs="0" />
+							<xs:element name="Group1" type="xs:string" minOccurs="0" />
+							<xs:element name="Group1Name" type="xs:string" minOccurs="0" />
+							<xs:element name="DetailTitle" type="xs:string" minOccurs="0" />
+							<xs:element name="Detail" type="xs:string" minOccurs="0" />
+							<xs:element name="DetailName" type="xs:string" minOccurs="0" />
+							<xs:element name="Debit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="DocumentNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="DocumentName" type="xs:string" minOccurs="0" />
+							<xs:element name="Date" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="DetailC" type="xs:string" minOccurs="0" />
+							<xs:element name="Nit" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsAuxiliar">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="InitialBalance" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Debit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="FinalBalance" type="xs:decimal" minOccurs="0" />
+							<xs:element name="AccountID" type="xs:int" minOccurs="0" />
+							<xs:element name="ThirdPartyID" type="xs:int" minOccurs="0" />
+							<xs:element name="Account" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountName" type="xs:string" minOccurs="0" />
+							<xs:element name="Third" type="xs:string" minOccurs="0" />
+							<xs:element name="ThirdName" type="xs:string" minOccurs="0" />
+							<xs:element name="Date" type="xs:string" minOccurs="0" />
+							<xs:element name="TransactionID" type="xs:int" minOccurs="0" />
+							<xs:element name="TransactionCode" type="xs:string" minOccurs="0" />
+							<xs:element name="TransactionName" type="xs:string" minOccurs="0" />
+							<xs:element name="DocumentName" type="xs:string" minOccurs="0" />
+							<xs:element name="DocumentNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="Detail" type="xs:string" minOccurs="0" />
+							<xs:element name="InitialDate" type="xs:string" minOccurs="0" />
+							<xs:element name="FinalDate" type="xs:string" minOccurs="0" />
+							<xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+							<xs:element name="Title" type="xs:string" minOccurs="0" />
+							<xs:element name="Mes" type="xs:int" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsGreater">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Account" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountName" type="xs:string" minOccurs="0" />
+							<xs:element name="InitialDebit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="InitialCredit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Debit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="FinalDate" type="xs:string" minOccurs="0" />
+							<xs:element name="CompanyName" type="xs:string" minOccurs="0" />
+							<xs:element name="Title" type="xs:string" minOccurs="0" />
+							<xs:element name="FinalDebit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="FinalCredit" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsReport">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Aerolinea" type="xs:string" minOccurs="0" />
+							<xs:element name="Agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="Ciudad" type="xs:string" minOccurs="0" />
+							<xs:element name="Iata" type="xs:string" minOccurs="0" />
+							<xs:element name="Nit" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaIni" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaFin" type="xs:string" minOccurs="0" />
+							<xs:element name="SerieNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="TicketNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="IsConjunted" type="xs:boolean" minOccurs="0" />
+							<xs:element name="IsChecked" type="xs:boolean" minOccurs="0" />
+							<xs:element name="CoinIATACode" type="xs:string" minOccurs="0" />
+							<xs:element name="TMR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="ProductStateID" type="xs:int" minOccurs="0" />
+							<xs:element name="Itinerary" type="xs:string" minOccurs="0" />
+							<xs:element name="InvoiceNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="IsLocal" type="xs:boolean" minOccurs="0" />
+							<xs:element name="SubProductTypeID" type="xs:int" minOccurs="0" />
+							<xs:element name="PorComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Fare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Iva" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Tasa" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Gas" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Otros" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Efectivo" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Comision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Prestacion" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tIva" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tTasa" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tGas" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tOtros" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TotalVenta" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="ReteComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tPrestacion" type="xs:decimal" minOccurs="0" />
+							<xs:element name="RetePrestacion" type="xs:decimal" minOccurs="0" />
+							<xs:element name="IvaComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="IvaReteComi" type="xs:decimal" minOccurs="0" />
+							<xs:element name="IcaRete" type="xs:decimal" minOccurs="0" />
+							<xs:element name="tCredito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="totPagar" type="xs:decimal" minOccurs="0" />
+							<xs:element name="operador" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsReport1">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Aerolinea" type="xs:string" minOccurs="0" />
+							<xs:element name="Agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="Ciudad" type="xs:string" minOccurs="0" />
+							<xs:element name="Iata" type="xs:string" minOccurs="0" />
+							<xs:element name="Nit" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaIni" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaFin" type="xs:string" minOccurs="0" />
+							<xs:element name="SerieNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="TicketNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="IsConjunted" type="xs:boolean" minOccurs="0" />
+							<xs:element name="IsChecked" type="xs:boolean" minOccurs="0" />
+							<xs:element name="CoinIATACode" type="xs:string" minOccurs="0" />
+							<xs:element name="TMR" type="xs:decimal" minOccurs="0" />
+							<xs:element name="DocStateId" type="xs:int" minOccurs="0" />
+							<xs:element name="Itinerary" type="xs:string" minOccurs="0" />
+							<xs:element name="InvoiceNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="IsLocal" type="xs:boolean" minOccurs="0" />
+							<xs:element name="Fare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Iva" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Tasa" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Gas" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Otros" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Efectivo" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="operador" type="xs:string" minOccurs="0" />
+							<xs:element name="FareC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="IvaC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TasaC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="GasC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="OtrosC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="EfectivoC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="CreditoC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="conjurevi" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsLiquidacion">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Operacion" type="xs:string" minOccurs="0" />
+							<xs:element name="Concepto" type="xs:string" minOccurs="0" />
+							<xs:element name="Valor" type="xs:decimal" minOccurs="0" />
+							<xs:element name="ConceptID" type="xs:int" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsCredito">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Aerolinea" type="xs:string" minOccurs="0" />
+							<xs:element name="Agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="Ciudad" type="xs:string" minOccurs="0" />
+							<xs:element name="Iata" type="xs:string" minOccurs="0" />
+							<xs:element name="Nit" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaIni" type="xs:string" minOccurs="0" />
+							<xs:element name="FechaFin" type="xs:string" minOccurs="0" />
+							<xs:element name="InvoiceNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="Credito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="NoteNumber" type="xs:string" minOccurs="0" />
+							<xs:element name="Type" type="xs:int" minOccurs="0" />
+							<xs:element name="DateNote" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="Value" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+				<xs:element name="dsTotalCoin">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="CoinIATACode" type="xs:string" minOccurs="0" />
+							<xs:element name="Fare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="IvaC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="TasaC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="GasC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="OtrosC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="EfectivoC" type="xs:decimal" minOccurs="0" />
+							<xs:element name="CreditoC" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

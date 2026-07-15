@@ -1,0 +1,111 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbprojAssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+F:\Repositorio\Finance\IntegraProyect\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.pdb
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\TaFeeCalc.xml
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\bin\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.Resources.resources
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.vbproj.Up2Date
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.dll
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.xml
+F:\financesdocsupport\Finances42\TaFeeCalc\TaFeeCalc\obj\Debug\TaFeeCalc.pdb

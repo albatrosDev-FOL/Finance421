@@ -1,0 +1,7 @@
+F:\Repositorio\Finance\IntegraProyect\GenExcel\bin\GenExcel.dll
+F:\Repositorio\Finance\IntegraProyect\GenExcel\bin\GenExcel.pdb
+F:\Repositorio\Finance\IntegraProyect\GenExcel\bin\GenExcel.xml
+F:\Repositorio\Finance\IntegraProyect\GenExcel\obj\Debug\GenExcel.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\GenExcel\obj\Debug\GenExcel.dll
+F:\Repositorio\Finance\IntegraProyect\GenExcel\obj\Debug\GenExcel.xml
+F:\Repositorio\Finance\IntegraProyect\GenExcel\obj\Debug\GenExcel.pdb

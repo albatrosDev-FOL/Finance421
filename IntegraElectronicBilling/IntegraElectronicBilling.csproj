@@ -1,0 +1,89 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{FE154F8C-EACD-4A06-B653-C3C94CC7578E}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>IntegraElectronicBilling</RootNamespace>
+    <AssemblyName>IntegraElectronicBilling</AssemblyName>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="Newtonsoft.Json, Version=11.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.11.0.2\lib\net40\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ElectronicBilling.cs" />
+    <Compile Include="ElectronicBillingAlkosto.cs" />
+    <Compile Include="ElectronicBillingMercado.cs" />
+    <Compile Include="ElectronicBillingMercadoInnapsis.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{d4c2bbfa-a036-4ae1-8312-0a16000def15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExecDAL\IntegraExecDAL.csproj">
+      <Project>{9fcc684b-c166-4a46-b83c-b63fd4bb5452}</Project>
+      <Name>IntegraExecDAL</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraServices\IntegraServices.csproj">
+      <Project>{1c38e399-eaf4-4826-bec5-6510af052eed}</Project>
+      <Name>IntegraServices</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraTypes\IntegraTypes.csproj">
+      <Project>{1386492a-1112-4218-951e-121e16c1be28}</Project>
+      <Name>IntegraTypes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraUtil\IntegraUtil.csproj">
+      <Project>{9e24ea2e-69e7-47b7-bb87-5020f0c19634}</Project>
+      <Name>IntegraUtil</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3fc9677c-15d2-4575-914e-411f07101ac6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\WebServiceSupplierEB\WebServiceSupplierEB.csproj">
+      <Project>{22918d53-62f9-4025-957f-0290df94f305}</Project>
+      <Name>WebServiceSupplierEB</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

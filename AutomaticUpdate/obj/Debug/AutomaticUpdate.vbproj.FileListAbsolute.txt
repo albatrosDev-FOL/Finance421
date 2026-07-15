@@ -1,0 +1,6 @@
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.AutomaticUpdate.frmScriptsUpdate.resources
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.AutomaticUpdate.frmupdateConfig.resources
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\AutomaticUpdate\obj\Debug\AutomaticUpdate.vbproj.CoreCompileInputs.cache

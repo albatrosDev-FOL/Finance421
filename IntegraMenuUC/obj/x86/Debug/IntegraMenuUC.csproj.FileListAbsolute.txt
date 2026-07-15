@@ -1,0 +1,118 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\Integra\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+F:\finances_in\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+F:\finances_in\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.AssemblyReference.cache
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+F:\finances_in\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb
+F:\financesdocsupport\Finances42\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.dll
+F:\financesdocsupport\Finances42\IntegraMenuUC\bin\x86\Debug\IntegraMenuUC.pdb
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.baml
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\Controls\BarMenuControl.g.cs
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\GeneratedInternalTypeHelper.g.cs
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.cache
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC_MarkupCompile.lref
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\Themes\Generic.baml
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.g.resources
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.Properties.Resources.resources
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.dll
+F:\financesdocsupport\Finances42\IntegraMenuUC\obj\x86\Debug\IntegraMenuUC.pdb

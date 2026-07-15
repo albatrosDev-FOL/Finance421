@@ -1,0 +1,12 @@
+CREATE PROCEDURE SupplierCodAndAcronymExists 
+(
+	@Cod VARCHAR(3),
+	@Acr VARCHAR(3)
+)
+AS
+BEGIN
+	IF EXISTS (SELECT * FROM Supplier WHERE AmadeusIataCode = @Cod OR Acronym = @Acr)
+	BEGIN SELECT 1 END
+	ELSE
+	BEGIN SELECT 0 END
+END

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dtsSalesVouchers" targetNamespace="http://tempuri.org/dtsSalesVouchers.xsd"
+	elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/dtsSalesVouchers.xsd"
+	xmlns:mstns="http://tempuri.org/dtsSalesVouchers.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dtsSalesVouchers" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="rptSalesVouchers">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Voucher" type="xs:string" minOccurs="0" />
+							<xs:element name="Plan" type="xs:string" minOccurs="0" />
+							<xs:element name="ID" type="xs:int" minOccurs="0" />
+							<xs:element name="SupplierId" type="xs:int" minOccurs="0" />
+							<xs:element name="NPasajero" type="xs:string" minOccurs="0" />
+							<xs:element name="FacturaNo" type="xs:string" minOccurs="0" />
+							<xs:element name="Adultos" type="xs:int" />
+							<xs:element name="Niños" type="xs:int" />
+							<xs:element name="Moneda" type="xs:string" minOccurs="0" />
+							<xs:element name="ValorVenta" type="xs:decimal" minOccurs="0" />
+							<xs:element name="PorComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="VlrComision" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Fecha" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="ThirdPartyId" type="xs:int" minOccurs="0" />
+							<xs:element name="NCliente" type="xs:string" minOccurs="0" />
+							<xs:element name="Tarjeta" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Contado" type="xs:decimal" minOccurs="0" />
+							<xs:element name="CredAgencia" type="xs:decimal" minOccurs="0" />
+							<xs:element name="PaymentMethodId" type="xs:int" minOccurs="0" />
+							<xs:element name="Sucursal" type="xs:string" minOccurs="0" />
+							<xs:element name="TravelAgyBranchId" type="xs:int" minOccurs="0" />
+							<xs:element name="CodProveedor" type="xs:string" minOccurs="0" />
+							<xs:element name="NProveedor" type="xs:string" minOccurs="0" />
+							<xs:element name="NVendedor" type="xs:string" minOccurs="0" />
+							<xs:element name="Agencia" type="xs:string" minOccurs="0" />
+							<xs:element name="CityIataCode" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

@@ -1,0 +1,1595 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing_IO.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AirPorts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AppUpdater.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BackOffice.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BasicTables.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ceTe.DynamicPDF.Viewer.40.x86.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Cities.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsComboBoxColumn.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableMovement.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Customer.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Employees.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FeeCliente.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FillSabreU.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Report.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Products.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Rol.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Common.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.License.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\StockSpecial.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Suppliers.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ThirdParties.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Treasury.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Users.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsStatistics.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Coins.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Accounts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraServices.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Concepts.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FlashControlV71.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\stdole.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AirPorts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BackOffice.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BasicTables.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Cities.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Customer.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Employees.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Products.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Rol.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Suppliers.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Treasury.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Common.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Users.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.dll.config
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Coins.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Accounts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Concepts.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing_IO.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AirPorts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AppUpdater.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ceTe.DynamicPDF.Viewer.40.x86.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Cities.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsComboBoxColumn.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Customer.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Employees.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FeeCliente.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FillSabreU.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Products.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Rol.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Common.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.License.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\StockSpecial.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Treasury.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Users.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Coins.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Accounts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Concepts.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ClientDoc.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ReportDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.Controllers.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommLayer.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.DataSetConversion.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.Prompting.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.XmlSerialize.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CubeDefModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonObjectModel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.ObjectFactory.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportAppServer.CommonControls.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\stdole.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AirPorts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Cities.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Customer.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Employees.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Products.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Rol.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Common.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Users.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Coins.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Billing_IO.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AirPorts.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Billing.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Cities.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Customer.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Employees.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FeeCliente.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FillSabreU.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Products.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Rol.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.Common.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.License.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\StockSpecial.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Treasury.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Users.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Accounts.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Concepts.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FlashControlV71.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\ShockwaveFlashObjects.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AirPorts.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Billing.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Cities.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Customer.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Employees.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Products.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Rol.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.Common.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Users.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\Integra\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.dll
+C:\Proyectos\INTEGRA\Integra\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CrystalDecisions.CrystalReports.Engine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CrystalDecisions.ReportSource.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CrystalDecisions.Shared.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CrystalDecisions.Windows.Forms.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Products.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.License.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Users.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\stdole.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Products.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Users.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll.config
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\AppUpdater.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\ceTe.DynamicPDF.Viewer.40.x86.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Billing_TM\bin\x86\Debug\clsComboBoxColumn.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Products.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.License.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Users.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Products.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Users.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll.config
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Products.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.License.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Users.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\stdole.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AirPorts.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BackOffice.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BasicTables.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Billing.dll.config
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Cities.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Customer.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Employees.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Products.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Rol.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Suppliers.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Treasury.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Common.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Users.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\PUser.dll.config
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Coins.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Accounts.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Concepts.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.dll
+F:\Repositorio\Finance\IntegraProyect\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Billing_IO.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AirPorts.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\BackOffice.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\BasicTables.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Billing.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Cities.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\CountableMovement.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Customer.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Employees.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\FeeCliente.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\FillSabreU.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Integra_Base.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Integra_Report.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Products.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Rol.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.Common.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.License.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\StockSpecial.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Suppliers.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\ThirdParties.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Treasury.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Users.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\clsStatistics.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\PUser.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Coins.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Accounts.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraServices.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\QRCoder.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Concepts.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\UnityEngine.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\stdole.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+F:\finances_in\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\AirPorts.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\BackOffice.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\BasicTables.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Billing.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Billing.dll.config
+F:\finances_in\Billing_TM\bin\x86\Debug\Cities.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Customer.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Employees.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Products.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Rol.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Suppliers.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Treasury.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.Common.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+F:\finances_in\Billing_TM\bin\x86\Debug\Users.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\PUser.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\PUser.dll.config
+F:\finances_in\Billing_TM\bin\x86\Debug\Coins.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Accounts.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Concepts.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+F:\finances_in\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+F:\finances_in\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.AssemblyReference.cache
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CopyComplete
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.dll
+F:\finances_in\Billing_TM\obj\x86\Debug\Billing_IO.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Billing_IO.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Billing_IO.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AccountingDocuments.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AirPorts.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AmadeusApi.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\appAgyBranchParameter.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BackOffice.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BasicTables.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Billing.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BusinessUnit.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Cities.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CountableMovement.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Customer.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DatosArchivoTxt.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Employees.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FeeCliente.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FEEConfiguration.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FillSabreU.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraExceptions.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraMenuUC.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraServices.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Integra_Report.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Products.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Rol.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.Common.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.License.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.Pdf.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.XLS.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\StockSpecial.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Suppliers.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TaFeeCalc.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\ThirdParties.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TravelAgencies.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Treasury.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Interop.s1aPNR.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Interop.k1aHostToolKit.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Users.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TreasuryAccounts.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\clsStatistics.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\PUser.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Coins.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CountableCompanies.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Accounts.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AlternatingCodes.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DatosUniviajes.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Model.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraUtil.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Concepts.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Newtonsoft.Json.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Microsoft.mshtml.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\LinqToExcel.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.Utilites.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Amadeus.LATAM.MBO.DAL.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.PDF.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Remotion.Data.Linq.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AmadeusLATAM.MBO.Print.dll
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AccountingDocuments.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AirPorts.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AmadeusApi.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\appAgyBranchParameter.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BackOffice.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BasicTables.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Billing.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Billing.dll.config
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Cities.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FeeCliente.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CountableMovement.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Customer.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DatosArchivoTxt.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Employees.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FEEConfiguration.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\FillSabreU.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraExceptions.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraExceptions.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraMenuUC.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Integra_Report.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Products.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Rol.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\StockSpecial.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Suppliers.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\ThirdParties.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TravelAgencies.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Treasury.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BusinessUnit.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\BusinessUnit.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraServices.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TaFeeCalc.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TaFeeCalc.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\WebServiceSupplierEB.dll.config
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.Common.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.Pdf.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Spire.XLS.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CargaAutomaticaTerceros.dll.config
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Users.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\TreasuryAccounts.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\clsStatistics.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\PUser.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\PUser.dll.config
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Coins.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\CountableCompanies.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Accounts.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\AlternatingCodes.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\DatosUniviajes.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraElectronicBilling.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraUtil.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Concepts.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\Newtonsoft.Json.xml
+F:\financesdocsupport\Finances42\Billing_TM\bin\x86\Debug\LinqToExcel.xml
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.frmelAir.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmEBManagement.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFAManagement.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.frmFacturaGenerada.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReporteFacturas.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.uscCheckedTktValue.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmDelFiles.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerObservations.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerTRM.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerReasonCodeChange.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerServiceOrder.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerIDEmployeeChange.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerCostCenterChange.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.frmInvoiceData.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoiceUC.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCustomer.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmAirSegment.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBaseValue.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillDeposits.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillingClosing.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBillReference.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBspReportParameters.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmBuscaVoucher.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeCorporatecustomer.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangePayment.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSalesMan.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmChangeSupplier.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmFilesfromCustomer.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmInvoice.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmModifyIataOfTicket.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmNewCustomerCCard.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmOtherProduct.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPlans.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceRange.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmPrintInvoiceTravelAgencyBranch.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmProductType.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmReference.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmRemissionByClient.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmrptSalesWithoutreceipt.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclient.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientFee.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyclientSubProduct.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployed.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyEmployedOne.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesByOtherProducts.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplier.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbySupplierByProduct.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesbyVoucher.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesExcel.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSalesResume.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchAirports.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchInvoice.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSearchReference.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmSecondTicket.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmterrestrialPortion.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.frmVouTCredito.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscControlBaseChanges.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.uscCustomerChange.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Billing_IO.Billing_IO.uscmanual.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.Resources.resources
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.vbproj.Up2Date
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.dll
+F:\financesdocsupport\Finances42\Billing_TM\obj\x86\Debug\Billing_IO.pdb

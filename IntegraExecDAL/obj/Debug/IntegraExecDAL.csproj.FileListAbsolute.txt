@@ -1,0 +1,81 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\IntegraExecDAL.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\IntegraExecDAL.pdb
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Caching.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Common.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Data.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.ExceptionHandling.Logging.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.EnterpriseLibrary.Logging.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\bin\Debug\Microsoft.Practices.ObjectBuilder.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraExecDAL\obj\Debug\IntegraExecDAL.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraExecDAL\obj\Debug\IntegraE.BC47F832.Up2Date
+F:\financesdocsupport\Finances42\IntegraExecDAL\obj\Debug\IntegraExecDAL.dll
+F:\financesdocsupport\Finances42\IntegraExecDAL\obj\Debug\IntegraExecDAL.pdb

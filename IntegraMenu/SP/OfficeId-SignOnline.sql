@@ -1,0 +1,10 @@
+CREATE TABLE [dbo].[OfficeId-SignOnline](
+	[OfficeId] [varchar](10) NOT NULL,
+	[Sign] [varchar](10) NOT NULL,
+ CONSTRAINT [PK_OfficeId-SignOnline] PRIMARY KEY CLUSTERED 
+(
+	[OfficeId] ASC,
+	[Sign] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON) ON [PRIMARY]
+) ON [PRIMARY]
+

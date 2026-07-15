@@ -1,0 +1,1200 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{ED40229C-D3F4-4560-B0F7-3624F3985461}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Reports</RootNamespace>
+    <AssemblyName>Reports</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Reports.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>x86</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Reports.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="Interop.CRUFLntl">
+      <HintPath>..\References\Interop.CRUFLntl.dll</HintPath>
+      <EmbedInteropTypes>False</EmbedInteropTypes>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Web.Services" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Reports\Accounts\ListAccountsReport.vb">
+      <DependentUpon>ListAccountsReport.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Accounts\{423D738C-EE34-4834-8CB5-B390A5210ACE}.vb">
+      <DependentUpon>{423D738C-EE34-4834-8CB5-B390A5210ACE}.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Accounts\{C6DE3196-D1F0-4DAA-B837-5028C8ED3986}.vb">
+      <DependentUpon>{C6DE3196-D1F0-4DAA-B837-5028C8ED3986}.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\AerialReports\AccountStateBSP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\AccountStateBSP2.vb">
+      <DependentUpon>AccountStateBSP.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\AerialReports\dsDiferencia.Designer.vb">
+      <DependentUpon>dsDiferencia.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmAerialReportI.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmAerialReportN.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmBSP.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmChangeCommission.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmConciliaBSP.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmDeskubra.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmEPMExcel.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmEPMExcelConfig.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmNoVenta.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmRemuneraCombustible.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmStateBSP.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\frmTA.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\AerialReports\rptAerialI.vb">
+      <DependentUpon>rptAerialI.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\CountableBudget\frmCountableBudgetR.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Customer\frmCustomerSalesByCCenter.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Customer\frmCustomerSalesByEmpId.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Customer\frmCustomerSalesByGroup.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Customer\frmInactiveCustomer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\CXP\frmReportCXP.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsComision.Designer.vb">
+      <DependentUpon>dsComision.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsComprasClientes.Designer.vb">
+      <DependentUpon>dsComprasClientes.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsEmployeeComission.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsEmployeeComission.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsIvaRetencion.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsIvaRetencion.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsReadInvoiceDetailRanking.Designer.vb">
+      <DependentUpon>dsReadInvoiceDetailRanking.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsSalesSummaryByAirline.Designer.vb">
+      <DependentUpon>dsSalesSummaryByAirline.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsTA.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTA.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSets\dsUserRoles.Designer.vb">
+      <DependentUpon>dsUserRoles.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsInvoiceProduct.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dtsInvoiceProduct.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsMonthSalesEmployees.Designer.vb">
+      <DependentUpon>dtsMonthSalesEmployees.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsParticipationByAirLinePath.Designer.vb">
+      <DependentUpon>dtsParticipationByAirLinePath.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsReadInvoiceDetail.Designer.vb">
+      <DependentUpon>dtsReadInvoiceDetail.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsrptInformationOfPortfolioMonth.Designer.vb">
+      <DependentUpon>dtsrptInformationOfPortfolioMonth.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\DataSets\dtsSalesVouchers.Designer.vb">
+      <DependentUpon>dtsSalesVouchers.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Destiny\Destiny.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Files\frmFileReport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Files\rptFiles.vb">
+      <DependentUpon>rptFiles.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\frmRptPlanTercero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\frmAccountMovement.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\frmDiasCartera.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\frmInformationOfPortfolio.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\frmInformationOfPortfolioMonth.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\frmRotacionCartera.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\FrmRptCarteraByCentroCosto.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Portofolio\PortafolioForInvoice.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\SalesBudget\frmSalesBudgetR.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\dsDOperation.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsDOperation.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="Reports\Sales\FormVisor.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmBranchOffices.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmControlDiario.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmCustomerBilling.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmCustomerSalesByAirline.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmCustomerTicketsAndOthers.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmDiaryOperation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmInvoiceProduct.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmMonthSalesByProduct.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmMonthSalesEmployees.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmPrintVoucher.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmProgBar.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmReasonCode.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmReportNdNc.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmResumSales.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmResumSalesBySubProductType.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\FrmRptInvoiceSubProducts.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\FrmRptNotesOfRepor.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\FrmRptPaymentsSupport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\FrmRptSalesReport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\FrmRptSalesSupplierVoucher.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmSalesAero.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmSalesBySupplierYear.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmSalesOfcCavat.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmSalesPax.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmSalesSummaryByAirline.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmTourCodeReport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmTypeSale.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\frmVentaDetallada.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Sales\ResumenVentas.Designer.vb">
+      <DependentUpon>ResumenVentas.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Sales\rptSalesSummaryByAirline.vb">
+      <DependentUpon>rptSalesSummaryByAirline.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Sales\TransactionDailyReport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmAirlineStatistic.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmParticipacionAerolinea.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmParticipacionAerolineaDestino.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmParticipationAirLinePath.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmStatisticBySupplier.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\FrmStatisticBySupplierRuta.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmStatisticSalesByClientAnnual.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\frmStatisticsBySupplierCustomerItinerary.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistic\SalesByClient.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Stock\ControlOfTicketDeliveries.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Stock\frmAnnulledTickets.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Stock\frmNoSoldTicket.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Stock\frmSaldos.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Reports\Stock\rptSaltos.vb">
+      <DependentUpon>rptSaltos.rpt</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <SubType>Component</SubType>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Stock\saltos.Designer.vb">
+      <DependentUpon>saltos.xsd</DependentUpon>
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Reports\Treasury\frmRT.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmAerialReportI.resx">
+      <DependentUpon>frmAerialReportI.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmAerialReportN.resx">
+      <DependentUpon>frmAerialReportN.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmBSP.resx">
+      <DependentUpon>frmBSP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmChangeCommission.resx">
+      <DependentUpon>frmChangeCommission.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmConciliaBSP.resx">
+      <DependentUpon>frmConciliaBSP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmDeskubra.resx">
+      <DependentUpon>frmDeskubra.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmEPMExcel.resx">
+      <DependentUpon>frmEPMExcel.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmEPMExcelConfig.resx">
+      <DependentUpon>frmEPMExcelConfig.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmNoVenta.resx">
+      <DependentUpon>frmNoVenta.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmRemuneraCombustible.resx">
+      <DependentUpon>frmRemuneraCombustible.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmStateBSP.resx">
+      <DependentUpon>frmStateBSP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\frmTA.resx">
+      <DependentUpon>frmTA.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CountableBudget\frmCountableBudgetR.resx">
+      <DependentUpon>frmCountableBudgetR.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Customer\frmCustomerSalesByCCenter.resx">
+      <DependentUpon>frmCustomerSalesByCCenter.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Customer\frmCustomerSalesByEmpId.resx">
+      <DependentUpon>frmCustomerSalesByEmpId.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Customer\frmCustomerSalesByGroup.resx">
+      <DependentUpon>frmCustomerSalesByGroup.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Customer\frmInactiveCustomer.resx">
+      <DependentUpon>frmInactiveCustomer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\CXP\frmReportCXP.resx">
+      <DependentUpon>frmReportCXP.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Destiny\Destiny.resx">
+      <DependentUpon>Destiny.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Files\frmFileReport.resx">
+      <DependentUpon>frmFileReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\frmRptPlanTercero.resx">
+      <DependentUpon>frmRptPlanTercero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\frmAccountMovement.resx">
+      <DependentUpon>frmAccountMovement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\frmDiasCartera.resx">
+      <DependentUpon>frmDiasCartera.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\frmInformationOfPortfolio.resx">
+      <DependentUpon>frmInformationOfPortfolio.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\frmInformationOfPortfolioMonth.resx">
+      <DependentUpon>frmInformationOfPortfolioMonth.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\frmRotacionCartera.resx">
+      <DependentUpon>frmRotacionCartera.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\FrmRptCarteraByCentroCosto.resx">
+      <DependentUpon>FrmRptCarteraByCentroCosto.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Portofolio\PortafolioForInvoice.resx">
+      <DependentUpon>PortafolioForInvoice.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\SalesBudget\frmSalesBudgetR.resx">
+      <DependentUpon>frmSalesBudgetR.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FormVisor.resx">
+      <DependentUpon>FormVisor.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmBranchOffices.resx">
+      <DependentUpon>frmBranchOffices.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmControlDiario.resx">
+      <DependentUpon>frmControlDiario.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmCustomerBilling.resx">
+      <DependentUpon>frmCustomerBilling.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmCustomerSalesByAirline.resx">
+      <DependentUpon>frmCustomerSalesByAirline.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmCustomerTicketsAndOthers.resx">
+      <DependentUpon>frmCustomerTicketsAndOthers.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmDiaryOperation.resx">
+      <DependentUpon>frmDiaryOperation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmInvoiceProduct.resx">
+      <DependentUpon>frmInvoiceProduct.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmMonthSalesByProduct.resx">
+      <DependentUpon>frmMonthSalesByProduct.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmMonthSalesEmployees.resx">
+      <DependentUpon>frmMonthSalesEmployees.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmPrintVoucher.resx">
+      <DependentUpon>frmPrintVoucher.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmProgBar.resx">
+      <DependentUpon>frmProgBar.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmReasonCode.resx">
+      <DependentUpon>frmReasonCode.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmReportNdNc.resx">
+      <DependentUpon>frmReportNdNc.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmResumSales.resx">
+      <DependentUpon>frmResumSales.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmResumSalesBySubProductType.resx">
+      <DependentUpon>frmResumSalesBySubProductType.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FrmRptInvoiceSubProducts.resx">
+      <DependentUpon>FrmRptInvoiceSubProducts.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FrmRptNotesOfRepor.resx">
+      <DependentUpon>FrmRptNotesOfRepor.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FrmRptPaymentsSupport.resx">
+      <DependentUpon>FrmRptPaymentsSupport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FrmRptSalesReport.resx">
+      <DependentUpon>FrmRptSalesReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\FrmRptSalesSupplierVoucher.resx">
+      <DependentUpon>FrmRptSalesSupplierVoucher.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmSalesAero.resx">
+      <DependentUpon>frmSalesAero.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmSalesBySupplierYear.resx">
+      <DependentUpon>frmSalesBySupplierYear.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmSalesOfcCavat.resx">
+      <DependentUpon>frmSalesOfcCavat.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmSalesPax.resx">
+      <DependentUpon>frmSalesPax.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmSalesSummaryByAirline.resx">
+      <DependentUpon>frmSalesSummaryByAirline.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmTourCodeReport.resx">
+      <DependentUpon>frmTourCodeReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmTypeSale.resx">
+      <DependentUpon>frmTypeSale.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\frmVentaDetallada.resx">
+      <DependentUpon>frmVentaDetallada.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Sales\TransactionDailyReport.resx">
+      <DependentUpon>TransactionDailyReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmAirlineStatistic.resx">
+      <DependentUpon>frmAirlineStatistic.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmParticipacionAerolinea.resx">
+      <DependentUpon>frmParticipacionAerolinea.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmParticipacionAerolineaDestino.resx">
+      <DependentUpon>frmParticipacionAerolineaDestino.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmParticipationAirLinePath.resx">
+      <DependentUpon>frmParticipationAirLinePath.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmStatisticBySupplier.resx">
+      <DependentUpon>frmStatisticBySupplier.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\FrmStatisticBySupplierRuta.resx">
+      <DependentUpon>FrmStatisticBySupplierRuta.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmStatisticSalesByClientAnnual.resx">
+      <DependentUpon>frmStatisticSalesByClientAnnual.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\frmStatisticsBySupplierCustomerItinerary.resx">
+      <DependentUpon>frmStatisticsBySupplierCustomerItinerary.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistic\SalesByClient.resx">
+      <DependentUpon>SalesByClient.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Stock\ControlOfTicketDeliveries.resx">
+      <DependentUpon>ControlOfTicketDeliveries.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Stock\frmAnnulledTickets.resx">
+      <DependentUpon>frmAnnulledTickets.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Stock\frmNoSoldTicket.resx">
+      <DependentUpon>frmNoSoldTicket.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Stock\frmSaldos.resx">
+      <DependentUpon>frmSaldos.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Treasury\frmRT.resx">
+      <DependentUpon>frmRT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+    <EmbeddedResource Include="Reports\Accounts\{423D738C-EE34-4834-8CB5-B390A5210ACE}.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>{423D738C-EE34-4834-8CB5-B390A5210ACE}.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Accounts\{C6DE3196-D1F0-4DAA-B837-5028C8ED3986}.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>{C6DE3196-D1F0-4DAA-B837-5028C8ED3986}.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Accounts\ListAccountsReport.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>ListAccountsReport.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\AccountStateBSP.resx">
+      <DependentUpon>AccountStateBSP.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\AerialReports\AccountStateBSP.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>AccountStateBSP2.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Content Include="Reports\AerialReports\dsDiferencia.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDiferencia.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\AerialReports\dsDiferencia.xsc">
+      <DependentUpon>dsDiferencia.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\AerialReports\dsDiferencia.xss">
+      <DependentUpon>dsDiferencia.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\AerialReports\dsDiferencia.xsx">
+      <DependentUpon>dsDiferencia.xsd</DependentUpon>
+    </None>
+    <EmbeddedResource Include="Reports\AerialReports\rptAerialI.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptAerialI.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Content Include="Reports\DataSets\dsComision.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsComision.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\CXP\NotesSupplierDocSup.rpt" />
+    <None Include="Reports\CXP\rptSupportDocument.rpt" />
+    <None Include="Reports\DataSets\dsComision.xsc">
+      <DependentUpon>dsComision.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsComision.xss">
+      <DependentUpon>dsComision.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsComision.xsx">
+      <DependentUpon>dsComision.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsComprasClientes.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsComprasClientes.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dsComprasClientes.xsc">
+      <DependentUpon>dsComprasClientes.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsComprasClientes.xss">
+      <DependentUpon>dsComprasClientes.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsComprasClientes.xsx">
+      <DependentUpon>dsComprasClientes.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsEmployeeComission.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsEmployeeComission.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Reports\DataSets\dsEmployeeComission.xsc">
+      <DependentUpon>dsEmployeeComission.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsEmployeeComission.xss">
+      <DependentUpon>dsEmployeeComission.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsEmployeeComission.xsx">
+      <DependentUpon>dsEmployeeComission.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsIvaRetencion.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsIvaRetencion.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Reports\DataSets\dsIvaRetencion.xsc">
+      <DependentUpon>dsIvaRetencion.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsIvaRetencion.xss">
+      <DependentUpon>dsIvaRetencion.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsIvaRetencion.xsx">
+      <DependentUpon>dsIvaRetencion.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsReadInvoiceDetailRanking.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsReadInvoiceDetailRanking.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dsReadInvoiceDetailRanking.xsc">
+      <DependentUpon>dsReadInvoiceDetailRanking.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsReadInvoiceDetailRanking.xss">
+      <DependentUpon>dsReadInvoiceDetailRanking.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsReadInvoiceDetailRanking.xsx">
+      <DependentUpon>dsReadInvoiceDetailRanking.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsSalesSummaryByAirline.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsSalesSummaryByAirline.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dsSalesSummaryByAirline.xsc">
+      <DependentUpon>dsSalesSummaryByAirline.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsSalesSummaryByAirline.xss">
+      <DependentUpon>dsSalesSummaryByAirline.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsSalesSummaryByAirline.xsx">
+      <DependentUpon>dsSalesSummaryByAirline.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsTA.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTA.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Reports\DataSets\dsTA.xsc">
+      <DependentUpon>dsTA.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsTA.xss">
+      <DependentUpon>dsTA.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsTA.xsx">
+      <DependentUpon>dsTA.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dsUserRoles.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsUserRoles.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dsUserRoles.xsc">
+      <DependentUpon>dsUserRoles.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsUserRoles.xss">
+      <DependentUpon>dsUserRoles.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dsUserRoles.xsx">
+      <DependentUpon>dsUserRoles.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsInvoiceProduct.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsInvoiceProduct.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Reports\DataSets\dtsInvoiceProduct.xsc">
+      <DependentUpon>dtsInvoiceProduct.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsInvoiceProduct.xss">
+      <DependentUpon>dtsInvoiceProduct.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsInvoiceProduct.xsx">
+      <DependentUpon>dtsInvoiceProduct.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsMonthSalesEmployees.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsMonthSalesEmployees.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dtsMonthSalesEmployees.xsc">
+      <DependentUpon>dtsMonthSalesEmployees.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsMonthSalesEmployees.xss">
+      <DependentUpon>dtsMonthSalesEmployees.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsMonthSalesEmployees.xsx">
+      <DependentUpon>dtsMonthSalesEmployees.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsParticipationByAirLinePath.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsParticipationByAirLinePath.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dtsParticipationByAirLinePath.xsc">
+      <DependentUpon>dtsParticipationByAirLinePath.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsParticipationByAirLinePath.xss">
+      <DependentUpon>dtsParticipationByAirLinePath.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsParticipationByAirLinePath.xsx">
+      <DependentUpon>dtsParticipationByAirLinePath.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsReadInvoiceDetail.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsReadInvoiceDetail.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dtsReadInvoiceDetail.xsc">
+      <DependentUpon>dtsReadInvoiceDetail.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsReadInvoiceDetail.xss">
+      <DependentUpon>dtsReadInvoiceDetail.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsReadInvoiceDetail.xsx">
+      <DependentUpon>dtsReadInvoiceDetail.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsrptInformationOfPortfolioMonth.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsrptInformationOfPortfolioMonth.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dtsrptInformationOfPortfolioMonth.xsc">
+      <DependentUpon>dtsrptInformationOfPortfolioMonth.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsrptInformationOfPortfolioMonth.xss">
+      <DependentUpon>dtsrptInformationOfPortfolioMonth.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsrptInformationOfPortfolioMonth.xsx">
+      <DependentUpon>dtsrptInformationOfPortfolioMonth.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\DataSets\dtsSalesVouchers.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dtsSalesVouchers.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\DataSets\dtsSalesVouchers.xsc">
+      <DependentUpon>dtsSalesVouchers.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsSalesVouchers.xss">
+      <DependentUpon>dtsSalesVouchers.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\DataSets\dtsSalesVouchers.xsx">
+      <DependentUpon>dtsSalesVouchers.xsd</DependentUpon>
+    </None>
+    <EmbeddedResource Include="Reports\Files\rptFiles.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptFiles.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Content Include="Reports\Sales\dsDOperation.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsDOperation.Designer.vb</LastGenOutput>
+      <SubType>Designer</SubType>
+    </Content>
+    <None Include="Reports\Sales\dsDOperation.xsc">
+      <DependentUpon>dsDOperation.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Sales\dsDOperation.xss">
+      <DependentUpon>dsDOperation.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Sales\dsDOperation.xsx">
+      <DependentUpon>dsDOperation.xsd</DependentUpon>
+    </None>
+    <Content Include="Reports\Sales\ResumenVentas.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>ResumenVentas.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\Sales\ResumenVentas.xsc">
+      <DependentUpon>ResumenVentas.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Sales\ResumenVentas.xss">
+      <DependentUpon>ResumenVentas.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Sales\ResumenVentas.xsx">
+      <DependentUpon>ResumenVentas.xsd</DependentUpon>
+    </None>
+    <EmbeddedResource Include="Reports\Sales\rptSalesSummaryByAirline.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSalesSummaryByAirline.vb</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Stock\rptSaltos.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>rptSaltos.vb</LastGenOutput>
+    </EmbeddedResource>
+    <Content Include="Reports\Stock\saltos.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>saltos.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="Reports\Stock\saltos.xsc">
+      <DependentUpon>saltos.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Stock\saltos.xss">
+      <DependentUpon>saltos.xsd</DependentUpon>
+    </None>
+    <None Include="Reports\Stock\saltos.xsx">
+      <DependentUpon>saltos.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Project>{A2C2D0D4-A24E-4E8C-AC13-F8CE91BCA0F3}</Project>
+      <Name>Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AirPorts\AirPorts.vbproj">
+      <Project>{E2B9D41A-0146-4C2E-88EC-BF9DD74C0652}</Project>
+      <Name>AirPorts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847AB-0BD5-41DF-A4E2-43634173A8B5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Project>{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}</Project>
+      <Name>BasicTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing\Billing.vbproj">
+      <Project>{B2AE28B3-95F8-489C-9539-5A4E0506B27E}</Project>
+      <Name>Billing</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Billing_TM\Billing_IO.vbproj">
+      <Project>{FC478CB8-EC47-44C3-A947-95DC52533131}</Project>
+      <Name>Billing_IO</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Cities\Cities.vbproj">
+      <Project>{73B01460-9901-4E46-BA35-D38BA301FE58}</Project>
+      <Name>Cities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ConsiBSP\ConsiBSP.vbproj">
+      <Project>{0CCF2BB8-0C28-4821-919B-AAEF5E91D977}</Project>
+      <Name>ConsiBSP</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Project>{4AB26963-0048-4863-810C-1E96B61969ED}</Project>
+      <Name>CostCenters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2BA044A4-40F7-4ECA-A04D-8402FBE35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Employees\Employees.vbproj">
+      <Project>{ED8878BB-19E1-4401-BB35-C0F08DD9F9B7}</Project>
+      <Name>Employees</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\GenExcel\GenExcel.vbproj">
+      <Project>{6EF6406E-DF36-4BED-9179-5B579FC074CC}</Project>
+      <Name>GenExcel</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ED4E20-0216-4DB9-8943-176C2A82B2A4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3FC9677C-15D2-4575-914E-411F07101AC6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\products\Products.vbproj">
+      <Project>{64C19393-9824-4D52-96B5-E6B4472B555F}</Project>
+      <Name>Products</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReportsSales\ReportsSales.vbproj">
+      <Project>{E1BEB45B-E9F9-48EE-910D-C9596A8E5807}</Project>
+      <Name>ReportsSales</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Project>{F82EC351-0315-417D-BD92-775F87AF9B46}</Project>
+      <Name>Rol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\SalesBudget\SalesBudget.vbproj">
+      <Project>{49083DE1-A594-4D4B-9C47-8E70F7C22093}</Project>
+      <Name>SalesBudget</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\StockTicket\StockTicket.vbproj">
+      <Project>{5D88B71A-45BF-431D-A083-B5A3F842259A}</Project>
+      <Name>StockTicket</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Suppliers\Suppliers.vbproj">
+      <Project>{AAB4EC76-22DD-4576-9213-FC89BD6D5276}</Project>
+      <Name>Suppliers</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TravelAgencies\TravelAgencies.vbproj">
+      <Project>{FD5324DD-9B48-4B87-AD51-36D7661BE129}</Project>
+      <Name>TravelAgencies</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury\Treasury.vbproj">
+      <Project>{58C98A88-5A8B-4A26-BD1F-13F1E6F4C62C}</Project>
+      <Name>Treasury</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Treasury_IO\Treasury_IO.vbproj">
+      <Project>{9EAEB45A-BEBE-4B04-9D00-C60891160358}</Project>
+      <Name>Treasury_IO</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

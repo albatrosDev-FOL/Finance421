@@ -1,0 +1,137 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.xml
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\RCOnline.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.xml
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\RCOnline\obj\x86\Debug\RCOnline.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\RCOnline.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\RCOnline.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\RCOnline.xml
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.dll
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.xml
+C:\Proyectos\INTEGRA\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\RCOnline.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\RCOnline.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\RCOnline.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.xml
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\RCOnline.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\RCOnline.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\RCOnline.xml
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.dll
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.xml
+F:\Repositorio\Finance\IntegraProyect\RCOnline\obj\x86\Debug\RCOnline.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\RCOnline.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\RCOnline.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\RCOnline.xml
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\RCOnline\bin\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\RCOnline.Resources.resources
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\AmadeusLATAM.MBO.AutomatedDocuments.TreasuryRCOnline.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\AmadeusL.66F3E737.Up2Date
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\RCOnline.dll
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\RCOnline.xml
+F:\financesdocsupport\Finances42\RCOnline\obj\x86\Debug\RCOnline.pdb

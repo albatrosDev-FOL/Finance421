@@ -1,0 +1,18 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Customer
+</name>
+</assembly>
+<members>
+<member name="M:Customer.SubCustomer.ValidateCodeThirdPartySub(System.String,System.Int32)">
+ <summary>
+ Valida si existe el código del subproveedor de acuerdo al Id del proveedor principal
+ </summary>
+ <param name="strCode">Código de proveedor a buscar</param>
+ <param name="intThirdPartyId">Id del proveedor principal</param>
+ <returns>DataTable Info Subproveedor con el código ya asignado</returns>
+</member>
+</members>
+</doc>

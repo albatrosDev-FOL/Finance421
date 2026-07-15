@@ -1,0 +1,317 @@
+﻿<?xml version="1.0"?>
+<Nodos>
+  <TreeViewNode name="mnuAdministrator" value="Administrador    ▼" Parent="Root" StateImageKey="Administrador.png" Tag="Administrador" Hab="False">
+    <TreeViewNode name="mnuAdmonFE" value="Seguimiento Facturación Electrónica ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Fact Electrónica" Hab="False"/>
+    <TreeViewNode name="mnufesupplier" value="Traza de proveedores de facturación Electrónica" Parent="mnuAdmonFE" StateImageKey="" Tag="Traza de proveedores de facturación Electronica" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuStatesFE" value="Notificación Estado Facturación Electrónica" Parent="mnuAdmonFE" StateImageKey="" Tag="Notificación Estado Facturación Electronica" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuConsecutiveOfDocuments" value="Consecutivos" Parent="mnuAdministrator" StateImageKey="" Tag="Consecutivos" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuUser" value="Usuarios" Parent="mnuAdministrator" StateImageKey="" Tag="Usuarios" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuConcepts" value="Conceptos" Parent="mnuAdministrator" StateImageKey="" Tag="Conceptos" Hab="False" Alk="0" />
+    <TreeViewNode name="nmuEmployees" value="Empleados    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Empleados" Hab="False">
+      <TreeViewNode name="nmuAgents" value="Tiqueteadores" Parent="nmuEmployees" StateImageKey="" Tag="Tiqueteadores" Hab="False" Alk="0" />
+      <TreeViewNode name="nmuTeller" value="Vendedores" Parent="nmuEmployees" StateImageKey="" Tag="Vendedores" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuEmployeeAdministrator" value="Empleados Administradores" Parent="nmuEmployees" StateImageKey="" Tag="Empleados Administrativos" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuCargaInicial" value="Carga Inicial    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Carga Inicial" Hab="True" >
+      <TreeViewNode name="mnuCargaTercerosSaldos" value="Carga Terceros/Saldos" Parent="mnuCargaInicial" StateImageKey="" Tag="Carga Terceros/Saldos" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuBD" value="Base de Datos    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Base de Datos" Hab="True">
+      <TreeViewNode name="mnuLimpiaBD" value="Limpiar Base de Datos" Parent="mnuBD" StateImagfeKey="" Tag="Limpiar Base de Datos" Hab="True" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuVentasOnlineR" value="Ventas    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Ventas" Hab="True" >
+      <TreeViewNode name="mnuVentasOnline" value="Configuracion ventas online" Parent="mnuVentasOnlineR" StateImageKey="" Tag="Configuracion ventas online" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="nmuClients" value="Clientes     ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Clientes" Hab="False" >
+      <TreeViewNode name="mnuCustomer" value="Crear Clientes" Parent="nmuClients" StateImageKey="" Tag="Crear Clientes" Hab="False" Alk="0" />
+      <TreeViewNode name="MnuConfigurarFEE" value="Configurar FEE" Parent="nmuClients" StateImageKey="" Tag="Configurar FEE" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="nmuSuppliers" value="Proveedores" Parent="mnuAdministrator" StateImageKey="" Tag="Proveedores" Hab="False" Alk="0" />
+    <TreeViewNode name="nmuStock" value="Control de Tiquetes" Parent="mnuAdministrator" StateImageKey="" Tag="&amp;Control de Tiquetes" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuStockSpecial" value="Promociones" Parent="mnuAdministrator" StateImageKey="" Tag="Promociones" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuTicketCancellation" value="Anular Tiquetes sin Facturar" Parent="mnuAdministrator" StateImageKey="" Tag="Anulación Tiquetes sin Facturar" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuRevTkt" value="Reversion de tiquetes anulados manualmente" Parent="mnuAdministrator" StateImageKey="" Tag="Reversion de tiquetes anulados manualmente" Hab="False" Alk="0" />
+    <TreeViewNode name="mnu_TRM" value="Tasa de Cambio" Parent="mnuAdministrator" StateImageKey="" Tag="Tasa de Cambio" Hab="False" Alk="0" />
+    <TreeViewNode name="nmuProducts" value="Productos    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Productos" Hab="False">
+      <TreeViewNode name="mnuProduct" value="Producto" Parent="nmuProducts" StateImageKey="" Tag="Producto" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuSubProduct" value="SubProducto" Parent="nmuProducts" StateImageKey="" Tag="Sub Producto" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuSubProductsSupplier" value="Sub Productos - Proveedores" Parent="nmuProducts" StateImageKey="" Tag="Sub Productos - Proveedores" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuPlanIncentivo" value="Planes - Incentivos" Parent="nmuProducts" StateImageKey="" Tag="Planes - Incentivos" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuCommision" value="Comisiones    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Comisiones" Hab="False">
+      <TreeViewNode name="mnuCalculateCommissions" value="Liquidación de Comisiones" Parent="mnuCommision" StateImageKey="" Tag="Liquidación de Comisiones" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuChangeCom" value="Cambio de Comisiones" Parent="mnuCommision" StateImageKey="" Tag="Cambio de Comisiones" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuEmployeesIncentives" value="Incentivos empleados" Parent="mnuCommision" StateImageKey="" Tag="Incentivos empleados" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="nmuBasicTables" value="Tablas Básicas    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Tablas Básicas Parte 1" Hab="True">
+        <TreeViewNode name="nmuBasicTables1" value="Tablas Básicas Parte 1    ▼" Parent="nmuBasicTables" StateImageKey="" Tag="Tablas Básicas Inicial" Hab="True">
+        <TreeViewNode name="nmuAirClasses" value="Clases Aereas" Parent="nmuBasicTables1" StateImageKey="" Tag="Clases Aereas" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuCreditCards" value="Clases de Tarjetas" Parent="nmuBasicTables1" StateImageKey="" Tag="Clases de Tarjetas" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuBanks" value="Bancos" Parent="nmuBasicTables1" StateImageKey="" Tag="Bancos" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuBankingNetworks" value="Redes Bancarias" Parent="nmuBasicTables1" StateImageKey="" Tag="Redes Bancarias" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuDestinations" value="Destinos" Parent="nmuBasicTables1" StateImageKey="" Tag="Destinos" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuGDS" value="GDS" Parent="nmuBasicTables1" StateImageKey="" Tag="GDS" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuAccountTypes" value="Tipos de Cuentas" Parent="nmuBasicTables1" StateImageKey="" Tag="Tipos de Cuentas" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuThirdPartyTypes" value="Tipos de Terceros" Parent="nmuBasicTables1" StateImageKey="" Tag="Tipos de Terceros" Hab="true" />
+        <TreeViewNode name="nmuIVA" value="Tipo de IVA" Parent="nmuBasicTables1" StateImageKey="" Tag="Tipo de IVA" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuCities" value="Ciudades" Parent="nmuBasicTables1" StateImageKey="" Tag="Ciudades" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuCountries" value="Países" Parent="nmuBasicTables1" StateImageKey="" Tag="Países" Hab="False" Alk="0" />
+        <TreeViewNode name="nmuAirPorts" value="Aeropuertos" Parent="nmuBasicTables1" StateImageKey="" Tag="Aeropuertos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuAccountCharacteristics" value="Características de Cuentas Contables" Parent="nmuBasicTables1" StateImageKey="" Tag="Características de Cuentas Contables" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuSupplierFE" value="Configuración Proveedor Facturación Electrónica" Parent="nmuBasicTables1" StateImageKey="" Tag="Configuración Proveedor Facturación Electrónica" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuRemarks" value="Configuración de Remarks" Parent="nmuBasicTables1" StateImageKey="" Tag="Configuración de Remarks" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="nmuBasicTables2" value="Tablas Básicas Parte 2    ▼" Parent="nmuBasicTables" StateImageKey="" Tag="Tablas Básicas Parte 2" Hab="True">
+        <TreeViewNode name="mnuEconomicActivities" value="Actividades Económicas" Parent="nmuBasicTables2" StateImageKey="" Tag="Actividades Económicas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuSalesType" value="Tipos de Ventas" Parent="nmuBasicTables2" StateImageKey="" Tag="Tipos de Ventas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuTaxes" value="Impuestos" Parent="nmuBasicTables2" StateImageKey="" Tag="Impuestos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuTaxPayerType" value="Tipo de Contribuyente" Parent="nmuBasicTables2" StateImageKey="" Tag="Tipo de Contribuyente" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuZones" value="Zonas" Parent="nmuBasicTables2" StateImageKey="" Tag="Zonas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFEEConfiguration" value="Configuracion FEE" Parent="nmuBasicTables2" StateImageKey="" Tag="Configuracion FEE" Hab="True" />
+        <TreeViewNode name="mnupTA" value="Configuracion TA" Parent="nmuBasicTables2" StateImageKey="" Tag="Configuracion TA" Hab="True" />
+        <TreeViewNode name="mnuRangoCartera" value="Rangos Análisis de Cartera" Parent="nmuBasicTables2" StateImageKey="" Tag="Rangos Análisis de Cartera" Hab="True" />
+        <TreeViewNode name="mnuCustomerTypes" value="Tipos de Cliente" Parent="nmuBasicTables2" StateImageKey="" Tag="Tipos de Cliente" Hab="True" />
+        <TreeViewNode name="mnuCustomerGroups" value="Grupos Económicos" Parent="nmuBasicTables2" StateImageKey="" Tag="Grupos Económicos" Hab="True" />
+        <TreeViewNode name="MnuCodigoDANE" value="Código DANE" Parent="nmuBasicTables2" StateImageKey="" Tag="Código DANE" Hab="True" />
+        <TreeViewNode name="mnuMAC" value="Direcciones MAC" Parent="nmuBasicTables2" StateImageKey="" Tag="Direcciones MAC" Hab="True" />
+      </TreeViewNode>
+	  </TreeViewNode>
+    <TreeViewNode name="mnuAdmoTreasury" value="Tesorería    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Tesorería" Hab="False">
+      <TreeViewNode name="mnuBankingAccounts" value="Cuentas Bancarias" Parent="mnuAdmoTreasury" StateImageKey="" Tag="Cuentas Bancarias" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuStochCheck" value="Chequeras y Cupones" Parent="mnuAdmoTreasury" StateImageKey="" Tag="Chequeras y Cupones" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuChecksPrinting" value="Impresión de Cheques y Egresos" Parent="mnuAdmoTreasury" StateImageKey="" Tag="Impresión de Cheques y Egresos" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuCountableAdministrator" value="Administracion Contabilidad    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Contabilidad" Hab="False">
+      <TreeViewNode name="mnuCompanies" value="Compañias" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Compañias" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuAccountingDocuments" value="Documentos" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Documentos" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuCostCenter" value="Centros de Costo" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Centros de Costo" Hab="True" />
+      <TreeViewNode name="mnuAlternatingCodes" value="Códigos Alternos" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Códigos Alternos" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuTransactions1" value="Comprobantes" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Comprobantes" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuAccounts" value="Cuentas Contables" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Cuentas Contables" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuFixedTransaction" value="Comprobantes Fijos" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Comprobantes Fijos" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuRegistries" value="Causaciones" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Causaciones" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuInitialCountableBalances" value="Saldos Iniciales" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Saldos Iniciales" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuCountableBudget" value="Presupuesto" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Presupuesto" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuLostAndUtilityAccounts" value="Cuentas de Utilidad y Perdida" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Cuentas de Utilidad y Perdida" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuResolutionChangeAgencyBranch" value="Actualización Resolución DIAN" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Actualización Resolución DIAN" Hab="True" />
+      <TreeViewNode name="mnuResolutionFE" value="Resolución DIAN Factura Electrónica" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Resolución DIAN Factura Electrónica" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuBUnit" value="Unidades de Negocio" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Unidades de Negocio" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuTravelAgencies" value="Sucursales" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Sucursales" Hab="False" Alk="0" />
+	    <TreeViewNode name="mnuCCAgencies" value="Tarjetas propias" Parent="mnuCountableAdministrator" StateImageKey="" Tag="Tarjetas propias" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuLogAuditoria" value="Log de Auditoria" Parent="mnuAdministrator" StateImageKey="" Tag="Log de Auditoria " Hab="False" Alk="0" />
+    <TreeViewNode name="mnuConfSabre" value="Configuración Sabre" Parent="mnuAdministrator" StateImageKey="" Tag="Configuracion Sabre" Hab="True" />
+    <TreeViewNode name="mnuRol" value="Roles" Parent="mnuAdministrator" StateImageKey="" Tag="Roles" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuThirdParties" value="Terceros    ▼" Parent="mnuAdministrator" StateImageKey="" Tag="Terceros" Hab="True">
+      <TreeViewNode name="mnuModifyIdentification" value="Modificación Identificación" Parent="mnuThirdParties" StateImageKey="" Tag="Modificación Identificación" Hab="True" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuUserBD" value="Usuario Base de Datos" Parent="mnuAdministrator" StateImageKey="" Tag="Usuario Base de Datos" Hab="True" />
+    <TreeViewNode name="mnuChangePasswordUser" value="Cambiar Contraseña" Parent="mnuAdministrator" StateImageKey="" Tag="Cambiar Contraseña" Hab="True" />
+    <TreeViewNode name="MnuRelogin" value="Iniciar sesión en otra Sucursal" Parent="mnuAdministrator" StateImageKey="" Tag="Iniciar Sesión en otra sucursal" Hab="True" />
+    <TreeViewNode name="mnuHelp" value="Ayuda" Parent="mnuAdministrator" StateImageKey="" Tag="Ayuda" Hab="False" Alk="0" />
+  </TreeViewNode>
+  <TreeViewNode name="mnuSales" value="Ventas    ▼" Parent="Root" StateImageKey="Ventas.png" Tag="&amp;Ventas" Hab="true">
+    <TreeViewNode name="mnuInvoice" value="Facturación" Parent="mnuSales" StateImageKey="" Tag="Facturación" Hab="true" />
+    <TreeViewNode name="mnuBillinClosing" value="Corte de Facturas" Parent="mnuSales" StateImageKey="" Tag="Corte de Facturas" Hab="true" />
+    <TreeViewNode name="mnuNotesCR" value="Notas Crédito" Parent="mnuSales" StateImageKey="" Tag="Notas Crédito" Hab="true" />
+    <TreeViewNode name="mnuNotesDB" value="Notas Debito" Parent="mnuSales" StateImageKey="" Tag="Notas Debito" Hab="true" />
+    <TreeViewNode name="mnuChargeNotes" value="Notas de Abono y Cargo" Parent="mnuSales" StateImageKey="" Tag="Notas de Abono y Cargo" Hab="True" />
+    <TreeViewNode name="mnuPaymentModified" value="Modificación Formas de Pago" Parent="mnuSales" StateImageKey="" Tag="Modificación Formas de Pago" Hab="true" />
+    <TreeViewNode name="mnuBillReferences" value="Facturación de Remisiones" Parent="mnuSales" StateImageKey="" Tag="Facturación de Remisiones" Hab="True" />
+    <TreeViewNode name="mnuSalesBudget" value="Presupuesto de ventas" Parent="mnuSales" StateImageKey="" Tag="Presupuesto de Ventas" Hab="True" />
+    <TreeViewNode name="mnuReferences" value="Remisiones" Parent="mnuSales" StateImageKey="" Tag="Remisiones" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuRevisaTkt" value="Revisar Tiquetes" Parent="mnuSales" StateImageKey="" Tag="Revisar Tiquetes" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuChangeSalesMan" value="Cambio de Vendedor en Facturas" Parent="mnuSales" StateImageKey="" Tag="Cambio de Vendedor en Facturas" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuChangeIataCode" value="Cambio Código Iata" Parent="mnuSales" StateImageKey="" Tag="Cambio Código Iata" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuChangeSupplier" value="Cambio de Proveedor en Facturas" Parent="mnuSales" StateImageKey="" Tag="Cambio de Proveedor en Facturas" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuPrintVoucherCopia" value="Voucher" Parent="mnuSales" StateImageKey="" Tag="Voucher" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuCambioVentaCorporativo" value="Cambio Venta Cliente Corporativo" Parent="mnuSales" StateImageKey="" Tag="Cambio Venta Cliente Corporativo" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuFilesDel" value="Eliminación de Expedientes" Parent="mnuSales" StateImageKey="" Tag="Eliminación de Expedientes" Hab="False" />
+  </TreeViewNode>
+  <TreeViewNode name="mnuTreasury" value="Tesorería    ▼" Parent="Root" StateImageKey="Tesoreria.png" Tag="&amp;Tesorería" Hab="False">
+    <TreeViewNode name="mnuDeposits" value="Deposito    ▼" Parent="mnuTreasury" StateImageKey="" Tag="Deposito" Hab="False">
+      <TreeViewNode name="mnuDepositOfCustomer" value="Depositos de Clientes" Parent="mnuDeposits" StateImageKey="" Tag="Depositos de Clientes" Hab="True" />
+      <TreeViewNode name="nmuSupplierDeposits" value="Depositos a Proveedores" Parent="mnuDeposits" StateImageKey="" Tag="Depositos a Proveedores" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuDepositDevolution" value="Devolución Depósitos de Clientes" Parent="mnuDeposits" StateImageKey="" Tag="Devolución Depósitos de Clientes" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuChangeCustomerByDeposit" value="Cambio de Cliente en Depósito" Parent="mnuDeposits" StateImageKey="" Tag="Cambio de Cliente en Depósito" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuWithdrawal" value="Egresos" Parent="mnuTreasury" StateImageKey="" Tag="Egresos" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuNC" value="Nota Crédito de Tesorería" Parent="mnuTreasury" StateImageKey="" Tag="Nota Crédito de Tesorería" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuND" value="Nota Débito de Tesorería" Parent="mnuTreasury" StateImageKey="" Tag="Nota Débito de Tesorería" Hab="False" Alk="0" />
+    <TreeViewNode name="nmuRC" value="Recibo de Caja    ▼" Parent="mnuTreasury" StateImageKey="" Tag="Recibo de Caja" Hab="True">
+      <TreeViewNode name="mnuIssueRC" value="Emitir Recibo" Parent="nmuRC" StateImageKey="" Tag="Emitir Recibo" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuBankingTransfer" value="Transferencias" Parent="mnuTreasury" StateImageKey="" Tag="Transferencias" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuBankingTransferTC" value="Transferencias Recibos de Caja TC" Parent="mnuTreasury" StateImageKey="" Tag="Transferencias Recibos de Caja TC" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuBalances" value="Saldos de Tesorería" Parent="mnuTreasury" StateImageKey="" Tag="Saldos de Tesorería" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuTreasuryClosing" value="Cierre de Tesoreria" Parent="mnuTreasury" StateImageKey="" Tag="Cierre de Tesoreria" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuTreasuryC" value="Conciliación Bancaria    ▼" Parent="mnuTreasury" StateImageKey="" Tag="Conciliacion Bancaria" Hab="False">
+      <TreeViewNode name="mnuManualC" value="Conciliación Manual" Parent="mnuTreasuryC" StateImageKey="" Tag="Conciliación Manual" Hab="False" Alk="0" />
+      <TreeViewNode name="MnuAutomaticConcilation" value="Concilación Automática" Parent="mnuTreasuryC" StateImageKey="" Tag="Concilación Automática" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuPrintConciliation" value="Imprimir Conciliación" Parent="mnuTreasuryC" StateImageKey="" Tag="Imprimir Conciliación" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuEgreTarCred" value="Egresos de Tarjetas Crédito" Parent="mnuTreasury" StateImageKey="" Tag="Egresos de Tarjetas Crédito" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuProcTo" value="Proceso Recibos de Tesoreria" Parent="mnuTreasury" StateImageKey="" Tag="Proceso Recibos de Tesoreria" Hab="False" Alk="0" />
+  </TreeViewNode>
+  <TreeViewNode name="mnuAccountsPayable" value="Cuentas por Pagar    ▼" Parent="Root" StateImageKey="CxP.png" Tag="Cuentas por Pagar" Hab="False">
+    <TreeViewNode name="mnuBillsSuppliers" value="Manejo de Cuentas por Pagar" Parent="mnuAccountsPayable" StateImageKey="" Tag="Manejo de Cuentas por Pagar" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuPaymentOfSupplier" value="Pago Facturas Proveedores" Parent="mnuAccountsPayable" StateImageKey="" Tag="Pago Facturas Proveedores" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuNoteSuppliers" value="Notas Crédito Proveedores" Parent="mnuAccountsPayable" StateImageKey="" Tag="Notas Crédito" Hab="True" />
+    <TreeViewNode name="mnuNotesDebit" value="Notas Débito Proveedores" Parent="mnuAccountsPayable" StateImageKey="" Tag="Notas Débito" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuCambioNit" value="Cambio de proveedor en factura CXP" Parent="mnuAccountsPayable" StateImageKey="" Tag="Cambio de proveedor en factura CXP" Hab="False" Alk="0" />
+  </TreeViewNode>
+  <TreeViewNode name="mnuAccounting" value="Contabilidad    ▼" Parent="Root" StateImageKey="Contabilidad.png" Tag="&amp;Contabilidad" Hab="False">
+    <TreeViewNode name="mnuMovement" value="Movimiento Contable" Parent="mnuAccounting" StateImageKey="" Tag="Movimiento Contable" Hab="False" Alk="0" />
+    <TreeViewNode name="mnucierre" value="Cierres    ▼" Parent="mnuAccounting" StateImageKey="" Tag="Cierres" Hab="True">
+      <TreeViewNode name="mnuCancela" value="Comprobante de Cancelación" Parent="mnucierre" StateImageKey="" Tag="Comprobante de Cancelación" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuPeriodo" value="Cierre de Periodo" Parent="mnucierre" StateImageKey="" Tag="Cierre de Periodo" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuCierreOtras" value="Cierre Otras Cuentas" Parent="mnucierre" StateImageKey="" Tag="Cierre Otras Cuentas" Hab="True" />
+    </TreeViewNode>
+   <TreeViewNode name="ReThirdParty" value="Reclasificacion de Nits" Parent="mnuAccounting" StateImageKey="" Tag="Reclasificacion de Nits" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuImportMov" value="Importacion Movimiento Contable" Parent="mnuAccounting" StateImageKey="" Tag="Importacion Movimiento Contable" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuConAer" value="Generar Comprobante de Reportes" Parent="mnuAccounting" StateImageKey="" Tag="Generar Comprobante de Reportes" Hab="False" Alk="0" />
+</TreeViewNode>
+  <TreeViewNode name="mnuPortofolio" value="Cartera    ▼" Parent="Root" StateImageKey="Cartera.png" Tag="Cartera" Hab="False">
+    <TreeViewNode name="mnuCustomerPortofolio" value="Clientes" Parent="mnuPortofolio" StateImageKey="" Tag="&amp;Clientes" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuSupplierPortofolio" value="Proveedores" Parent="mnuPortofolio" StateImageKey="" Tag="&amp;Proveedores" Hab="False" Alk="0" />
+  </TreeViewNode>
+  <TreeViewNode name="mnuReports" value="Informes    ▼" Parent="Root" StateImageKey="Reportes.png" Tag="Informes" Hab="False">
+    <TreeViewNode name="mnuAccountingReports" value="Contabilidad    ▼" Parent="mnuReports" StateImageKey="" Tag="C&amp;ontabilidad" Hab="False">
+      <TreeViewNode name="mnuOficials" value="Informes Oficiales    ▼" Parent="mnuAccountingReports" StateImageKey="" Tag="Informes Oficiales" Hab="False">
+        <TreeViewNode name="mnuDiaryBook" value="Libro diario" Parent="mnuOficials" StateImageKey="" Tag="Libro diario" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuAuxiliarBook" value="Libro auxiliar" Parent="mnuOficials" StateImageKey="" Tag="Libro auxiliar" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuGreaterBook" value="Libro Mayor y Balance" Parent="mnuOficials" StateImageKey="" Tag="Libro Mayor y Balance" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuBalanceAndPyG" value="Balance y Estado de Resultados" Parent="mnuOficials" StateImageKey="" Tag="Balance y Estado de Resultados" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuNumOfi" value="Numerar Libros Oficiales" Parent="mnuOficials" StateImageKey="" Tag="Numerar Libros Oficiales" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuOperaConta" value="Operación Contabilidad    ▼" Parent="mnuAccountingReports" StateImageKey="" Tag="Operación Contabilidad" Hab="False">
+        <TreeViewNode name="mnuIvaRetencion" value="IVA y Retenciones" Parent="mnuOperaConta" StateImageKey="" Tag="IVA y Retenciones" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuRetencion" value="Certificados de retención" Parent="mnuOperaConta" StateImageKey="" Tag="Certificados de retención" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuCenCosto" value="Centros de Costo" Parent="mnuOperaConta" StateImageKey="" Tag="Centros de Costo" Hab="True" />
+        <TreeViewNode name="mnuAlterno" value="Códigos Alternos" Parent="mnuOperaConta" StateImageKey="" Tag="Códigos Alternos" Hab="True" />
+        <TreeViewNode name="mnuReportsDocuments" value="Movimiento Contable por Documento" Parent="mnuOperaConta" StateImageKey="" Tag="Movimiento Contable por Documento" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuPYGByCostCenter" value="Estado de Resultados por Centros de Costo" Parent="mnuOperaConta" StateImageKey="" Tag="Estado de Resultados por Centros de Costo" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuComparaPyG" value="Estado de Resultados Comparativo" Parent="mnuOperaConta" StateImageKey="" Tag="Estado de Resultados Comparativo" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuCountableBudgetReport" value="Presupuesto de Gastos" Parent="mnuAccountingReports" StateImageKey="" Tag="Presupuesto de Gastos" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuReportPortofolio" value="Cartera    ▼" Parent="mnuReports" StateImageKey="" Tag="Cartera" Hab="True">
+      <TreeViewNode name="mnuAnalisisPortofolio" value="Analisis    ▼" Parent="mnuReportPortofolio" StateImageKey="" Tag="Analisis" Hab="True">
+        <TreeViewNode name="mnuCustomerAnalis" value="Clientes" Parent="mnuAnalisisPortofolio" StateImageKey="" Tag="Clientes" Hab="True" />
+        <TreeViewNode name="mnuSupplierAnalis" value="Proveedores" Parent="mnuAnalisisPortofolio" StateImageKey="" Tag="Proveedores" Hab="True" />
+        <TreeViewNode name="mnuCustomerbyCCenter" value="Clientes por Centro de Costo" Parent="mnuAnalisisPortofolio" StateImageKey="" Tag="Clientes por Centro de Costo" Hab="True" />
+        <TreeViewNode name="mnuCarVenMes" value="Cartera Vencida por Mes" Parent="mnuAnalisisPortofolio" StateImageKey="" Tag="Cartera Vencida por Mes" Hab="True" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuEstadodecta" value="Estado de Cuenta" Parent="mnuReportPortofolio" StateImageKey="" Tag="Estado de Cuenta" Hab="True" />
+      <TreeViewNode name="mnuCartofiel" value="Por Vendedor" Parent="mnuReportPortofolio" StateImageKey="" Tag="Por Vendedor" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuExtractMovement" value="Extractos y Movimientos" Parent="mnuReportPortofolio" StateImageKey="" Tag="Extractos y Movimientos" Hab="False" Alk="0" />
+      <TreeViewNode name="MnuRptRotacionCartera" value="Rotación de Cartera" Parent="mnuReportPortofolio" StateImageKey="" Tag="Rotación de Cartera" Hab="False" Alk="0" />
+      <!--<TreeViewNode name="MnuAcountState" value="Informe estado de cuenta" Parent="mnuReportPortofolio" StateImageKey="" Tag="Informe estado de cuenta" Hab="False" Alk="0" />-->
+      <TreeViewNode name="mnuAccountMovement" value="Movimiento Cuentas por Cobrar" Parent="mnuReportPortofolio" StateImageKey="" Tag="Movimiento Cuentas por Cobrar" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnuTreasuryReports" value="Tesoreria    ▼" Parent="mnuReports" StateImageKey="" Tag="Tesoreria" Hab="True">
+      <TreeViewNode name="mnuBanks" value="Libro de Bancos" Parent="mnuTreasuryReports" StateImageKey="" Tag="Libro de Bancos" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuCashMovement" value="Movimiento de Caja" Parent="mnuTreasuryReports" StateImageKey="" Tag="Movimiento de Caja" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuRT" value="Recibos de Tesorería" Parent="mnuTreasuryReports" StateImageKey="" Tag="Recibos de Tesorería" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuBanksBalance" value="Saldos Bancarios" Parent="mnuTreasuryReports" StateImageKey="" Tag="Saldos Bancarios" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuAuxiliarBankingBook" value="Libro Auxiliar de Bancos" Parent="mnuTreasuryReports" StateImageKey="" Tag="Libro Auxiliar de Bancos" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuDeposit" value="Depósitos    ▼" Parent="mnuTreasuryReports" StateImageKey="" Tag="Depósitos" Hab="False">
+        <TreeViewNode name="mnuReportDepositNumberCustomer" value="Por Numero de Depósito Cliente" Parent="mnuDeposit" StateImageKey="" Tag="Por Numero de Depósito Cliente" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDepositMovementCustomer" value="Depósito con Movimiento de Cliente" Parent="mnuDeposit" StateImageKey="" Tag="Depósito con Movimiento de Cliente" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDepositNumberSupplier" value="Numero de Depósito Proveedor" Parent="mnuDeposit" StateImageKey="" Tag="Numero de Depósito Proveedor" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDepositMovementSupplier" value="Depósito con Movimiento de Proveedor" Parent="mnuDeposit" StateImageKey="" Tag="Depósito con Movimiento de Proveedor" Hab="False" Alk="0" />
+      </TreeViewNode>
+    </TreeViewNode>
+    <TreeViewNode name="mnuReportStockTicket" value="Tiquetes    ▼" Parent="mnuReports" StateImageKey="" Tag="Tiquetes" Hab="False">
+      <TreeViewNode name="mnuControlOfTicketDeliveries" value="Control de Tiquetes" Parent="mnuReportStockTicket" StateImageKey="" Tag="Control de Tiquetes" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuAnnulledTickets" value="Tiquetes Anulados" Parent="mnuReportStockTicket" StateImageKey="" Tag="Tiquetes Anulados" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuNoSoldTicket" value="Saltos de Tiquete" Parent="mnuReportStockTicket" StateImageKey="" Tag="Saltos de Tiquete" Hab="False" Alk="0" />
+      <TreeViewNode name="mnuSaldosTiquete" value="Saldos de Tiquetes" Parent="mnuReportStockTicket" StateImageKey="" Tag="Saldos de Tiquetes" Hab="False" Alk="0" />
+    </TreeViewNode>
+    <TreeViewNode name="mnu_lista" value="Listados" Parent="mnuReports" StateImageKey="" Tag="Listados" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuReportCXP" value="Informe de Pagos Cuentas por Pagar" Parent="mnuReports" StateImageKey="" Tag="Informe de Pagos Cuentas por Pagar" Hab="False" Alk="0" />
+    <TreeViewNode name="mnuVentas" value="Ventas    ▼" Parent="mnuReports" StateImageKey="" Tag="Ventas" Hab="False">
+      <TreeViewNode name="mnuRepCliente" value="Informes de Clientes    ▼" Parent="mnuVentas" StateImageKey="" Tag="Informes de Clientes" Hab="False">
+        <TreeViewNode name="mnuGastoAer" value="Analisis de Gasto Aereo" Parent="mnuRepCliente" StateImageKey="" Tag="Analisis de Gasto Aereo" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuRanking" value="Ranking de Clientes" Parent="mnuRepCliente" StateImageKey="" Tag="Ranking de Clientes" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuClientCenCost" value="Ventas por Cliente - Centro de Costos" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Cliente - Centro de Costos" Hab="True" />
+        <TreeViewNode name="mnuClientEmpleado" value="Ventas por Cliente por Empleado" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Cliente por Empleado" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuClientProdProvee" value="Ventas por Cliente por Producto - Proveedor" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Cliente por Producto - Proveedor" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenGrupo" value="Ventas por Grupo Empresarial" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Grupo Empresarial" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuClienPax" value="Ventas por Cliente - Pasajero" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Cliente - Pasajero" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacClien" value="Facturacion por Cliente" Parent="mnuRepCliente" StateImageKey="" Tag="Facturacion por Cliente" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuClientAerRuta" value="Venta por Cliente - Aerolinea - Ruta" Parent="mnuRepCliente" StateImageKey="" Tag="Venta por Cliente - Aerolinea - Ruta" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuCustomerSalesTicketsOTher" value="Ventas tiquetes y servicios" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas tiquetes y servicios" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuCustomerSalesSupplier" value="Ventas por Aerolínea" Parent="mnuRepCliente" StateImageKey="" Tag="Ventas por Aerolínea" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuEstadistica" value="Estadisticas    ▼" Parent="mnuVentas" StateImageKey="" Tag="Estadisticas" Hab="False">
+        <TreeViewNode name="mnuVenConve" value="Ventas por Convenio" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas por Convenio" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenProvVou" value="Ventas por Proveedor del Voucher" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas por Proveedor del Voucher" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDesSuc" value="Destinos por Sucursal" Parent="mnuEstadistica" StateImageKey="" Tag="Destinos por Sucursal" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuSucTipVenta" value="Sucursal - Tipo de Venta" Parent="mnuEstadistica" StateImageKey="" Tag="Sucursal - Tipo de Venta" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenAnuClase" value="Ventas Anuales por Aerolinea - Clase" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas Anuales por Aerolinea - Clase" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenProSer" value="Ventas por Proveedor del Servicio" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas por Proveedor del Servicio" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenAerRuta" value="Ventas por Aerolinea - Ruta" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas por Aerolinea - Ruta" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuPartAer" value="Participacion por Aerolinea" Parent="mnuEstadistica" StateImageKey="" Tag="Participacion por Aerolinea" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDisAerRuta" value="Distribucion Aerolineas - Ruta" Parent="mnuEstadistica" StateImageKey="" Tag="Distribucion Aerolineas - Ruta" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuCompSuc" value="Comparativo de Sucursales" Parent="mnuEstadistica" StateImageKey="" Tag="Comparativo de Sucursales" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDisDesAer" value="Distribucion de Destinos por Aerolinea" Parent="mnuEstadistica" StateImageKey="" Tag="Distribucion de Destinos por Aerolinea" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuMenVenProd" value="Comparativo Mensual de Ventas por Producto" Parent="mnuEstadistica" StateImageKey="" Tag="Comparativo Mensual de Ventas por Producto" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenAnuAer" value="Ventas Anuales por Aerolinea" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas Anuales por Aerolinea" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuResumenVentasAerolinea" value="Resumen ventas por Aerolinea" Parent="mnuEstadistica" StateImageKey="" Tag="Resumen ventas por Aerolinea" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuEstadisticoVentasExcel" value="Informe ventas en excel" Parent="mnuEstadistica" StateImageKey="" Tag="Informe ventas en excel" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuEstadisticoVentasCliAnual" value="Ventas por cliente anual" Parent="mnuEstadistica" StateImageKey="" Tag="Ventas por cliente anual" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuControl" value="Control    ▼" Parent="mnuVentas" StateImageKey="" Tag="Control" Hab="False">
+        <TreeViewNode name="mnuCompInfDia" value="Comprobante Informe Diario" Parent="mnuControl" StateImageKey="" Tag="Comprobante Informe Diario" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacSinRec" value="Facturas sin Recibo de Caja" Parent="mnuControl" StateImageKey="" Tag="Facturas sin Recibo de Caja" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDiaOperacion" value="Diario de Operaciones" Parent="mnuControl" StateImageKey="" Tag="Diario de Operaciones" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuExpeEspe" value="Expedientes" Parent="mnuControl" StateImageKey="" Tag="Expedientes" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuDebiCredi" value="Informe Notas Debito - Credito" Parent="mnuControl" StateImageKey="" Tag="Informe Notas Debito - Credito" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuInfFactu" value="Informe de Facturacion" Parent="mnuControl" StateImageKey="" Tag="Informe de Facturacion" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuSopPago" value="Soporte de Pagos" Parent="mnuControl" StateImageKey="" Tag="Soporte de Pagos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacSucur" value="Facturacion por Sucursal" Parent="mnuControl" StateImageKey="" Tag="Facturacion por Sucursal" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacProveee" value="Facturacion por Proveedor" Parent="mnuControl" StateImageKey="" Tag="Facturacion por Proveedor" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacOtroProd" value="Facturacion de Otros Productos" Parent="mnuControl" StateImageKey="" Tag="Facturacion de Otros Productos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuFacSucTipProd" value="Facturacion por Sucursal - Tipo de Sub Producto" Parent="mnuControl" StateImageKey="" Tag="Facturacion por Sucursal - Tipo de Sub Producto" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuSucFacSub" value="Facturacion por Sucursal - Producto" Parent="mnuControl" StateImageKey="" Tag="Facturacion por Sucursal - Producto" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuRemRem" value="Remisiones" Parent="mnuControl" StateImageKey="" Tag="Remisiones" Hab="True" />
+        <TreeViewNode name="mnuFacProvProdU" value="Facturacion por Proveedor - Producto" Parent="mnuControl" StateImageKey="" Tag="Facturacion por Proveedor - Producto" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenDetalle" value="Ventas Detalladas" Parent="mnuControl" StateImageKey="" Tag="Ventas Detalladas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuCliInacti" value="Clientes Inactivos" Parent="mnuControl" StateImageKey="" Tag="Clientes Inactivos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuTA" value="Tarifa Administrativa" Parent="mnuControl" StateImageKey="" Tag="Tarifa Administrativa" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuControlDiario" value="Control Diario" Parent="mnuControl" StateImageKey="" Tag="Control Diario" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuRemuneraCombustible" value="Remuneracion Combustible" Parent="mnuControl" StateImageKey="" Tag="Remuneracion Combustible" Hab="True" />
+        <TreeViewNode name="MnuNotasAboCar" value="Notas de Abono y Cargo" Parent="mnuControl" StateImageKey="" Tag="Notas de Abono y Cargo" Hab="True" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuRepProvee" value="Reportes Aerolineas y Proveedores    ▼" Parent="mnuVentas" StateImageKey="" Tag="Reportes Aerolineas y Proveedores" Hab="False">
+        <TreeViewNode name="mnuPlanespeTieneE" value="Reporte de Planes Especiales" Parent="mnuRepProvee" StateImageKey="" Tag="Reporte de Planes Especiales" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuBSPRep" value="Reporte de Ventas BSP" Parent="mnuRepProvee" StateImageKey="" Tag="Reporte de Ventas BSP" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuEstCuentAgg" value="Estado de cuenta del Agente (BSP)" Parent="mnuRepProvee" StateImageKey="" Tag="Estado de cuenta del Agente (BSP)" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuNacrepAer" value="Reporte Nacional Aerolineas" Parent="mnuRepProvee" StateImageKey="" Tag="Reporte Nacional Aerolineas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuInterAerRep" value="Reporte Internacional Aerolineas" Parent="mnuRepProvee" StateImageKey="" Tag="Reporte Internacional Aerolineas" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuNoVenRep" value="Reporte de No Ventas" Parent="mnuRepProvee" StateImageKey="" Tag="Reporte de No Ventas" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuRepVendedor" value="Asesores y Vendedores    ▼" Parent="mnuVentas" StateImageKey="" Tag="Asesores y Vendedores" Hab="False">
+        <TreeViewNode name="mnucomAseVenn" value="Comisiones de Vendedores y Asesores" Parent="mnuRepVendedor" StateImageKey="" Tag="Comisiones de Vendedores y Asesores" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuAseVenPresu" value="Presupuesto de Ventas por Vendedor o Asesor" Parent="mnuRepVendedor" StateImageKey="" Tag="Presupuesto de Ventas por Vendedor o Asesor" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuVenAseVen" value="Ventas por Vendedor o Asesor" Parent="mnuRepVendedor" StateImageKey="" Tag="Ventas por Vendedor o Asesor" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuAseVenProduc" value="Ventas por Vendedor o Asesor por Producto" Parent="mnuRepVendedor" StateImageKey="" Tag="Ventas por Vendedor o Asesor por Producto" Hab="False" Alk="0" />
+        <!--<TreeViewNode name="mnucomissionOne" value="Comisiones Travel One" Parent="mnuRepVendedor" StateImageKey="" Tag="Comisiones Travel One" Hab="False" Alk="0" />
+        <TreeViewNode name="mnusalesbyemployeOne" value="Empleados Travel One" Parent="mnuRepVendedor" StateImageKey="" Tag="Empleados Travel One" Hab="False" Alk="0" />-->
+      </TreeViewNode>
+      <TreeViewNode name="mnuDocImprime" value="Impresion de Documentos    ▼" Parent="mnuVentas" StateImageKey="" Tag="Impresion de Documentos" Hab="False">
+        <TreeViewNode name="mnuVouImpr" value="Vouchers" Parent="mnuDocImprime" StateImageKey="" Tag="Vouchers" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuReiFactu" value="Reimpresion Factura" Parent="mnuDocImprime" StateImageKey="" Tag="Reimpresion Factura" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuReiReci" value="Reimpresion Recibos" Parent="mnuDocImprime" StateImageKey="" Tag="Reimpresion Recibos" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuReimNota" value="Reimpresion Notas Credito" Parent="mnuDocImprime" StateImageKey="" Tag="Reimpresion Notas Credito" Hab="False" Alk="0" />
+        <TreeViewNode name="mnuReinNotaDeb" value="Reimpresion Notas Debito" Parent="mnuDocImprime" StateImageKey="" Tag="Reimpresion Notas Debito" Hab="False" Alk="0" />
+      </TreeViewNode>
+      <TreeViewNode name="mnuGenPlano" value="Generación de Archivos Planos    ▼" Parent="mnuVentas" StateImageKey="" Tag="Generación de Archivos Planos" Hab="False">
+        <TreeViewNode name="mnuPlanoVenta" value="Archivo de Ventas y Clientes" Parent="mnuGenPlano" StateImageKey="" Tag="Archivo de Ventas y Clientes" Hab="False" Alk="0" />
+      </TreeViewNode>
+    </TreeViewNode>
+    <TreeViewNode name="mnuInfoAdmon" value="Administrador    ▼" Parent="mnuReports" StateImageKey="" Tag="Administrador" Hab="True">
+      <TreeViewNode name="mnuRptUsersRol" value="Roles Usuarios" Parent="mnuInfoAdmon" StateImageKey="" Tag="Roles Usuarios" Hab="False" Alk="0" />
+    </TreeViewNode>
+  </TreeViewNode>
+</Nodos>

@@ -1,0 +1,292 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="BackOffice.frmCargueInicialTercerosSaldos" Collapsed="true">
+    <Position X="12.35" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ZAkCAAAIECBAjIiCBMDAIAADAJDAIAAhAUwQQIgMgAg=</HashCode>
+      <FileName>CargueInicialAutomaticoTercerosSaldos\frmCargueInicialTercerosSaldos.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.DataQualityBD" Collapsed="true">
+    <Position X="12.35" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAABAEAACAAAAAAQgAAAACAA=</HashCode>
+      <FileName>DataQuality\DataQualityBD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.frmAceptacionInicioLimpiezaBD" Collapsed="true">
+    <Position X="0.5" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AgAAAAAAECAAAAAAAgCCAAACAAAAIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>DataQuality\frmAceptacionInicioLimpiezaBD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.frmBaseLimpiezaBD" Collapsed="true">
+    <Position X="1.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAAAACAABgCAAAAYAABAEAAAAAAAAA=</HashCode>
+      <FileName>DataQuality\frmBaseLimpiezaBD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.frmConfirmacionBackUp" Collapsed="true">
+    <Position X="14" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAhAECABEAIAAASAAAACAAIAIAgAAEAAQAAAAAA=</HashCode>
+      <FileName>DataQuality\frmConfirmacionBackUp.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.frmFechaCorteLimpiezaBD" Collapsed="true">
+    <Position X="2.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAAAAGAgAACAAAAIAAAAAAAAAAwAAA=</HashCode>
+      <FileName>DataQuality\frmFechaCorteLimpiezaBD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.NoteRefund" Collapsed="true">
+    <Position X="10.5" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAABJAAAQAAAAAAAIAAAAAAAAAAAACAABAAAABAA=</HashCode>
+      <FileName>NoteRefund.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.CachedNoteRefund" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="7" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAFAEAAAAAAAAAAAACAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>NoteRefund.vb</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="BackOffice.ActivitySearch" Collapsed="true">
+    <Position X="5.25" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IIJAAAAgACAACABAgACAigACAAA4IAAAEAADAAAAAAA=</HashCode>
+      <FileName>Search\ActivitySearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.rptUniviajes" Collapsed="true">
+    <Position X="5.25" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAgAAAAJCAAQAAAgAAAIAACAAAAAAAAACAABAAAABAA=</HashCode>
+      <FileName>Univiajes\rptUniviajes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.CachedrptUniviajes" Collapsed="true" BaseTypeListCollapsed="true">
+    <Position X="8.75" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAACAAAAAFAEAAAAAAAAAAAACAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Univiajes\rptUniviajes.vb</FileName>
+    </TypeIdentifier>
+    <Lollipop Position="0.2" Collapsed="true" />
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmUserBD" Collapsed="true">
+    <Position X="8.75" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ABgQoAAAECABAAAAAACAAQACBAAAAAAAAAAAAEgAAAA=</HashCode>
+      <FileName>frmUserBD.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmAcercade" Collapsed="true">
+    <Position X="10.5" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAECAAAAAAAACAAQgCAAAAYAgAgAQAAAgAAAA=</HashCode>
+      <FileName>Help\frmAcercade.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmReportManagement" Collapsed="true">
+    <Position X="5.25" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AjoBOAFIFCARSABADCCA+4HDAQz4A2DgRAHhcEByABM=</HashCode>
+      <FileName>Initial\frmReportManagement.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmMain" Collapsed="true">
+    <Position X="14" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>/vffv/3/7/0v///9///v38/+fv/f/////v3//3+39uc=</HashCode>
+      <FileName>Initial\MainForm.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmSplash" Collapsed="true">
+    <Position X="14" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACgAIAAAAACAAAACAAAAAAAAAEAAAAIEAAA=</HashCode>
+      <FileName>Initial\Splash.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmTravelAgencyBranches" Collapsed="true">
+    <Position X="7" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAIAAAECACAAEAAACAkSACABAAMgAAAAEAAigQIAE=</HashCode>
+      <FileName>Initial\TravelAgencyBranches.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.clsAutomaticUpdates" Collapsed="true">
+    <Position X="10.5" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Modules\clsAutomaticUpdates.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.PrintToPrint" Collapsed="true">
+    <Position X="12.35" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAABIEECAAAAAAAAGAEBgCAAACcAAAAAADBAAAIAA=</HashCode>
+      <FileName>PrintToPrint\PrintToPrint.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmReportView" Collapsed="true">
+    <Position X="7" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAACAAjCAQEAACECAAAQCCACMQAABEIABAACACAg=</HashCode>
+      <FileName>ReportView\frmReportView.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmReportView1" Collapsed="true">
+    <Position X="8.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAECAAiCAQEAAAECAAAACCECAAAABAICBAAQECAg=</HashCode>
+      <FileName>ReportView\frmReportView1.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmAccountsSearch" Collapsed="true">
+    <Position X="14" Y="0.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAIAAABgACgACAAAAACAigACAAA4IACAAAADAAAAAEA=</HashCode>
+      <FileName>Search\AccountsSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmAccountsSearchc" Collapsed="true">
+    <Position X="7" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IQIAAAAgACIASAAAAACAigACAAA4IACAAAEiAAAAAAA=</HashCode>
+      <FileName>Search\accountssearchc.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmAccountsSearchCxP" Collapsed="true">
+    <Position X="8.75" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAIAAABgACgACAAAAACAigACAAA4IACAAAADAAAAAEA=</HashCode>
+      <FileName>Search\AccountsSearchCxP.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmCustomerSearch" Collapsed="true">
+    <Position X="5.25" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>YCMAAMVgAKBQAojAEACBEwUSHIT4owAEgeYDAkIQgAg=</HashCode>
+      <FileName>Search\CustomerSearch.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmCustomerSearchc" Collapsed="true">
+    <Position X="7" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>YCIAAIBgAKJSQABAAACDAgESFIB4oAAEAOADAAIAAAg=</HashCode>
+      <FileName>Search\customersearchc.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmCustomerSearchOne" Collapsed="true">
+    <Position X="8.75" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>YCMAAMVgAKBQAojAUACBEwUSHIT4owAEgeYDAEIQgAg=</HashCode>
+      <FileName>Search\CustomerSearchOne.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmAccountsSearchAl" Collapsed="true">
+    <Position X="5.25" Y="1.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>IAIAAAAgACIASAAAAACAigACAAA4IACAAAACAAAAIAA=</HashCode>
+      <FileName>Search\frmAccountsSearchAl.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmListDetail" Collapsed="true">
+    <Position X="10.5" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EABAAAAAACAAAAAAgACAAAACAQAIIAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Templates\frmListDetail.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmListDetailTreeView" Collapsed="true">
+    <Position X="12.35" Y="2.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAEAAAAACAAQQAAgACAAAACAQAIAAAAAAAEAAAAAAA=</HashCode>
+      <FileName>Templates\frmListDetailTreeView.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmSimpleForm" Collapsed="true">
+    <Position X="12.35" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACAAAAEAAACAAAACAAAABAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Templates\frmSimpleForm.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmThirdParty" Collapsed="true">
+    <Position X="5.25" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAABAECACAQAAgACAAAACAQAMAIIgAAgAAAAAAAQ=</HashCode>
+      <FileName>Templates\ThirdParty.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.frmReportViewvb" Collapsed="true">
+    <Position X="10.5" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAiAAQAAAAACAAAASCACAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>Univiajes\frmReportViewvb.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.Univiajes" Collapsed="true">
+    <Position X="7" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EgAAAAMBCCCIRAAAAACIAAACACAAAAAQABAEIMDAACQ=</HashCode>
+      <FileName>Univiajes\Univiajes.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.ProductsBasicData" Collapsed="true">
+    <Position X="14" Y="4.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AUAgAYAEBCAAACAAAACAAAgCAAAAAAABAAAAAAAAAAA=</HashCode>
+      <FileName>UserControl\ProductsBasicData.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.UserControlThirdPartyBasicData" Collapsed="true">
+    <Position X="10.5" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kwCUgIBAECICAAgAAQKAIEByAIBEAMAgAAkAAAAEIAA=</HashCode>
+      <FileName>UserControl\ThirdPartyBasicData.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.UserControlThirdPartyBasicDataCustomer" Collapsed="true">
+    <Position X="12.35" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>swCUgIBAECICAAzAAQKAIERyAIBEAsAgAgkAAAAEIAA=</HashCode>
+      <FileName>UserControl\ThirdPartyBasicDataCustomer.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="BackOffice.Backoffice.UserControlBasicTables" Collapsed="true">
+    <Position X="8.75" Y="5.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AQAAgACAACAAAAAAAACAAAACAAAAAAAAAAAAAAAAAAQ=</HashCode>
+      <FileName>UserControl\usrBasicTables.vb</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="BackOffice.SheetsToRead" Collapsed="true">
+    <Position X="5.25" Y="8" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAAABIAAAAAAA=</HashCode>
+      <FileName>CargueInicialAutomaticoTercerosSaldos\frmCargueInicialTercerosSaldos.vb</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Module Name="BackOffice.Backoffice.General" Collapsed="true">
+    <Position X="5.25" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>EkBCEDAACiUBIAQEQDIYE6SAQAgQAAAQAYAAJREJg8Q=</HashCode>
+      <FileName>Modules\General.vb</FileName>
+    </TypeIdentifier>
+  </Module>
+  <Module Name="BackOffice.My.Resources.Resources" Collapsed="true">
+    <Position X="7" Y="6.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>kAAAAAAAAgAgAAAACAABEAAAAQBAAAAAAAAAAAAEAIA=</HashCode>
+    </TypeIdentifier>
+  </Module>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

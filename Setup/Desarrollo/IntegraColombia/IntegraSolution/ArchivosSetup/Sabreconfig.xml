@@ -1,0 +1,8 @@
+<?xml version="1.0" standalone="yes"?>
+<NewDataSet>
+  <Sabreconfig>
+    <DirFil>C:\temp</DirFil>
+    <DirCopy>C:\temp\xx</DirCopy>
+    <Extension>PNR</Extension>
+  </Sabreconfig>
+</NewDataSet>

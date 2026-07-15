@@ -1,0 +1,8 @@
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.PortafolioManagement.frmEstadodeCuenta.resources
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.PortafolioManagement.frmEstadodeCuentaFull.resources
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.PortafolioManagement.frmExtractAndMovements.resources
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.PortafolioManagement.frmPortfolio.resources
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\PortafolioManagement\obj\Debug\PortafolioManagement.vbproj.CoreCompileInputs.cache

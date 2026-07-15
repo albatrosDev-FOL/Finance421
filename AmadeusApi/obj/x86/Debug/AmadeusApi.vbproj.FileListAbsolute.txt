@@ -1,0 +1,47 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\bin\AmadeusApi.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\bin\AmadeusApi.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\bin\AmadeusApi.tlb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\AmadeusApi\bin\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\bin\AmadeusApi.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\bin\AmadeusApi.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\bin\Interop.k1aHostToolKit.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\bin\AmadeusApi.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\bin\AmadeusApi.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\bin\AmadeusApi.tlb
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\bin\Interop.k1aHostToolKit.dll
+C:\Proyectos\INTEGRA\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\bin\AmadeusApi.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\bin\AmadeusApi.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\AmadeusApi\bin\AmadeusApi.tlb
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\bin\AmadeusApi.dll
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\bin\AmadeusApi.pdb
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+F:\Repositorio\Finance\IntegraProyect\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb
+F:\financesdocsupport\Finances42\AmadeusApi\bin\AmadeusApi.dll
+F:\financesdocsupport\Finances42\AmadeusApi\bin\AmadeusApi.pdb
+F:\financesdocsupport\Finances42\AmadeusApi\bin\AmadeusApi.tlb
+F:\financesdocsupport\Finances42\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\AmadeusApi\obj\x86\Debug\AmadeusApi.vbproj.Up2Date
+F:\financesdocsupport\Finances42\AmadeusApi\obj\x86\Debug\AmadeusApi.dll
+F:\financesdocsupport\Finances42\AmadeusApi\obj\x86\Debug\AmadeusApi.pdb

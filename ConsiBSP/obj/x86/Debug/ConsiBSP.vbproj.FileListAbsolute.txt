@@ -1,0 +1,90 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\itextsharp.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbprojAssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+F:\Repositorio\Finance\IntegraProyect\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\ConsiBSP.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\ConsiBSP.pdb
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\ConsiBSP\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\ConsiBSP\obj\x86\Debug\ConsiBSP.vbproj.Up2Date
+F:\financesdocsupport\Finances42\ConsiBSP\obj\x86\Debug\ConsiBSP.dll
+F:\financesdocsupport\Finances42\ConsiBSP\obj\x86\Debug\ConsiBSP.pdb

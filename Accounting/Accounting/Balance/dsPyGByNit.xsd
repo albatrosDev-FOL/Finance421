@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsPyGByNit" targetNamespace="http://tempuri.org/dsBalanceAndPyGByNit.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsBalanceAndPyGByNit.xsd" xmlns:mstns="http://tempuri.org/dsPyGByNit.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsPyGByNit" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dsPyGByNit">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Group1" type="xs:string" />
+							<xs:element name="Group1Name" type="xs:string" />
+							<xs:element name="Group1Title" type="xs:string" />
+							<xs:element name="Group2" type="xs:string" minOccurs="0" />
+							<xs:element name="Group2Name" type="xs:string" />
+							<xs:element name="Group2Title" type="xs:string" minOccurs="0" />
+							<xs:element name="Debit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Credit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="InitialDate" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="FinalDate" type="xs:dateTime" minOccurs="0" />
+							<xs:element name="Title" type="xs:string" minOccurs="0" />
+							<xs:element name="HeaderReport" type="xs:string" minOccurs="0" />
+							<xs:element name="ThirdPartyID" type="xs:string" minOccurs="0" />
+							<xs:element name="ThirdPartyName" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountClass" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGroup" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGreater" type="xs:string" minOccurs="0" />
+							<xs:element name="SubAccount" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountClassName" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGroupName" type="xs:string" minOccurs="0" />
+							<xs:element name="AccountGreaterName" type="xs:string" minOccurs="0" />
+							<xs:element name="SubAccountName" type="xs:string" minOccurs="0" />
+							<xs:element name="LastDebit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="LastCredit" type="xs:decimal" minOccurs="0" />
+							<xs:element name="InitialBalance" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

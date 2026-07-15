@@ -1,0 +1,3 @@
+F:\Repositorio\Finance\IntegraProyect\Integra_References\obj\Debug\Integra_References.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Integra_References\obj\Debug\Integra_References.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_References\obj\Debug\Integra_References.vbproj.CoreCompileInputs.cache

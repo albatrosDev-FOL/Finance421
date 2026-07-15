@@ -1,0 +1,313 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" DefaultTargets="Build">
+  <PropertyGroup>
+    <ProjectType>Local</ProjectType>
+    <ProductVersion>8.0.30319</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B2AE28B3-95F8-489C-9539-5A4E0506B27E}</ProjectGuid>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ApplicationIcon />
+    <AssemblyKeyContainerName />
+    <AssemblyName>Billing</AssemblyName>
+    <AssemblyOriginatorKeyFile />
+    <AssemblyOriginatorKeyMode>None</AssemblyOriginatorKeyMode>
+    <DefaultClientScript>JScript</DefaultClientScript>
+    <DefaultHTMLPageLayout>Grid</DefaultHTMLPageLayout>
+    <DefaultTargetSchema>IE50</DefaultTargetSchema>
+    <DelaySign>false</DelaySign>
+    <OutputType>Library</OutputType>
+    <OptionCompare>Binary</OptionCompare>
+    <OptionExplicit>On</OptionExplicit>
+    <OptionStrict>Off</OptionStrict>
+    <RootNamespace>Billing</RootNamespace>
+    <StartupObject />
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>4.0</OldToolsVersion>
+    <PublishUrl>publish\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationRevision>0</ApplicationRevision>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <UseApplicationTrust>false</UseApplicationTrust>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Billing.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>true</DebugSymbols>
+    <Optimize>false</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>full</DebugType>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <PlatformTarget>x86</PlatformTarget>
+    <UseVSHostingProcess>true</UseVSHostingProcess>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <OutputPath>bin\</OutputPath>
+    <DocumentationFile>Billing.xml</DocumentationFile>
+    <BaseAddress>285212672</BaseAddress>
+    <ConfigurationOverrideFile />
+    <DefineConstants />
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <DebugSymbols>false</DebugSymbols>
+    <Optimize>true</Optimize>
+    <RegisterForComInterop>false</RegisterForComInterop>
+    <RemoveIntegerChecks>false</RemoveIntegerChecks>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <WarningLevel>1</WarningLevel>
+    <NoWarn>42016,42017,42018,42019,42032,42353,42354,42355</NoWarn>
+    <DebugType>none</DebugType>
+    <CodeAnalysisRuleSet>AllRules.ruleset</CodeAnalysisRuleSet>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Amadeus.LATAM.MBO.DAL">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\Amadeus.LATAM.MBO.DAL.dll</HintPath>
+    </Reference>
+    <Reference Include="Amadeus.LATAM.MBO.Utilites">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\Amadeus.LATAM.MBO.Utilites.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Model">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Model.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.PDF">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.PDF.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Print">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Print.dll</HintPath>
+    </Reference>
+    <Reference Include="AmadeusLATAM.MBO.Printing">
+      <HintPath>..\..\..\..\..\Users\marcinie\Downloads\Integra41_Eli\AmadeusLATAM.MBO.Printing.dll</HintPath>
+    </Reference>
+    <Reference Include="DB_Component_V2, Version=1.1.0.0, Culture=neutral, processorArchitecture=x86">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\DB_COMPONENT_V2\bin\x86\Debug\DB_Component_V2.dll</HintPath>
+    </Reference>
+    <Reference Include="IntegraServices">
+      <HintPath>..\IntegraServices\bin\Debug\IntegraServices.dll</HintPath>
+    </Reference>
+    <Reference Include="IntegraUtil">
+      <HintPath>..\IntegraUtil\bin\Debug\IntegraUtil.dll</HintPath>
+    </Reference>
+    <Reference Include="Integra_Base">
+      <HintPath>..\Integra_Base\bin\x86\Debug\Integra_Base.dll</HintPath>
+    </Reference>
+    <Reference Include="LogAuditoria">
+      <HintPath>..\LogAuditoria\bin\x86\Debug\LogAuditoria.dll</HintPath>
+    </Reference>
+    <Reference Include="System">
+      <Name>System</Name>
+    </Reference>
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data">
+      <Name>System.Data</Name>
+    </Reference>
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.ServiceModel" />
+    <Reference Include="System.Xml">
+      <Name>System.XML</Name>
+    </Reference>
+    <Reference Include="ThirdParties">
+      <HintPath>..\ThirdParties\bin\x86\Debug\ThirdParties.dll</HintPath>
+    </Reference>
+    <Reference Include="Treasury">
+      <HintPath>..\Treasury\bin\x86\Debug\Treasury.dll</HintPath>
+    </Reference>
+    <Reference Include="WebServiceSupplierEB">
+      <HintPath>..\WebServiceSupplierEB\bin\Debug\WebServiceSupplierEB.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="AssemblyInfo.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsFile.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsFileDetail.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsInvoice.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsInvoiceDetail.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsNote.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsNoteSales.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="clsReference.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Connected Services\BOS_WS_Integration\Reference.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </Compile>
+    <Compile Include="dsTravelFile.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>dsTravelFile.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="dsTravelFile.vb">
+      <DependentUpon>dsTravelFile.xsd</DependentUpon>
+    </Compile>
+    <Compile Include="enNoteType.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="IDatabase.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="stNoteTaxes.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Ticket.vb">
+      <SubType>Code</SubType>
+    </Compile>
+    <None Include="Connected Services\BOS_WS_Integration\Billing.BOS_WS_Integration.AuthenticateRetrievePNRResult.datasource">
+      <DependentUpon>Reference.svcmap</DependentUpon>
+    </None>
+    <None Include="Connected Services\BOS_WS_Integration\configuration91.svcinfo" />
+    <None Include="Connected Services\BOS_WS_Integration\configuration.svcinfo" />
+    <None Include="Connected Services\BOS_WS_Integration\Reference.svcmap">
+      <Generator>WCF Proxy Generator</Generator>
+      <LastGenOutput>Reference.vb</LastGenOutput>
+    </None>
+    <Content Include="dsTravelFile.xsd">
+      <Generator>MSDataSetGenerator</Generator>
+      <LastGenOutput>dsTravelFile.Designer.vb</LastGenOutput>
+    </Content>
+    <None Include="app.config" />
+    <None Include="Connected Services\BOS_WS_Integration\Amadeus.xsd">
+      <SubType>Designer</SubType>
+    </None>
+    <None Include="Connected Services\BOS_WS_Integration\WS_Integration.wsdl" />
+    <None Include="dsTravelFile.xsc">
+      <DependentUpon>dsTravelFile.xsd</DependentUpon>
+    </None>
+    <None Include="dsTravelFile.xss">
+      <DependentUpon>dsTravelFile.xsd</DependentUpon>
+    </None>
+    <None Include="dsTravelFile.xsx">
+      <DependentUpon>dsTravelFile.xsd</DependentUpon>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="My Project\" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Client.3.5">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1 Client Profile</ProductName>
+      <Install>false</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.3.5.SP1">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 3.5 SP1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+    <BootstrapperPackage Include="Microsoft.Windows.Installer.3.1">
+      <Visible>False</Visible>
+      <ProductName>Windows Installer 3.1</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadata Include="Connected Services\" />
+  </ItemGroup>
+  <ItemGroup>
+    <WCFMetadataStorage Include="Connected Services\BOS_WS_Integration\" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382e7d-132e-43ae-826a-d4462829a9fc}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AmadeusApi\AmadeusApi.vbproj">
+      <Project>{8d23888a-93bb-4e77-a896-595a7ed46a80}</Project>
+      <Name>AmadeusApi</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Customer\Customer.vbproj">
+      <Project>{2ba044a4-40f7-4eca-a04d-8402fbe35077}</Project>
+      <Name>Customer</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraElectronicBilling\IntegraElectronicBilling.csproj">
+      <Project>{fe154f8c-eacd-4a06-b653-c3c94cc7578e}</Project>
+      <Name>IntegraElectronicBilling</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraExceptions\IntegraExceptions.vbproj">
+      <Project>{c8adb045-8b9f-4511-8cd2-a98a988b29ce}</Project>
+      <Name>IntegraExceptions</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <PropertyGroup>
+    <PreBuildEvent />
+    <PostBuildEvent />
+  </PropertyGroup>
+</Project>

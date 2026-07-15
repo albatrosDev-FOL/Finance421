@@ -1,0 +1,110 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\Coins.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\Coins.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\LogAuditoria.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\LogAuditoria.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\Coins.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\Coins.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\Coins\obj\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\Coins.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\obj\x86\Debug\Coins.dll
+C:\Proyectos\INTEGRA\IntegraProyect\Coins\obj\x86\Debug\Coins.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\Coins.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\Coins.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\obj\x86\Debug\Coins.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\Coins\obj\x86\Debug\Coins.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\Coins.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\Coins.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\LogAuditoria.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\Coins\obj\x86\Debug\Coins.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\Coins\obj\x86\Debug\Coins.dll
+F:\Repositorio\Finance\IntegraProyect\Coins\obj\x86\Debug\Coins.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\Coins.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\Coins.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\LogAuditoria.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\LogAuditoria.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\Coins\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\Coins\obj\x86\Debug\Coins.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\Coins\obj\x86\Debug\Coins.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\Coins\obj\x86\Debug\Coins.vbproj.Up2Date
+F:\financesdocsupport\Finances42\Coins\obj\x86\Debug\Coins.dll
+F:\financesdocsupport\Finances42\Coins\obj\x86\Debug\Coins.pdb

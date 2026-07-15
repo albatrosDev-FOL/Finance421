@@ -1,0 +1,11 @@
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\Debug\Integra_Report.pdb
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\Debug\Integra_Report.xml
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\bin\Debug\stdole.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.dll
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.xml
+F:\Repositorio\Finance\IntegraProyect\Integra_Report\obj\Debug\Integra_Report.pdb

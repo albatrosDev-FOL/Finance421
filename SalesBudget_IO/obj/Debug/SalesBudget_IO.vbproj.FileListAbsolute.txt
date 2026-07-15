@@ -1,0 +1,5 @@
+F:\Repositorio\Finance\IntegraProyect\SalesBudget_IO\obj\Debug\SalesBudget_IO.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\SalesBudget_IO\obj\Debug\SalesBudget_IO.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\SalesBudget_IO\obj\Debug\SalesBudget_IO.SalesBudget_IO.frmSalesBudget.resources
+F:\Repositorio\Finance\IntegraProyect\SalesBudget_IO\obj\Debug\SalesBudget_IO.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\SalesBudget_IO\obj\Debug\SalesBudget_IO.vbproj.CoreCompileInputs.cache

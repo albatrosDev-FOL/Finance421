@@ -1,0 +1,548 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="12.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>
+    </ProductVersion>
+    <SchemaVersion>
+    </SchemaVersion>
+    <ProjectGuid>{3B844A62-B2F0-4BA2-A820-2EECEECCA2DE}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <RootNamespace>Accounting</RootNamespace>
+    <AssemblyName>Accounting</AssemblyName>
+    <FileAlignment>512</FileAlignment>
+    <MyType>Windows</MyType>
+    <TargetFrameworkVersion>v4.8</TargetFrameworkVersion>
+    <SccProjectName>
+    </SccProjectName>
+    <SccLocalPath>
+    </SccLocalPath>
+    <SccAuxPath>
+    </SccAuxPath>
+    <SccProvider>
+    </SccProvider>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <DefineDebug>true</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DocumentationFile>Accounting.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <DefineDebug>false</DefineDebug>
+    <DefineTrace>true</DefineTrace>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DocumentationFile>Accounting.xml</DocumentationFile>
+    <NoWarn>42016,41999,42017,42018,42019,42032,42036,42020,42021,42022</NoWarn>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionExplicit>On</OptionExplicit>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionCompare>Binary</OptionCompare>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionStrict>Off</OptionStrict>
+  </PropertyGroup>
+  <PropertyGroup>
+    <OptionInfer>On</OptionInfer>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x86'">
+    <PlatformTarget>x86</PlatformTarget>
+    <OutputPath>bin\x86\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Debug|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Debug\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)' == 'Release|x64'">
+    <PlatformTarget>x64</PlatformTarget>
+    <OutputPath>bin\x64\Release\</OutputPath>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.CrystalReports.Engine\13.0.2000.0__692fbea5521e1304\CrystalDecisions.CrystalReports.Engine.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.ReportSource\13.0.2000.0__692fbea5521e1304\CrystalDecisions.ReportSource.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Shared\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Shared.dll</HintPath>
+    </Reference>
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.3500.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\..\..\..\..\..\..\Windows\assembly\GAC_MSIL\CrystalDecisions.Windows.Forms\13.0.2000.0__692fbea5521e1304\CrystalDecisions.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+  </ItemGroup>
+  <ItemGroup>
+    <Import Include="Microsoft.VisualBasic" />
+    <Import Include="System" />
+    <Import Include="System.Collections" />
+    <Import Include="System.Collections.Generic" />
+    <Import Include="System.Data" />
+    <Import Include="System.Diagnostics" />
+    <Import Include="System.Linq" />
+    <Import Include="System.Xml.Linq" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Accounting\AInflacion\frmCalInflation.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\AlternatingBook\frmAlternatingBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Auxiliarbook\frmAuxiliarBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Balance\frmBalanceAndPyG.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\Cencosto\frmCenCosto.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Cencosto\frmPYGByCenCost.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Close\frmAccountClose.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Close\frmPeriodClose.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Close\frmYearClose.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ContAer\frmContAer.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\DiaryBook\frmDiaryBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\DiaryBook\rptDiaryBook.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Accounting\DiaryBook\rptDiaryBookD.vb">
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Accounting\DocumentReport\frmDocumentReport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmAgregarDevengados.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmAgregarDeduciones.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmBuscaEmployee.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmBuscaSupp.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmEmisionNomina.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmConfiguraciones.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmNovedadNomina.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmRegistroNomina.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\XmlPayroll.vb" />
+    <Compile Include="Accounting\FileDIAN\frmCodeDian.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\FileDIAN\frmGeneraDian.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\FileTxtCountable\FrmFileTxtCountable.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Greaterbook\frmGreaterBook.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Import\frmContabImport.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Interfaz\frmInterfazContable.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\IvaRetencion\frmListIvaRetencion.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmCambiaNITPay.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\FrmChangeThirdPay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmClonePay.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\ElectronicPayroll\frmEmpleado.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Movement\frmCambiaNIT.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Movement\FrmChangeThird.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\Movement\frmClone.vb">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Accounting\Movement\frmMovement.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Numeracion\frmNumera.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\pyg\frmPyG.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\pyg\frmPyGComparativo.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\Retention\frmRetention.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Accounting\TravelAgency\frmTravelAgency.Designer.vb">
+      <DependentUpon>frmTravelAgency.vb</DependentUpon>
+    </Compile>
+    <Compile Include="Accounting\TravelAgency\frmTravelAgency.vb">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="My Project\AssemblyInfo.vb" />
+    <Compile Include="My Project\Application.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Application.myapp</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="My Project\Resources.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="My Project\Settings.Designer.vb">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Accounting\AInflacion\frmCalInflation.resx">
+      <DependentUpon>frmCalInflation.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\AlternatingBook\frmAlternatingBook.resx">
+      <DependentUpon>frmAlternatingBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Auxiliarbook\frmAuxiliarBook.resx">
+      <DependentUpon>frmAuxiliarBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Balance\frmBalanceAndPyG.resx">
+      <DependentUpon>frmBalanceAndPyG.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Cencosto\frmCenCosto.resx">
+      <DependentUpon>frmCenCosto.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Cencosto\frmPYGByCenCost.resx">
+      <DependentUpon>frmPYGByCenCost.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Close\frmAccountClose.resx">
+      <DependentUpon>frmAccountClose.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Close\frmPeriodClose.resx">
+      <DependentUpon>frmPeriodClose.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Close\frmYearClose.resx">
+      <DependentUpon>frmYearClose.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ContAer\frmContAer.resx">
+      <DependentUpon>frmContAer.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\DiaryBook\frmDiaryBook.resx">
+      <DependentUpon>frmDiaryBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\DocumentReport\frmDocumentReport.resx">
+      <DependentUpon>frmDocumentReport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmAgregarDevengados.resx">
+      <DependentUpon>frmAgregarDevengados.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmAgregarDeduciones.resx">
+      <DependentUpon>frmAgregarDeduciones.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmBuscaEmployee.resx">
+      <DependentUpon>frmBuscaEmployee.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmBuscaSupp.resx">
+      <DependentUpon>frmBuscaSupp.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmEmisionNomina.resx">
+      <DependentUpon>frmEmisionNomina.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmConfiguraciones.resx">
+      <DependentUpon>frmConfiguraciones.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmNovedadNomina.resx">
+      <DependentUpon>frmNovedadNomina.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmRegistroNomina.resx">
+      <DependentUpon>frmRegistroNomina.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\FileDIAN\frmCodeDian.resx">
+      <DependentUpon>frmCodeDian.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\FileDIAN\frmGeneraDian.resx">
+      <DependentUpon>frmGeneraDian.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\FileTxtCountable\FrmFileTxtCountable.resx">
+      <DependentUpon>FrmFileTxtCountable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Greaterbook\frmGreaterBook.resx">
+      <DependentUpon>frmGreaterBook.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Import\frmContabImport.resx">
+      <DependentUpon>frmContabImport.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Interfaz\frmInterfazContable.resx">
+      <DependentUpon>frmInterfazContable.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\IvaRetencion\frmListIvaRetencion.resx">
+      <DependentUpon>frmListIvaRetencion.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmCambiaNITPay.resx">
+      <DependentUpon>frmCambiaNITPay.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\FrmChangeThirdPay.resx">
+      <DependentUpon>FrmChangeThirdPay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmClonePay.resx">
+      <DependentUpon>frmClonePay.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\ElectronicPayroll\frmEmpleado.resx">
+      <DependentUpon>frmEmpleado.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Movement\frmCambiaNIT.resx">
+      <DependentUpon>frmCambiaNIT.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Movement\FrmChangeThird.resx">
+      <DependentUpon>FrmChangeThird.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Movement\frmClone.resx">
+      <DependentUpon>frmClone.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Movement\frmMovement.resx">
+      <DependentUpon>frmMovement.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Numeracion\frmNumera.resx">
+      <DependentUpon>frmNumera.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\pyg\frmPyG.resx">
+      <DependentUpon>frmPyG.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\pyg\frmPyGComparativo.resx">
+      <DependentUpon>frmPyGComparativo.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\Retention\frmRetention.resx">
+      <DependentUpon>frmRetention.vb</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Accounting\TravelAgency\frmTravelAgency.resx">
+      <DependentUpon>frmTravelAgency.vb</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="My Project\Resources.resx">
+      <Generator>VbMyResourcesResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.vb</LastGenOutput>
+      <CustomToolNamespace>My.Resources</CustomToolNamespace>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="My Project\Application.myapp">
+      <Generator>MyApplicationCodeGenerator</Generator>
+      <LastGenOutput>Application.Designer.vb</LastGenOutput>
+    </None>
+    <None Include="My Project\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <CustomToolNamespace>My</CustomToolNamespace>
+      <LastGenOutput>Settings.Designer.vb</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\AccountingDocuments\AccountingDocuments.vbproj">
+      <Project>{30382E7D-132E-43AE-826A-D4462829A9FC}</Project>
+      <Name>AccountingDocuments</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Accounts\Accounts.vbproj">
+      <Project>{A2C2D0D4-A24E-4E8C-AC13-F8CE91BCA0F3}</Project>
+      <Name>Accounts</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ActivitiesEconomics\ActivitiesEconomics.vbproj">
+      <Project>{49041cc0-93db-4847-8dba-bc1491357e6a}</Project>
+      <Name>ActivitiesEconomics</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\AlternatingCodes\AlternatingCodes.vbproj">
+      <Project>{45EF985C-2890-4331-B95E-B8B35466CF96}</Project>
+      <Name>AlternatingCodes</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BACKOFFICE\BackOffice.vbproj">
+      <Project>{104847ab-0bd5-41df-a4e2-43634173a8b5}</Project>
+      <Name>BackOffice</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BasicTables\BasicTables.vbproj">
+      <Project>{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}</Project>
+      <Name>BasicTables</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\BusinessUnit\BusinessUnit.vbproj">
+      <Project>{2873d17e-6321-4fec-b1db-4bf590193dbe}</Project>
+      <Name>BusinessUnit</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Cities\Cities.vbproj">
+      <Project>{73B01460-9901-4E46-BA35-D38BA301FE58}</Project>
+      <Name>Cities</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CostCenters\CostCenters.vbproj">
+      <Project>{4AB26963-0048-4863-810C-1E96B61969ED}</Project>
+      <Name>CostCenters</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableMovement\CountableMovement.vbproj">
+      <Project>{BC4309E8-7D37-4A56-A416-16399341E55B}</Project>
+      <Name>CountableMovement</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\CountableReports\CountableReports.vbproj">
+      <Project>{72D8FFAE-9F73-47B8-A145-8E3612287FDF}</Project>
+      <Name>CountableReports</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DatosArchivoTxt\DatosArchivoTxt.vbproj">
+      <Project>{F10F1E16-D31B-404A-8755-516395B21F89}</Project>
+      <Name>DatosArchivoTxt</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\DB_COMPONENT_V2\DB_Component_V2.vbproj">
+      <Project>{D4C2BBFA-A036-4AE1-8312-0A16000DEF15}</Project>
+      <Name>DB_Component_V2</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\FileDian\FileDian.vbproj">
+      <Project>{1F84879E-F51B-4AB1-BEFF-1EED76A1D11A}</Project>
+      <Name>FileDian</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ImportAccounting\ImportAccounting.vbproj">
+      <Project>{04F6BB40-30B8-4307-B225-3A286C944986}</Project>
+      <Name>ImportAccounting</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraMenuUserC\IntegraMenuUserC.csproj">
+      <Project>{38ED4E20-0216-4DB9-8943-176C2A82B2A4}</Project>
+      <Name>IntegraMenuUserC</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\IntegraServices\IntegraServices.csproj">
+      <Project>{1c38e399-eaf4-4826-bec5-6510af052eed}</Project>
+      <Name>IntegraServices</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Integra_Report\Integra_Report.vbproj">
+      <Project>{127DE481-879E-4206-9D60-E767D9C3FC04}</Project>
+      <Name>Integra_Report</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\LogAuditoria\LogAuditoria.vbproj">
+      <Project>{3FC9677C-15D2-4575-914E-411F07101AC6}</Project>
+      <Name>LogAuditoria</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Registries\Registries.vbproj">
+      <Project>{65415543-1015-4FC6-83E7-A73D4E4D2C26}</Project>
+      <Name>Registries</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ReportFormats\ReportFormats.vbproj">
+      <Project>{6F32DF5F-2E54-4556-A43B-9C0B558A5EAD}</Project>
+      <Name>ReportFormats</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Rol\Rol.vbproj">
+      <Project>{F82EC351-0315-417D-BD92-775F87AF9B46}</Project>
+      <Name>Rol</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\ThirdParties\ThirdParties.vbproj">
+      <Project>{E031525B-72C4-4023-873A-E16036CDA835}</Project>
+      <Name>ThirdParties</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Transactions\Transactions.vbproj">
+      <Project>{F22CA4B3-1FA0-4D18-A266-7D966A57784F}</Project>
+      <Name>Transactions</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\TravelAgencies\TravelAgencies.vbproj">
+      <Project>{FD5324DD-9B48-4B87-AD51-36D7661BE129}</Project>
+      <Name>TravelAgencies</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{94E38DFF-614B-4CBD-B67C-F211BB35CE8B}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.VisualBasic.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

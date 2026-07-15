@@ -1,0 +1,34 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+Tesoreria
+</name>
+</assembly>
+<members>
+<member name="M:Tesoreria.Tesoreria.NewDocumentSupport.GenerateCUFEV2(DB_Component_V2.DataBaseCompV2.clsDbOperation,System.Boolean,System.String@,System.Int32)">
+ <summary>
+ Genera el CUFE de una factura teniendo en cuneta una transaccion
+ </summary>
+ <param name="odb"></param>
+ <returns></returns>
+</member>
+<member name="M:Tesoreria.Tesoreria.NewDocumentSupport.establishConnection(IntegraServices.Mercado.SvcElectronicBilling@,System.Data.DataSet@)">
+ <summary>
+ Establece la conexion con el servicio para revisar su estado
+ </summary>
+ <param name="svcService"></param>
+ <param name="dsSupplier"></param>
+ <returns></returns>
+</member>
+<member name="M:Tesoreria.Tesoreria.NewDocumentSupport.DefineSupplierEB(System.Int32,System.Boolean,System.Data.DataSet,IntegraServices.Mercado.SvcElectronicBilling,DB_Component_V2.DataBaseCompV2.clsDbOperation)">
+ <summary>
+ Instacia el servicio del proveedor a utilizar
+ </summary>
+ <param name="documentId"></param>
+ <param name="invoice"></param>
+ <param name="dsSupplier"></param>
+ <param name="svcService"></param>
+</member>
+</members>
+</doc>

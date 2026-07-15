@@ -1,0 +1,106 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<Scripts>
+  <!--Glosario
+  DB="  " Identifica en que Base de datos se debe ejecutar (BOS - Backoffice, AUT - Autenticacion)
+  isObj=" " Identifica si es un objeto de Base de datos o es solo Query (0 - Query, 1 Objeto(Stored Procedure, Vistas, tablas,Funciones, Trigger, Indices, Constrains, etc)
+  fileName="" Identifica el nombre del archivo .sql
+  objType="" Identifica El tipo de Objeto si  isObj es 1( P-Para Stored Procedures
+                                                          U-Para Tablas
+                                                          V-Para Vistas
+                                                          D-Para DEFAULT CONSTRAINTS
+                                                          F- FOREIGN CONSTRAINTS
+                                                          FN- Funciones Escalares
+                                                          PK- Primary Key
+                                                          TR- TRIGER
+                                                          U- Tablas de la aplicacion
+                                                          UQ- Unique Constraints
+objName="" Identifica el nombre del Objeto en la BD(ejemplo sp_INS_FILE, VW_Filedetail, etc)-->
+  <!--backoffice Juan-->
+  <script DB="BOS" isObj="0" fileName="CodeSubproducto.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="TablaStateMail.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="TablaSendEmailInvoice.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="ParametersOnline.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="CustomerOnlineParameters.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="CreateCustomerOnline.sql" objType="P" objName="CreateCustomerOnline"></script>
+  <script DB="BOS" isObj="1" fileName="AD_ListExtras.sql" objType="P" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="SP_UpdateParametersSalesOnline.sql" objType="P" objName="SP_UpdateParametersSalesOnline"></script>
+  <script DB="BOS" isObj="1" fileName="SP_insParametersSalesOnline.sql" objType="P" objName="SP_insParametersSalesOnline"></script>
+  <script DB="BOS" isObj="1" fileName="sp_ListSubProducts.sql" objType="P" objName="sp_ListSubProducts"></script>
+  <script DB="BOS" isObj="1" fileName="sp_UpdateSubProduct.sql" objType="P" objName="sp_UpdateSubProduct"></script>
+  <script DB="BOS" isObj="1" fileName="sp_SaveSubProduct.sql" objType="P" objName="sp_SaveSubProduct"></script>
+  <script DB="BOS" isObj="1" fileName="sp_LoadSubProduct.sql" objType="P" objName="sp_LoadSubProduct"></script>
+  <script DB="BOS" isObj="1" fileName="sp_InsertSubProduct.sql" objType="P" objName="sp_InsertSubProduct"></script>
+  <script DB="BOS" isObj="1" fileName="AD_LoadParameterINVOICE.sql" objType="P" objName="AD_LoadParameterINVOICE"></script>
+  <script DB="BOS" isObj="1" fileName="AD_LoadGetDatosFactura.sql" objType="P" objName="AD_LoadGetDatosFactura"></script>
+  <script DB="BOS" isObj="1" fileName="AD_ListHotNal_Int.sql" objType="P" objName="AD_ListHotNal_Int"></script>
+  <script DB="BOS" isObj="1" fileName="AD_ListFee_Markup.sql" objType="P" objName="AD_ListFee_Markup"></script>
+  <script DB="BOS" isObj="1" fileName="AD_LIST_INVOICE.sql" objType="P" objName="AD_LIST_INVOICE"></script>
+  <script DB="BOS" isObj="1" fileName="AD_InsertEmailTrace.sql" objType="P" objName="AD_InsertEmailTrace"></script>
+  <!--backoffice Davito-->
+  <script DB="BOS" isObj="0" fileName="1_AgregaCampoCustomerOnlineCreated.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="2_NewOptionalIssues.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="3_IsOnlineOID.sql" objType="P" objName="isOnlineOID"></script>
+  <script DB="BOS" isObj="1" fileName="4_CreateOnlineUser.sql" objType="P" objName="CreateCustomerOnline"></script>
+  <script DB="BOS" isObj="1" fileName="5_OnlineAngencyConfigOK.sql" objType="P" objName="OnlineAngencyConfigOK"></script>
+  <script DB="BOS" isObj="1" fileName="6_GeneraFacturaOnline.sql" objType="P" objName="GeneraFacturaOnline"></script>
+  <script DB="BOS" isObj="1" fileName="7_SP_INS_COUNT_MOV_FROMINVOICE.sql" objType="P" objName="SP_INS_COUNT_MOV_FROMINVOICE"></script>
+  <script DB="BOS" isObj="1" fileName="8_sp_ValidarTktFacturadoBill.sql" objType="P" objName="sp_ValidarTktFacturadoBill"></script>
+ 
+  <script DB="BOS" isObj="1" fileName="CargueAutomaticoCombosToExcel.sql" objType="P" objName="GetCargueAutomaticoCombos"></script>
+  <script DB="BOS" isObj="1" fileName="CargueAutomaticoTercerosQuery.sql" objType="P" objName="CargaAutomaticaTerceros"></script>
+  <script DB="BOS" isObj="1" fileName="CargueAutomaticoSaldosQuery.sql" objType="P" objName="CargaAutomaticaSaldos"></script>
+  <script DB="BOS" isObj="1" fileName="203_Doc_InsertLogRemarksDocumentador.sql" objType="P" objName="InsertLogRemarksDocumentador"></script>
+  <!--backoffice Arci-->
+  <script DB="BOS" isObj="0" fileName="Aud_TransactionType.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="CustomerGroup.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="CustomerOnlineParameters.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="EconomicActivities.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="IdentitySubProductTypes.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="IdentityZones.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="OfficeIDOnline.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="OfficeId-SignOnline.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="ParametersOnline.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="0" fileName="SignOnline.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="SP_DeleteOfficeID.sql" objType="P" objName="SP_DeleteOfficeID"></script>
+  <script DB="BOS" isObj="1" fileName="SP_DeleteSign.sql" objType="P" objName="SP_DeleteSign"></script>
+  <script DB="BOS" isObj="1" fileName="SP_InsOfficeID.sql" objType="P" objName="SP_InsOfficeID"></script>
+  <script DB="BOS" isObj="1" fileName="SP_InsOfficeIDSign.sql" objType="P" objName="SP_InsOfficeIDSign"></script>
+  <script DB="BOS" isObj="1" fileName="SP_insParametersSalesOnline.sql" objType="P" objName="SP_insParametersSalesOnline"></script>
+  <script DB="BOS" isObj="1" fileName="SP_InsSign.sql" objType="P" objName="SP_InsSign"></script>
+  <script DB="BOS" isObj="1" fileName="sp_LoadCustomerParametersOnline.sql" objType="P" objName="sp_LoadCustomerParametersOnline"></script>
+  <script DB="BOS" isObj="1" fileName="sp_LoadCustomerTypeOnline.sql" objType="P" objName="sp_LoadCustomerTypeOnline"></script>
+  <script DB="BOS" isObj="1" fileName="SP_LoadOfficeID.sql" objType="P" objName="SP_LoadOfficeID"></script>
+  <script DB="BOS" isObj="1" fileName="SP_LoadOfficeIDSign.sql" objType="P" objName="SP_LoadOfficeIDSign"></script>
+  <script DB="BOS" isObj="1" fileName="sp_LoadParametersDefault.sql" objType="P" objName="sp_LoadParametersDefault"></script>
+  <script DB="BOS" isObj="1" fileName="sp_LoadParametersOnline.sql" objType="P" objName="sp_LoadParametersOnline"></script>
+  <script DB="BOS" isObj="1" fileName="SP_loadTreasuryAccount.sql" objType="P" objName="SP_loadTreasuryAccount"></script>
+  <script DB="BOS" isObj="1" fileName="SP_UpdateParametersSalesOnline.sql" objType="P" objName="SP_UpdateParametersSalesOnline"></script>
+  <script DB="BOS" isObj="0" fileName="SubProductTypes1.sql" objType="" objName=""></script>
+  <!--backoffice Manu-->
+  <script DB="BOS" isObj="0" fileName="sp_DataQuality1.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="sp_DataQuality.sql" objType="P" objName="sp_DataQuality"></script>
+  <!--backoffice Omar-->
+  <script DB="BOS" isObj="1" fileName="sp_ListSubProducts.sql" objType="P" objName="sp_ListSubProducts"></script>
+  <!--backoffice Ronda 1-->
+  <script DB="BOS" isObj="1" fileName="Sp_FAListDocumentTypes.sql" objType="P" objName="Sp_FAListDocumentTypes"></script>
+  <script DB="BOS" isObj="1" fileName="SP_LoadRCOnline.sql" objType="P" objName="SP_LoadRCOnline"></script>
+  <script DB="BOS" isObj="0" fileName="AgregaCampoOID.sql" objType="" objName=""></script>
+  <script DB="BOS" isObj="1" fileName="AD_InsertFile.sql" objType="P" objName="AD_InsertFile"></script>
+  <script DB="BOS" isObj="1" fileName="SP_INS_FILE.sql" objType="P" objName="SP_INS_FILE"></script>
+  <script DB="BOS" isObj="1" fileName="SpP_LoadFATraces.sql" objType="P" objName="SpP_LoadFATraces"></script>
+  <script DB="BOS" isObj="1" fileName="sp_BalancePyG.sql" objType="P" objName="sp_BalancePyG"></script>
+  <script DB="BOS" isObj="1" fileName="sp_ReadInvoiceDetail.sql" objType="P" objName="sp_ReadInvoiceDetail"></script> 
+  <script DB="BOS" isObj="1" fileName="vw_FileDetailCreditPayment.sql" objType="V" objName="vw_FileDetailCreditPayment"></script> 
+  <script DB="BOS" isObj="1" fileName="VW_ListCustomer.sql" objType="V" objName="Vw_ListCustomer"></script> 
+  <script DB="BOS" isObj="1" fileName="sp_ExpoExcel.sql" objType="P" objName="sp_ExpoExcel"></script>-->
+  <script DB="BOS" isObj="1" fileName="sp_FileDetailTA.sql" objType="P" objName="sp_FileDetailTA"></script>
+  <script DB="BOS" isObj="1" fileName="sp_ListSubProductsOnline.sql" objType="P" objName="sp_ListSubProductsOnline"></script>
+  <script DB="BOS" isObj="1" fileName="GetAccountNature.sql" objType="P" objName="GetAccountNature"></script>
+  
+  <!--Autenticacion Davito-->
+  <script DB="AUT" isObj="1" fileName="Aut_ApplicationLogFSTTRK.sql" objType="P" objName="Aut_ApplicationLogFastTrack"></script>
+  <script DB="AUT" isObj="0" fileName="menu.sql" objType="" objName=""></script>
+  <!--Autenticacion Omar-->
+  <script DB="AUT" isObj="1" fileName="sp_LoadIfShowsThirdpartiesLoad.sql" objType="P" objName="sp_LoadIfShowsThirdpartiesLoad"></script>
+  <script DB="AUT" isObj="0" fileName="Create_user_Code_User.sql" objType="" objName=""></script>
+</Scripts>

@@ -1,0 +1,206 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\financesdocsupport\\Finances42\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}|Administration\\Administration.vbproj|f:\\financesdocsupport\\finances42\\administration\\administration\\basictable\\basictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}|Administration\\Administration.vbproj|solutionrelative:administration\\administration\\basictable\\basictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}|BasicTables\\BasicTables.vbproj|f:\\financesdocsupport\\finances42\\basictables\\classes\\clsbasictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{88BFDA5F-28F9-412A-ACB4-55F0F2B3EBFC}|BasicTables\\BasicTables.vbproj|solutionrelative:basictables\\classes\\clsbasictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}|Administration\\Administration.vbproj|f:\\financesdocsupport\\finances42\\administration\\administration\\basictable\\basictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form",
+      "RelativeMoniker": "D:0:0:{CD295D67-7BEB-4DB7-9F03-33D2723AB6DC}|Administration\\Administration.vbproj|solutionrelative:administration\\administration\\basictable\\basictable.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|f:\\financesdocsupport\\finances42\\integramenu\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|solutionrelative:integramenu\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|f:\\financesdocsupport\\finances42\\integramenu\\tree.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|solutionrelative:integramenu\\tree.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D9A19A9E-13B2-4EB1-9737-6A4FE4D26C66}|Notes\\Notes.vbproj|f:\\financesdocsupport\\finances42\\notes\\notes\\frmnotes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{D9A19A9E-13B2-4EB1-9737-6A4FE4D26C66}|Notes\\Notes.vbproj|solutionrelative:notes\\notes\\frmnotes.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|F:\\financesdocsupport\\Finances42\\integramenu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CBE733E3-E524-4799-B0C8-8823D0995A7C}|IntegraMenu\\IntegraMenu.csproj|solutionrelative:integramenu\\app.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FC478CB8-EC47-44C3-A947-95DC52533131}|Billing_TM\\Billing_IO.vbproj|F:\\financesdocsupport\\Finances42\\billing_tm\\billing\\frmbillreference.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FC478CB8-EC47-44C3-A947-95DC52533131}|Billing_TM\\Billing_IO.vbproj|solutionrelative:billing_tm\\billing\\frmbillreference.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AE28B3-95F8-489C-9539-5A4E0506B27E}|Billing\\Billing.vbproj|F:\\financesdocsupport\\Finances42\\billing\\clsfile.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{B2AE28B3-95F8-489C-9539-5A4E0506B27E}|Billing\\Billing.vbproj|solutionrelative:billing\\clsfile.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B2AE28B3-95F8-489C-9539-5A4E0506B27E}|Billing\\Billing.vbproj|F:\\financesdocsupport\\Finances42\\billing\\connected services\\bos_ws_integration\\amadeus.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B2AE28B3-95F8-489C-9539-5A4E0506B27E}|Billing\\Billing.vbproj|solutionrelative:billing\\connected services\\bos_ws_integration\\amadeus.xsd||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F0FDCE41-9CF9-4705-AF7A-0893E86B1DD4}|NewTreasury\\NewTreasury.vbproj|F:\\financesdocsupport\\Finances42\\newtreasury\\newtreasury\\frmdocumentosoporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{F0FDCE41-9CF9-4705-AF7A-0893E86B1DD4}|NewTreasury\\NewTreasury.vbproj|solutionrelative:newtreasury\\newtreasury\\frmdocumentosoporte.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "clsBasicTable.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\BasicTables\\Classes\\clsBasicTable.vb",
+              "RelativeDocumentMoniker": "BasicTables\\Classes\\clsBasicTable.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\BasicTables\\Classes\\clsBasicTable.vb",
+              "RelativeToolTip": "BasicTables\\Classes\\clsBasicTable.vb",
+              "ViewState": "AgIAAJMAAAAAAAAAAAAQwK4AAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-14T15:03:53.644Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BasicTable.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "RelativeDocumentMoniker": "Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "RelativeToolTip": "Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "ViewState": "AgIAABkBAAAAAAAAAAAAADEBAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-14T14:48:00.103Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BasicTable.vb [Dise\u00F1o]",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "RelativeDocumentMoniker": "Administration\\Administration\\BasicTable\\BasicTable.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Administration\\Administration\\BasicTable\\BasicTable.vb [Dise\u00F1o]",
+              "RelativeToolTip": "Administration\\Administration\\BasicTable\\BasicTable.vb [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-07-14T14:48:56.396Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "IntegraMenu\\MainWindow.xaml.cs",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\MainWindow.xaml.cs",
+              "RelativeToolTip": "IntegraMenu\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAGwGAAAAAAAAAAD4v4IGAAA7AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-14T14:47:52.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "tree.xml",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\tree.xml",
+              "RelativeDocumentMoniker": "IntegraMenu\\tree.xml",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\tree.xml",
+              "RelativeToolTip": "IntegraMenu\\tree.xml",
+              "ViewState": "AgIAACEAAAAAAAAAAAAawEAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-07-14T14:47:33.1Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "app.config",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\app.config",
+              "RelativeDocumentMoniker": "IntegraMenu\\app.config",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\IntegraMenu\\app.config",
+              "RelativeToolTip": "IntegraMenu\\app.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-07-01T02:00:44.342Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "frmNotes.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Notes\\Notes\\frmNotes.vb",
+              "RelativeDocumentMoniker": "Notes\\Notes\\frmNotes.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Notes\\Notes\\frmNotes.vb",
+              "RelativeToolTip": "Notes\\Notes\\frmNotes.vb",
+              "ViewState": "AgIAAKIaAAAAAAAAAAAIwK8aAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-25T17:44:13.171Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Amadeus.xsd",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Billing\\Connected Services\\BOS_WS_Integration\\Amadeus.xsd",
+              "RelativeDocumentMoniker": "Billing\\Connected Services\\BOS_WS_Integration\\Amadeus.xsd",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Billing\\Connected Services\\BOS_WS_Integration\\Amadeus.xsd",
+              "RelativeToolTip": "Billing\\Connected Services\\BOS_WS_Integration\\Amadeus.xsd",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAA8AAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003579|",
+              "WhenOpened": "2026-06-10T19:27:18.551Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "clsFile.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Billing\\clsFile.vb",
+              "RelativeDocumentMoniker": "Billing\\clsFile.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Billing\\clsFile.vb",
+              "RelativeToolTip": "Billing\\clsFile.vb",
+              "ViewState": "AgIAAEEEAAAAAAAAAAAUwE4EAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-10T19:22:19.684Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "frmDocumentoSoporte.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\NewTreasury\\NewTreasury\\frmDocumentoSoporte.vb",
+              "RelativeDocumentMoniker": "NewTreasury\\NewTreasury\\frmDocumentoSoporte.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\NewTreasury\\NewTreasury\\frmDocumentoSoporte.vb",
+              "RelativeToolTip": "NewTreasury\\NewTreasury\\frmDocumentoSoporte.vb",
+              "ViewState": "AgIAABwEAAAAAAAAAAAowCkEAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-09T16:24:18.12Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "frmBillReference.vb",
+              "DocumentMoniker": "F:\\financesdocsupport\\Finances42\\Billing_TM\\Billing\\frmBillReference.vb",
+              "RelativeDocumentMoniker": "Billing_TM\\Billing\\frmBillReference.vb",
+              "ToolTip": "F:\\financesdocsupport\\Finances42\\Billing_TM\\Billing\\frmBillReference.vb",
+              "RelativeToolTip": "Billing_TM\\Billing\\frmBillReference.vb",
+              "ViewState": "AgIAAJMEAAAAAAAAAAAEwKAEAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-09T15:23:52.722Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

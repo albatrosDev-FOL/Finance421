@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema id="dsFile" targetNamespace="http://tempuri.org/dsFile.xsd" xmlns:mstns="http://tempuri.org/dsFile.xsd" xmlns="http://tempuri.org/dsFile.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata" xmlns:msprop="urn:schemas-microsoft-com:xml-msprop" attributeFormDefault="qualified" elementFormDefault="qualified">
+  <xs:annotation>
+    <xs:appinfo source="urn:schemas-microsoft-com:xml-msdatasource">
+      <DataSource DefaultConnectionIndex="0" FunctionsComponentName="QueriesTableAdapter" Modifier="AutoLayout, AnsiClass, Class, Public" SchemaSerializationMode="IncludeSchema" xmlns="urn:schemas-microsoft-com:xml-msdatasource">
+        <Connections />
+        <Tables />
+        <Sources />
+      </DataSource>
+    </xs:appinfo>
+  </xs:annotation>
+  <xs:element name="dsFile" msdata:IsDataSet="true" msdata:Locale="en-US" msprop:Generator_DataSetName="dsFile" msprop:Generator_UserDSName="dsFile">
+    <xs:complexType>
+      <xs:choice minOccurs="0" maxOccurs="unbounded">
+        <xs:element name="File" msprop:Generator_TableClassName="FileDataTable" msprop:Generator_TableVarName="tableFile" msprop:Generator_RowChangedName="FileRowChanged" msprop:Generator_TablePropName="File" msprop:Generator_RowDeletingName="FileRowDeleting" msprop:Generator_RowChangingName="FileRowChanging" msprop:Generator_RowEvHandlerName="FileRowChangeEventHandler" msprop:Generator_RowDeletedName="FileRowDeleted" msprop:Generator_RowClassName="FileRow" msprop:Generator_UserTableName="File" msprop:Generator_RowEvArgName="FileRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="CreationDate" msprop:Generator_ColumnVarNameInTable="columnCreationDate" msprop:Generator_ColumnPropNameInRow="CreationDate" msprop:Generator_ColumnPropNameInTable="CreationDateColumn" msprop:Generator_UserColumnName="CreationDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="PNR" msprop:Generator_ColumnVarNameInTable="columnPNR" msprop:Generator_ColumnPropNameInRow="PNR" msprop:Generator_ColumnPropNameInTable="PNRColumn" msprop:Generator_UserColumnName="PNR" type="xs:string" minOccurs="0" />
+              <xs:element name="AgencyBranchId" msprop:Generator_ColumnVarNameInTable="columnAgencyBranchId" msprop:Generator_ColumnPropNameInRow="AgencyBranchId" msprop:Generator_ColumnPropNameInTable="AgencyBranchIdColumn" msprop:Generator_UserColumnName="AgencyBranchId" type="xs:int" minOccurs="0" />
+              <xs:element name="UserCode" msprop:Generator_ColumnVarNameInTable="columnUserCode" msprop:Generator_ColumnPropNameInRow="UserCode" msprop:Generator_ColumnPropNameInTable="UserCodeColumn" msprop:Generator_UserColumnName="UserCode" type="xs:string" minOccurs="0" />
+              <xs:element name="CustomerId" msprop:Generator_ColumnVarNameInTable="columnCustomerId" msprop:Generator_ColumnPropNameInRow="CustomerId" msprop:Generator_ColumnPropNameInTable="CustomerIdColumn" msprop:Generator_UserColumnName="CustomerId" type="xs:int" minOccurs="0" />
+              <xs:element name="FileStateId" msprop:Generator_ColumnVarNameInTable="columnFileStateId" msprop:Generator_ColumnPropNameInRow="FileStateId" msprop:Generator_ColumnPropNameInTable="FileStateIdColumn" msprop:Generator_UserColumnName="FileStateId" type="xs:int" minOccurs="0" />
+              <xs:element name="CoinIATACode" msprop:Generator_ColumnVarNameInTable="columnCoinIATACode" msprop:Generator_ColumnPropNameInRow="CoinIATACode" msprop:Generator_ColumnPropNameInTable="CoinIATACodeColumn" msprop:Generator_UserColumnName="CoinIATACode" type="xs:string" minOccurs="0" />
+              <xs:element name="IATACode" msprop:Generator_ColumnVarNameInTable="columnIATACode" msprop:Generator_ColumnPropNameInRow="IATACode" msprop:Generator_ColumnPropNameInTable="IATACodeColumn" msprop:Generator_UserColumnName="IATACode" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FileDetails" msprop:Generator_TableClassName="FileDetailsDataTable" msprop:Generator_TableVarName="tableFileDetails" msprop:Generator_RowChangedName="FileDetailsRowChanged" msprop:Generator_TablePropName="FileDetails" msprop:Generator_RowDeletingName="FileDetailsRowDeleting" msprop:Generator_RowChangingName="FileDetailsRowChanging" msprop:Generator_RowEvHandlerName="FileDetailsRowChangeEventHandler" msprop:Generator_RowDeletedName="FileDetailsRowDeleted" msprop:Generator_RowClassName="FileDetailsRow" msprop:Generator_UserTableName="FileDetails" msprop:Generator_RowEvArgName="FileDetailsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="ProductId" msprop:Generator_ColumnVarNameInTable="columnProductId" msprop:Generator_ColumnPropNameInRow="ProductId" msprop:Generator_ColumnPropNameInTable="ProductIdColumn" msprop:Generator_UserColumnName="ProductId" type="xs:int" />
+              <xs:element name="FareWithTaxes" msprop:Generator_ColumnVarNameInTable="columnFareWithTaxes" msprop:Generator_ColumnPropNameInRow="FareWithTaxes" msprop:Generator_ColumnPropNameInTable="FareWithTaxesColumn" msprop:Generator_UserColumnName="FareWithTaxes" type="xs:decimal" />
+              <xs:element name="Fare" msprop:Generator_ColumnVarNameInTable="columnFare" msprop:Generator_ColumnPropNameInRow="Fare" msprop:Generator_ColumnPropNameInTable="FareColumn" msprop:Generator_UserColumnName="Fare" type="xs:decimal" />
+              <xs:element name="AmadeusValidationValue" msprop:Generator_ColumnVarNameInTable="columnAmadeusValidationValue" msprop:Generator_ColumnPropNameInRow="AmadeusValidationValue" msprop:Generator_ColumnPropNameInTable="AmadeusValidationValueColumn" msprop:Generator_UserColumnName="AmadeusValidationValue" type="xs:string" minOccurs="0" />
+              <xs:element name="FileId" msprop:Generator_ColumnVarNameInTable="columnFileId" msprop:Generator_ColumnPropNameInRow="FileId" msprop:Generator_ColumnPropNameInTable="FileIdColumn" msprop:Generator_UserColumnName="FileId" type="xs:int" />
+              <xs:element name="TMR" msprop:Generator_ColumnVarNameInTable="columnTMR" msprop:Generator_ColumnPropNameInRow="TMR" msprop:Generator_ColumnPropNameInTable="TMRColumn" msprop:Generator_UserColumnName="TMR" type="xs:int" minOccurs="0" />
+              <xs:element name="PaxFirstName" msprop:Generator_ColumnVarNameInTable="columnPaxFirstName" msprop:Generator_ColumnPropNameInRow="PaxFirstName" msprop:Generator_ColumnPropNameInTable="PaxFirstNameColumn" msprop:Generator_UserColumnName="PaxFirstName" type="xs:string" minOccurs="0" />
+              <xs:element name="PaxLastName" msprop:Generator_ColumnVarNameInTable="columnPaxLastName" msprop:Generator_ColumnPropNameInRow="PaxLastName" msprop:Generator_ColumnPropNameInTable="PaxLastNameColumn" msprop:Generator_UserColumnName="PaxLastName" type="xs:string" minOccurs="0" />
+              <xs:element name="PaxType" msprop:Generator_ColumnVarNameInTable="columnPaxType" msprop:Generator_ColumnPropNameInRow="PaxType" msprop:Generator_ColumnPropNameInTable="PaxTypeColumn" msprop:Generator_UserColumnName="PaxType" type="xs:string" minOccurs="0" />
+              <xs:element name="CEmyId" msprop:Generator_ColumnVarNameInTable="columnCEmyId" msprop:Generator_ColumnPropNameInRow="CEmyId" msprop:Generator_ColumnPropNameInTable="CEmyIdColumn" msprop:Generator_UserColumnName="CEmyId" type="xs:int" minOccurs="0" />
+              <xs:element name="CReasonCodeId" msprop:Generator_ColumnVarNameInTable="columnCReasonCodeId" msprop:Generator_ColumnPropNameInRow="CReasonCodeId" msprop:Generator_ColumnPropNameInTable="CReasonCodeIdColumn" msprop:Generator_UserColumnName="CReasonCodeId" type="xs:int" minOccurs="0" />
+              <xs:element name="CCostCenterId" msprop:Generator_ColumnVarNameInTable="columnCCostCenterId" msprop:Generator_ColumnPropNameInRow="CCostCenterId" msprop:Generator_ColumnPropNameInTable="CCostCenterIdColumn" msprop:Generator_UserColumnName="CCostCenterId" type="xs:int" minOccurs="0" />
+              <xs:element name="ProductStateId" msprop:Generator_ColumnVarNameInTable="columnProductStateId" msprop:Generator_ColumnPropNameInRow="ProductStateId" msprop:Generator_ColumnPropNameInTable="ProductStateIdColumn" msprop:Generator_UserColumnName="ProductStateId" type="xs:int" />
+              <xs:element name="DestinationID" msprop:Generator_ColumnVarNameInTable="columnDestinationID" msprop:Generator_ColumnPropNameInRow="DestinationID" msprop:Generator_ColumnPropNameInTable="DestinationIDColumn" msprop:Generator_UserColumnName="DestinationID" type="xs:int" minOccurs="0" />
+              <xs:element name="SupplierId" msprop:Generator_ColumnVarNameInTable="columnSupplierId" msprop:Generator_ColumnPropNameInRow="SupplierId" msprop:Generator_ColumnPropNameInTable="SupplierIdColumn" msprop:Generator_UserColumnName="SupplierId" type="xs:int" />
+              <xs:element name="ReferenceValue" msprop:Generator_ColumnVarNameInTable="columnReferenceValue" msprop:Generator_ColumnPropNameInRow="ReferenceValue" msprop:Generator_ColumnPropNameInTable="ReferenceValueColumn" msprop:Generator_UserColumnName="ReferenceValue" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ReferenceDate" msprop:Generator_ColumnVarNameInTable="columnReferenceDate" msprop:Generator_ColumnPropNameInRow="ReferenceDate" msprop:Generator_ColumnPropNameInTable="ReferenceDateColumn" msprop:Generator_UserColumnName="ReferenceDate" type="xs:dateTime" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+              <xs:element name="PAYMENTMODIFIED" msprop:Generator_ColumnVarNameInTable="columnPAYMENTMODIFIED" msprop:Generator_ColumnPropNameInRow="PAYMENTMODIFIED" msprop:Generator_ColumnPropNameInTable="PAYMENTMODIFIEDColumn" msprop:Generator_UserColumnName="PAYMENTMODIFIED" type="xs:boolean" minOccurs="0" />
+              <xs:element name="ForeignFare" msprop:Generator_ColumnVarNameInTable="columnForeignFare" msprop:Generator_ColumnPropNameInRow="ForeignFare" msprop:Generator_ColumnPropNameInTable="ForeignFareColumn" msprop:Generator_UserColumnName="ForeignFare" type="xs:decimal" minOccurs="0" />
+              <xs:element name="ReferenceFareDIAN" msprop:Generator_ColumnVarNameInTable="columnReferenceFareDIAN" msprop:Generator_ColumnPropNameInRow="ReferenceFareDIAN" msprop:Generator_ColumnPropNameInTable="ReferenceFareDIANColumn" msprop:Generator_UserColumnName="ReferenceFareDIAN" type="xs:decimal" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="FileTaxes" msprop:Generator_TableClassName="FileTaxesDataTable" msprop:Generator_TableVarName="tableFileTaxes" msprop:Generator_RowChangedName="FileTaxesRowChanged" msprop:Generator_TablePropName="FileTaxes" msprop:Generator_RowDeletingName="FileTaxesRowDeleting" msprop:Generator_RowChangingName="FileTaxesRowChanging" msprop:Generator_RowEvHandlerName="FileTaxesRowChangeEventHandler" msprop:Generator_RowDeletedName="FileTaxesRowDeleted" msprop:Generator_RowClassName="FileTaxesRow" msprop:Generator_UserTableName="FileTaxes" msprop:Generator_RowEvArgName="FileTaxesRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="TaxId" msprop:Generator_ColumnVarNameInTable="columnTaxId" msprop:Generator_ColumnPropNameInRow="TaxId" msprop:Generator_ColumnPropNameInTable="TaxIdColumn" msprop:Generator_UserColumnName="TaxId" type="xs:int" minOccurs="0" />
+              <xs:element name="Value" msprop:Generator_ColumnVarNameInTable="columnValue" msprop:Generator_ColumnPropNameInRow="Value" msprop:Generator_ColumnPropNameInTable="ValueColumn" msprop:Generator_UserColumnName="Value" type="xs:decimal" minOccurs="0" />
+              <xs:element name="FileDetailsId" msprop:Generator_ColumnVarNameInTable="columnFileDetailsId" msprop:Generator_ColumnPropNameInRow="FileDetailsId" msprop:Generator_ColumnPropNameInTable="FileDetailsIdColumn" msprop:Generator_UserColumnName="FileDetailsId" type="xs:int" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Itinerary" msprop:Generator_TableClassName="ItineraryDataTable" msprop:Generator_TableVarName="tableItinerary" msprop:Generator_RowChangedName="ItineraryRowChanged" msprop:Generator_TablePropName="Itinerary" msprop:Generator_RowDeletingName="ItineraryRowDeleting" msprop:Generator_RowChangingName="ItineraryRowChanging" msprop:Generator_RowEvHandlerName="ItineraryRowChangeEventHandler" msprop:Generator_RowDeletedName="ItineraryRowDeleted" msprop:Generator_RowClassName="ItineraryRow" msprop:Generator_UserTableName="Itinerary" msprop:Generator_RowEvArgName="ItineraryRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="AirClassId" msprop:Generator_ColumnVarNameInTable="columnAirClassId" msprop:Generator_ColumnPropNameInRow="AirClassId" msprop:Generator_ColumnPropNameInTable="AirClassIdColumn" msprop:Generator_UserColumnName="AirClassId" type="xs:int" minOccurs="0" />
+              <xs:element name="DepartureDate" msprop:Generator_ColumnVarNameInTable="columnDepartureDate" msprop:Generator_ColumnPropNameInRow="DepartureDate" msprop:Generator_ColumnPropNameInTable="DepartureDateColumn" msprop:Generator_UserColumnName="DepartureDate" type="xs:dateTime" />
+              <xs:element name="ArrivalDate" msprop:Generator_ColumnVarNameInTable="columnArrivalDate" msprop:Generator_ColumnPropNameInRow="ArrivalDate" msprop:Generator_ColumnPropNameInTable="ArrivalDateColumn" msprop:Generator_UserColumnName="ArrivalDate" type="xs:dateTime" />
+              <xs:element name="FlightNumber" msprop:Generator_ColumnVarNameInTable="columnFlightNumber" msprop:Generator_ColumnPropNameInRow="FlightNumber" msprop:Generator_ColumnPropNameInTable="FlightNumberColumn" msprop:Generator_UserColumnName="FlightNumber" type="xs:string" />
+              <xs:element name="FiledetailId" msprop:Generator_ColumnVarNameInTable="columnFiledetailId" msprop:Generator_ColumnPropNameInRow="FiledetailId" msprop:Generator_ColumnPropNameInTable="FiledetailIdColumn" msprop:Generator_UserColumnName="FiledetailId" type="xs:int" />
+              <xs:element name="DepartureAirportIATACode" msprop:Generator_ColumnVarNameInTable="columnDepartureAirportIATACode" msprop:Generator_ColumnPropNameInRow="DepartureAirportIATACode" msprop:Generator_ColumnPropNameInTable="DepartureAirportIATACodeColumn" msprop:Generator_UserColumnName="DepartureAirportIATACode" type="xs:string" />
+              <xs:element name="ArrivalAirportIATACode" msprop:Generator_ColumnVarNameInTable="columnArrivalAirportIATACode" msprop:Generator_ColumnPropNameInRow="ArrivalAirportIATACode" msprop:Generator_ColumnPropNameInTable="ArrivalAirportIATACodeColumn" msprop:Generator_UserColumnName="ArrivalAirportIATACode" type="xs:string" />
+              <xs:element name="Refund" msprop:Generator_ColumnVarNameInTable="columnRefund" msprop:Generator_ColumnPropNameInRow="Refund" msprop:Generator_ColumnPropNameInTable="RefundColumn" msprop:Generator_UserColumnName="Refund" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Payments" msprop:Generator_TableClassName="PaymentsDataTable" msprop:Generator_TableVarName="tablePayments" msprop:Generator_RowChangedName="PaymentsRowChanged" msprop:Generator_TablePropName="Payments" msprop:Generator_RowDeletingName="PaymentsRowDeleting" msprop:Generator_RowChangingName="PaymentsRowChanging" msprop:Generator_RowEvHandlerName="PaymentsRowChangeEventHandler" msprop:Generator_RowDeletedName="PaymentsRowDeleted" msprop:Generator_RowClassName="PaymentsRow" msprop:Generator_UserTableName="Payments" msprop:Generator_RowEvArgName="PaymentsRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msdata:ReadOnly="true" msdata:AutoIncrement="true" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="FileDetailId" msprop:Generator_ColumnVarNameInTable="columnFileDetailId" msprop:Generator_ColumnPropNameInRow="FileDetailId" msprop:Generator_ColumnPropNameInTable="FileDetailIdColumn" msprop:Generator_UserColumnName="FileDetailId" type="xs:int" minOccurs="0" />
+              <xs:element name="PaymentMethodId" msprop:Generator_ColumnVarNameInTable="columnPaymentMethodId" msprop:Generator_ColumnPropNameInRow="PaymentMethodId" msprop:Generator_ColumnPropNameInTable="PaymentMethodIdColumn" msprop:Generator_UserColumnName="PaymentMethodId" type="xs:int" minOccurs="0" />
+              <xs:element name="Value" msprop:Generator_ColumnVarNameInTable="columnValue" msprop:Generator_ColumnPropNameInRow="Value" msprop:Generator_ColumnPropNameInTable="ValueColumn" msprop:Generator_UserColumnName="Value" type="xs:decimal" minOccurs="0" />
+              <xs:element name="PaymentCardId" msprop:Generator_ColumnVarNameInTable="columnPaymentCardId" msprop:Generator_ColumnPropNameInRow="PaymentCardId" msprop:Generator_ColumnPropNameInTable="PaymentCardIdColumn" msprop:Generator_UserColumnName="PaymentCardId" type="xs:int" minOccurs="0" />
+              <xs:element name="VoucherNumber" msprop:Generator_ColumnVarNameInTable="columnVoucherNumber" msprop:Generator_ColumnPropNameInRow="VoucherNumber" msprop:Generator_ColumnPropNameInTable="VoucherNumberColumn" msprop:Generator_UserColumnName="VoucherNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+              <xs:element name="authorization" msprop:Generator_ColumnVarNameInTable="columnauthorization" msprop:Generator_ColumnPropNameInRow="authorization" msprop:Generator_ColumnPropNameInTable="authorizationColumn" msprop:Generator_UserColumnName="authorization" type="xs:string" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Ticket" msprop:Generator_TableClassName="TicketDataTable" msprop:Generator_TableVarName="tableTicket" msprop:Generator_RowChangedName="TicketRowChanged" msprop:Generator_TablePropName="Ticket" msprop:Generator_RowDeletingName="TicketRowDeleting" msprop:Generator_RowChangingName="TicketRowChanging" msprop:Generator_RowEvHandlerName="TicketRowChangeEventHandler" msprop:Generator_RowDeletedName="TicketRowDeleted" msprop:Generator_RowClassName="TicketRow" msprop:Generator_UserTableName="Ticket" msprop:Generator_RowEvArgName="TicketRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="Id" msprop:Generator_ColumnVarNameInTable="columnId" msprop:Generator_ColumnPropNameInRow="Id" msprop:Generator_ColumnPropNameInTable="IdColumn" msprop:Generator_UserColumnName="Id" type="xs:int" />
+              <xs:element name="FileDetailId" msprop:Generator_ColumnVarNameInTable="columnFileDetailId" msprop:Generator_ColumnPropNameInRow="FileDetailId" msprop:Generator_ColumnPropNameInTable="FileDetailIdColumn" msprop:Generator_UserColumnName="FileDetailId" type="xs:int" />
+              <xs:element name="SupplierId" msprop:Generator_ColumnVarNameInTable="columnSupplierId" msprop:Generator_ColumnPropNameInRow="SupplierId" msprop:Generator_ColumnPropNameInTable="SupplierIdColumn" msprop:Generator_UserColumnName="SupplierId" type="xs:int" />
+              <xs:element name="SerieNumber" msprop:Generator_ColumnVarNameInTable="columnSerieNumber" msprop:Generator_ColumnPropNameInRow="SerieNumber" msprop:Generator_ColumnPropNameInTable="SerieNumberColumn" msprop:Generator_UserColumnName="SerieNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="TicketNumber" msprop:Generator_ColumnVarNameInTable="columnTicketNumber" msprop:Generator_ColumnPropNameInRow="TicketNumber" msprop:Generator_ColumnPropNameInTable="TicketNumberColumn" msprop:Generator_UserColumnName="TicketNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="IsConjunted" msprop:Generator_ColumnVarNameInTable="columnIsConjunted" msprop:Generator_ColumnPropNameInRow="IsConjunted" msprop:Generator_ColumnPropNameInTable="IsConjuntedColumn" msprop:Generator_UserColumnName="IsConjunted" type="xs:boolean" minOccurs="0" />
+              <xs:element name="IsChecked" msprop:Generator_ColumnVarNameInTable="columnIsChecked" msprop:Generator_ColumnPropNameInRow="IsChecked" msprop:Generator_ColumnPropNameInTable="IsCheckedColumn" msprop:Generator_UserColumnName="IsChecked" type="xs:boolean" minOccurs="0" />
+              <xs:element name="IsElectronic" msprop:Generator_ColumnVarNameInTable="columnIsElectronic" msprop:Generator_ColumnPropNameInRow="IsElectronic" msprop:Generator_ColumnPropNameInTable="IsElectronicColumn" msprop:Generator_UserColumnName="IsElectronic" type="xs:boolean" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+              <xs:element name="StockSpecialId" msprop:Generator_ColumnVarNameInTable="columnStockSpecialId" msprop:Generator_ColumnPropNameInRow="StockSpecialId" msprop:Generator_ColumnPropNameInTable="StockSpecialIdColumn" msprop:Generator_UserColumnName="StockSpecialId" type="xs:int" minOccurs="0" />
+              <xs:element name="IATACode" msprop:Generator_ColumnVarNameInTable="columnIATACode" msprop:Generator_ColumnPropNameInRow="IATACode" msprop:Generator_ColumnPropNameInTable="IATACodeColumn" msprop:Generator_UserColumnName="IATACode" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+        <xs:element name="Revi" msprop:Generator_TableClassName="ReviDataTable" msprop:Generator_TableVarName="tableRevi" msprop:Generator_RowChangedName="ReviRowChanged" msprop:Generator_TablePropName="Revi" msprop:Generator_RowDeletingName="ReviRowDeleting" msprop:Generator_RowChangingName="ReviRowChanging" msprop:Generator_RowEvHandlerName="ReviRowChangeEventHandler" msprop:Generator_RowDeletedName="ReviRowDeleted" msprop:Generator_RowClassName="ReviRow" msprop:Generator_UserTableName="Revi" msprop:Generator_RowEvArgName="ReviRowChangeEvent">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element name="FileDetailId" msprop:Generator_ColumnVarNameInTable="columnFileDetailId" msprop:Generator_ColumnPropNameInRow="FileDetailId" msprop:Generator_ColumnPropNameInTable="FileDetailIdColumn" msprop:Generator_UserColumnName="FileDetailId" type="xs:int" />
+              <xs:element name="TicketNumber" msprop:Generator_ColumnVarNameInTable="columnTicketNumber" msprop:Generator_ColumnPropNameInRow="TicketNumber" msprop:Generator_ColumnPropNameInTable="TicketNumberColumn" msprop:Generator_UserColumnName="TicketNumber" type="xs:string" minOccurs="0" />
+              <xs:element name="TicketValue" msprop:Generator_ColumnVarNameInTable="columnTicketValue" msprop:Generator_ColumnPropNameInRow="TicketValue" msprop:Generator_ColumnPropNameInTable="TicketValueColumn" msprop:Generator_UserColumnName="TicketValue" type="xs:decimal" minOccurs="0" />
+              <xs:element name="Element" msprop:Generator_ColumnVarNameInTable="columnElement" msprop:Generator_ColumnPropNameInRow="Element" msprop:Generator_ColumnPropNameInTable="ElementColumn" msprop:Generator_UserColumnName="Element" type="xs:int" minOccurs="0" />
+              <xs:element name="CouponNumber" msprop:Generator_ColumnVarNameInTable="columnCouponNumber" msprop:Generator_ColumnPropNameInRow="CouponNumber" msprop:Generator_ColumnPropNameInTable="CouponNumberColumn" msprop:Generator_UserColumnName="CouponNumber" type="xs:int" minOccurs="0" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:choice>
+    </xs:complexType>
+    <xs:unique name="dsFileKey1" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:File" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="dsFileKey2" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:FileDetails" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="dsFileKey3" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:FileTaxes" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="dsFileKey4" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Itinerary" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="dsFileKey5" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Payments" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+    <xs:unique name="dsFileKey6" msdata:PrimaryKey="true">
+      <xs:selector xpath=".//mstns:Ticket" />
+      <xs:field xpath="mstns:Id" />
+    </xs:unique>
+  </xs:element>
+</xs:schema>

@@ -1,0 +1,163 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.Cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.AssemblyReference.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerPortada.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerPortada.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\IntegraMenuUserC\bin\x86\Debug\IntegraMenuUserC.pdb
+F:\financesdocsupport\Finances42\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\IntegraMenuUserC\bin\x86\Debug\System.Data.DataSetExtensions.dll
+F:\financesdocsupport\Finances42\IntegraMenuUserC\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerPortada.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ucIntegraBase.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUF.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFReportView.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFR.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.ContainerUFO.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.frmConfig.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.IntegraForm.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscButtonIntegra.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscContainerUCR.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.Properties.Resources.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.uscIntegraBoton.resources
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.GenerateResource.cache
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraM.227CBA8B.Up2Date
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.dll
+F:\financesdocsupport\Finances42\IntegraMenuUserC\obj\x86\Debug\IntegraMenuUserC.pdb

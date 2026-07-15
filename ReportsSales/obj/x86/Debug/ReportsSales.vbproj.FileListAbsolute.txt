@@ -1,0 +1,89 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\ReportsSales.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\Integra_Base.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\QRCoder.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\UnityEngine.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.vbprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\ReportsSales.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.vbprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CopyComplete
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\ReportsSales\obj\x86\Debug\ReportsSales.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\QRCoder.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\UnityEngine.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CopyComplete
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.dll
+C:\Proyectos\INTEGRA\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\QRCoder.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\UnityEngine.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CopyComplete
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\QRCoder.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\UnityEngine.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CopyComplete
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.dll
+F:\Repositorio\Finance\IntegraProyect\ReportsSales\obj\x86\Debug\ReportsSales.pdb
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\ReportsSales.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\ReportsSales.pdb
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\DB_Component_V2.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\Integra_Base.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\QRCoder.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\IntegraGlobalVars.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\UnityEngine.dll
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\DB_Component_V2.pdb
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\Integra_Base.pdb
+F:\financesdocsupport\Finances42\ReportsSales\bin\x86\Debug\IntegraGlobalVars.pdb
+F:\financesdocsupport\Finances42\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\ReportsSales\obj\x86\Debug\ReportsSales.vbproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\ReportsSales\obj\x86\Debug\ReportsS.0F34BB9E.Up2Date
+F:\financesdocsupport\Finances42\ReportsSales\obj\x86\Debug\ReportsSales.dll
+F:\financesdocsupport\Finances42\ReportsSales\obj\x86\Debug\ReportsSales.pdb

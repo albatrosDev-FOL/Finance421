@@ -1,0 +1,106 @@
+﻿<?xml version="1.0"?>
+<doc>
+<assembly>
+<name>
+PUser
+</name>
+</assembly>
+<members>
+<member name="T:PUser.My.Resources.Resources">
+<summary>
+  Clase de recurso fuertemente tipado, para buscar cadenas traducidas, etc.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.ResourceManager">
+<summary>
+  Devuelve la instancia de ResourceManager almacenada en caché utilizada por esta clase.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.Culture">
+<summary>
+  Reemplaza la propiedad CurrentUICulture del subproceso actual para todas las
+  búsquedas de recursos mediante esta clase de recurso fuertemente tipado.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.Albatross_Verde">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.imagen_lili_3">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.PoweredbyAmadeusWhite1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.PoweredbyAmadeusWhite11">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="P:PUser.My.Resources.Resources.welcome1">
+<summary>
+  Busca un recurso adaptado de tipo System.Drawing.Bitmap.
+</summary>
+</member>
+<member name="M:PUser.clsAgency.GetAgency">
+ <summary>
+ Descripción:  Consulta el OfficeID y Nit de la agencia
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.GetDateSupport(System.Boolean@,System.Boolean@,System.Boolean@)">
+ <summary>
+ Descripción:  Valida la fecha de soporte contra los días de validación. Si el campo Fud no es null o "" indica que ya se envio correo
+ </summary>
+ <param name="sentmail">Indica si se debe enviar mensaje al comercial</param>
+ <param name="viewmessaje">Indica si se debe mostrar mensaje al usuario de Finance</param>
+ <param name="generate">Indica si permite generar facturas</param>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.GetDateLimit(System.Boolean@)">
+ <summary>
+ Descripción:  Valida la fecha de bloqueo contra la fecha actual.  Si el campo Fb no el null o "" no envia más correos
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.ValidWebService">
+ <summary>
+ Descripción:  Esta función valida si ya se actualizaron en Finance los campos fechas de validación
+ </summary>
+ <returns></returns>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.UpdateDateS">
+ <summary>
+ Descripción: Esta función actualiza el campo Fud que indica que ya se valido la fecha de soporte y se envio correo
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.UpdateDateB">
+ <summary>
+ Descripción:  Esta función actuliza el campo Fb que indica que ya se valido la fecha de bloqueo y ya se envio correo
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.UpdateDateM">
+ <summary>
+ Descripción: Esta función actualiza el campo Fud que indica que ya se valido la fecha de soporte y se envio correo
+ </summary>
+ <remarks></remarks>
+</member>
+<member name="M:PUser.clsAgency.UpdateDateN">
+ <summary>
+ Descripción: Actualiza a null AITM
+ </summary>
+ <remarks></remarks>
+</member>
+</members>
+</doc>

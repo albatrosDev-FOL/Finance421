@@ -1,0 +1,8 @@
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.vbproj.AssemblyReference.cache
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.Commision.frmComisionVenta.resources
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.Commision.frmComisionVentaOne.resources
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.Commision.FrmRptCommison.resources
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.Commision.FrmRptCommisonOne.resources
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.Resources.resources
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.vbproj.GenerateResource.cache
+F:\Repositorio\Finance\IntegraProyect\Commision\obj\Debug\Commision.vbproj.CoreCompileInputs.cache

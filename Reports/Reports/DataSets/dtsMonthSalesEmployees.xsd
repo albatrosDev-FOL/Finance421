@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dtsMonthSalesEmployees" targetNamespace="http://tempuri.org/dtsMonthSalesEmployees.xsd"
+	elementFormDefault="qualified" attributeFormDefault="qualified" xmlns="http://tempuri.org/dtsMonthSalesEmployees.xsd"
+	xmlns:mstns="http://tempuri.org/dtsMonthSalesEmployees.xsd" xmlns:xs="http://www.w3.org/2001/XMLSchema"
+	xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dtsMonthSalesEmployees" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="dtsMonthSalesEmployees">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="InoviceMonth" type="xs:int" minOccurs="0" />
+							<xs:element name="EmpSalesManId" type="xs:int" minOccurs="0" />
+							<xs:element name="EmployeeName" type="xs:string" minOccurs="0" />
+							<xs:element name="SubProductTypeId" type="xs:int" minOccurs="0" />
+							<xs:element name="SubProductTypeDescription" type="xs:string" minOccurs="0" />
+							<xs:element name="CoinIATACode" type="xs:string" />
+							<xs:element name="Enero" type="xs:int" minOccurs="0" />
+							<xs:element name="EneroFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Febrero" type="xs:int" minOccurs="0" />
+							<xs:element name="FebreroFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Marzo" type="xs:int" minOccurs="0" />
+							<xs:element name="MarzoFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Abril" type="xs:int" minOccurs="0" />
+							<xs:element name="AbrilFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Mayo" type="xs:int" minOccurs="0" />
+							<xs:element name="MayoFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Junio" type="xs:int" minOccurs="0" />
+							<xs:element name="JunioFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Julio" type="xs:int" minOccurs="0" />
+							<xs:element name="JulioFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Agosto" type="xs:int" minOccurs="0" />
+							<xs:element name="AgostoFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Septiembre" type="xs:int" minOccurs="0" />
+							<xs:element name="SeptiembreFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Octubre" type="xs:int" minOccurs="0" />
+							<xs:element name="OctubreFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Noviembre" type="xs:int" minOccurs="0" />
+							<xs:element name="NoviembreFare" type="xs:decimal" minOccurs="0" />
+							<xs:element name="Diciembre" type="xs:int" minOccurs="0" />
+							<xs:element name="DiciembreFare" type="xs:decimal" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

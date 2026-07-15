@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<xs:schema id="dsIvaRetencion" targetNamespace="http://tempuri.org/dsIvaRetencion.xsd" elementFormDefault="qualified"
+	attributeFormDefault="qualified" xmlns="http://tempuri.org/dsIvaRetencion.xsd" xmlns:mstns="http://tempuri.org/dsIvaRetencion.xsd"
+	xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+	<xs:element name="dsIvaRetencion" msdata:IsDataSet="true">
+		<xs:complexType>
+			<xs:choice maxOccurs="unbounded">
+				<xs:element name="Detallado">
+					<xs:complexType>
+						<xs:sequence>
+							<xs:element name="Account" type="xs:string" minOccurs="0" />
+							<xs:element name="cuenta" type="xs:string" minOccurs="0" />
+							<xs:element name="nit" type="xs:string" minOccurs="0" />
+							<xs:element name="nombre" type="xs:string" minOccurs="0" />
+							<xs:element name="fecha" type="xs:date" minOccurs="0" />
+							<xs:element name="comprobante" type="xs:string" minOccurs="0" />
+							<xs:element name="documento" type="xs:string" minOccurs="0" />
+							<xs:element name="tipoDocumento" type="xs:string" minOccurs="0" />
+							<xs:element name="concepto" type="xs:string" minOccurs="0" />
+							<xs:element name="debito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="credito" type="xs:decimal" minOccurs="0" />
+							<xs:element name="base" type="xs:decimal" minOccurs="0" />
+							<xs:element name="inicial" type="xs:string" minOccurs="0" />
+							<xs:element name="final" type="xs:string" minOccurs="0" />
+							<xs:element name="compania" type="xs:string" minOccurs="0" />
+						</xs:sequence>
+					</xs:complexType>
+				</xs:element>
+			</xs:choice>
+		</xs:complexType>
+	</xs:element>
+</xs:schema>

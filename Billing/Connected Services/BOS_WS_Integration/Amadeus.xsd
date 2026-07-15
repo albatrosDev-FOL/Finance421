@@ -1,0 +1,528 @@
+<?xml version="1.0" encoding="utf-8"?>
+<xs:schema xmlns:tns="http://tempuri.org/" elementFormDefault="qualified" targetNamespace="http://tempuri.org/" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+  <xs:element name="AuthenticateRetrievePNR">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="offciceid_aut" type="xs:string" />
+        <xs:element minOccurs="0" maxOccurs="1" name="officeid_retrieve" type="xs:string" />
+        <xs:element minOccurs="0" maxOccurs="1" name="password" type="xs:string" />
+        <xs:element minOccurs="0" maxOccurs="1" name="recordlocator" type="xs:string" />
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:element name="AuthenticateRetrievePNRResponse">
+    <xs:complexType>
+      <xs:sequence>
+        <xs:element minOccurs="0" maxOccurs="1" name="AuthenticateRetrievePNRResult">
+          <xs:complexType>
+            <xs:sequence>
+              <xs:element minOccurs="1" maxOccurs="1" name="DateCreation" type="xs:dateTime" />
+              <xs:element minOccurs="0" maxOccurs="1" name="RecordLocator" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="OfficeIDTicketing" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="BookingAgentSign" type="xs:string" />
+              <xs:element minOccurs="1" maxOccurs="1" name="PNRCreationDate" type="xs:dateTime" />
+              <xs:element minOccurs="1" maxOccurs="1" name="PNRChangeDate" type="xs:dateTime" />
+              <xs:element minOccurs="0" maxOccurs="1" name="EmmisionAgentSign" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="OfficeIDBooking" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="GDS" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="COINIataCode" type="xs:string" />
+              <xs:element minOccurs="0" maxOccurs="1" name="Country" type="xs:string" />
+              <xs:element minOccurs="1" maxOccurs="1" name="TRM" type="xs:int" />
+              <xs:element minOccurs="1" maxOccurs="1" name="SalesType" type="xs:int" />
+              <xs:element minOccurs="1" maxOccurs="1" name="Destination" type="xs:int" />
+              <xs:element minOccurs="1" maxOccurs="1" name="TravelAgencyBranchid" type="xs:int" />
+              <xs:element minOccurs="0" maxOccurs="1" name="Employees">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element minOccurs="0" maxOccurs="1" name="SalesMan">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element minOccurs="1" maxOccurs="1" name="IdentificationType" type="xs:int" />
+                          <xs:element minOccurs="1" maxOccurs="1" name="IdentificationNumber" type="xs:double" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element minOccurs="0" maxOccurs="1" name="Agent">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element minOccurs="1" maxOccurs="1" name="IdentificationType" type="xs:int" />
+                          <xs:element minOccurs="1" maxOccurs="1" name="IdentificationNumber" type="xs:double" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element minOccurs="0" maxOccurs="1" name="Customer">
+                <xs:complexType>
+                  <xs:sequence>
+                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="FirstName" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="LastName" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="Phone" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="EmailMain" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="EmailAltern" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="CustomerElectronicInvoiceType" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="Adress" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="Mobile" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="City" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="TaxPayerType" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="EconomicActivity" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="CustomerType" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="CorporateData">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element minOccurs="0" maxOccurs="1" name="ServiceOrder" />
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                    <xs:element minOccurs="0" maxOccurs="1" name="Zone" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="CustomerCode" type="xs:string" />
+                    <xs:element minOccurs="0" maxOccurs="1" name="CustomerEmployees">
+                      <xs:complexType>
+                        <xs:sequence>
+                          <xs:element minOccurs="0" maxOccurs="1" name="SalesMan">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" type="xs:string" />
+                                <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" type="xs:string" />
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                          <xs:element minOccurs="0" maxOccurs="1" name="Agent">
+                            <xs:complexType>
+                              <xs:sequence>
+                                <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" type="xs:string" />
+                                <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" type="xs:string" />
+                              </xs:sequence>
+                            </xs:complexType>
+                          </xs:element>
+                        </xs:sequence>
+                      </xs:complexType>
+                    </xs:element>
+                  </xs:sequence>
+                </xs:complexType>
+              </xs:element>
+              <xs:element minOccurs="0" maxOccurs="1" name="Passengers" type="tns:ArrayOfRecordPassenger" />
+              <xs:element minOccurs="0" maxOccurs="1" name="ErrorMessage" type="xs:string" />
+            </xs:sequence>
+          </xs:complexType>
+        </xs:element>
+      </xs:sequence>
+    </xs:complexType>
+  </xs:element>
+  <xs:complexType name="ArrayOfRecordPassenger">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Passenger">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="NameElements">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="FirstName" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="LastName" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="PaxType" type="xs:string" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="DocumentId" type="xs:int" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="Passport" type="xs:int" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="Phone1" type="xs:int" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="Adress1" type="xs:string" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="Tickets" type="tns:ArrayOfRecordPassengerTicket" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Hotels">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="Vouchers">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element minOccurs="0" maxOccurs="1" name="Voucher">
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element minOccurs="0" maxOccurs="1" name="Hotel">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SupplierName" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Acronym" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IATACode" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SubproductCode" type="xs:string" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="VoucherElement">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IssueDate" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IssueTime" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="VoucherNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="AdultsNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="ChildrenNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Observations" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Localizator" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Accomodation" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Feeding" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="InitialDate" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="FinalDate" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="FareElements">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Fare">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Currency" type="xs:string" />
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Payments" type="tns:ArrayOfRecordPassengerHotelsVouchersVoucherFareElementsPayment" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Taxes">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Tax">
+                                            <xs:complexType>
+                                              <xs:sequence>
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Code" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Base" type="xs:string" />
+                                              </xs:sequence>
+                                            </xs:complexType>
+                                          </xs:element>
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                            </xs:sequence>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="Cars">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="Vouchers">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element minOccurs="0" maxOccurs="1" name="Voucher">
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element minOccurs="0" maxOccurs="1" name="Car">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SupplierName" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Acronym" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IATACode" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SubproductCode" type="xs:string" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="VoucherElement">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IssueDate" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IssueTime" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="VoucherNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="AdultsNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="ChildrenNumber" type="xs:string" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Observations" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Localizator" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="InitialDate" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="FinalDate" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="FareElements">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Fare">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Currency" type="xs:string" />
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Payments" type="tns:ArrayOfRecordPassengerCarsVouchersVoucherFareElementsPayment" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Taxes">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Tax">
+                                            <xs:complexType>
+                                              <xs:sequence>
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Code" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Base" type="xs:string" />
+                                              </xs:sequence>
+                                            </xs:complexType>
+                                          </xs:element>
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                            </xs:sequence>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="Others">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="Vouchers">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element minOccurs="0" maxOccurs="1" name="Voucher">
+                          <xs:complexType>
+                            <xs:sequence>
+                              <xs:element minOccurs="0" maxOccurs="1" name="Other">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SupplierName" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Acronym" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationType" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IdentificationNumber" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="IATACode" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="SubproductCode" type="xs:string" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="VoucherElement">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="VoucherNumber" type="xs:string" />
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                              <xs:element minOccurs="0" maxOccurs="1" name="FareElements">
+                                <xs:complexType>
+                                  <xs:sequence>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Fare">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Currency" type="xs:string" />
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Payments" type="tns:ArrayOfRecordPassengerOthersVouchersVoucherFareElementsPayment" />
+                                    <xs:element minOccurs="0" maxOccurs="1" name="Taxes">
+                                      <xs:complexType>
+                                        <xs:sequence>
+                                          <xs:element minOccurs="0" maxOccurs="1" name="Tax">
+                                            <xs:complexType>
+                                              <xs:sequence>
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Code" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+                                                <xs:element minOccurs="0" maxOccurs="1" name="Base" type="xs:string" />
+                                              </xs:sequence>
+                                            </xs:complexType>
+                                          </xs:element>
+                                        </xs:sequence>
+                                      </xs:complexType>
+                                    </xs:element>
+                                  </xs:sequence>
+                                </xs:complexType>
+                              </xs:element>
+                            </xs:sequence>
+                          </xs:complexType>
+                        </xs:element>
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="RemarksElements" type="tns:ArrayOfRecordPassengerRemark" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerTicket">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Ticket">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="TicketElement">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="IssueDate" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="IssueTime" type="xs:string" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="SerieNumber" type="xs:int" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="TicketNumber" type="xs:int" />
+                  <xs:element minOccurs="1" maxOccurs="1" name="IsConjunted" type="xs:boolean" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="SubproductCode" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="TktConjunted" type="xs:string" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="FlightSegments" type="tns:ArrayOfRecordPassengerTicketFlightSegment" />
+            <xs:element minOccurs="0" maxOccurs="1" name="CorporateData">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="CostCenter" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="ReasonCode" type="xs:string" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="EmployeeID" type="xs:string" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+            <xs:element minOccurs="0" maxOccurs="1" name="FareElements">
+              <xs:complexType>
+                <xs:sequence>
+                  <xs:element minOccurs="0" maxOccurs="1" name="Fare">
+                    <xs:complexType>
+                      <xs:sequence>
+                        <xs:element minOccurs="0" maxOccurs="1" name="Currency" type="xs:string" />
+                        <xs:element minOccurs="1" maxOccurs="1" name="Amount" type="xs:decimal" />
+                      </xs:sequence>
+                    </xs:complexType>
+                  </xs:element>
+                  <xs:element minOccurs="0" maxOccurs="1" name="Payments" type="tns:ArrayOfRecordPassengerTicketFareElementsPayment" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="Taxes" type="tns:ArrayOfRecordPassengerTicketFareElementsTax" />
+                  <xs:element minOccurs="0" maxOccurs="1" name="CheckedTickets" type="tns:ArrayOfRecordPassengerTicketFareElementsCheckedTicket" />
+                </xs:sequence>
+              </xs:complexType>
+            </xs:element>
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerTicketFlightSegment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="FlightSegment">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="FlightNumber" type="xs:string" />
+            <xs:element minOccurs="1" maxOccurs="1" name="DepartureDateTime" type="xs:dateTime" />
+            <xs:element minOccurs="1" maxOccurs="1" name="ArrivalDateTime" type="xs:dateTime" />
+            <xs:element minOccurs="0" maxOccurs="1" name="ClassCode" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="DepartureAirport" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="ArrivalAirport" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="OperatingAirline" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="ValidatingCarrier" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerTicketFareElementsPayment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Payment">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="PaymentMethod" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Franchise" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="CreditCardNumber" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Authorization" type="xs:string" />
+            <xs:element minOccurs="1" maxOccurs="1" name="Amount" type="xs:decimal" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Voucher" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerTicketFareElementsTax">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Tax">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="Code" type="xs:string" />
+            <xs:element minOccurs="1" maxOccurs="1" name="Amount" type="xs:decimal" />
+            <xs:element minOccurs="1" maxOccurs="1" name="Base" type="xs:decimal" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerTicketFareElementsCheckedTicket">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="CheckedTicket">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="1" maxOccurs="1" name="SerieNumber" type="xs:int" />
+            <xs:element minOccurs="1" maxOccurs="1" name="TicketNumber" type="xs:int" />
+            <xs:element minOccurs="1" maxOccurs="1" name="TicketValue" type="xs:decimal" />
+            <xs:element minOccurs="1" maxOccurs="1" name="CouponNumber" type="xs:int" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerHotelsVouchersVoucherFareElementsPayment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Payment">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="PaymentMethod" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Franchise" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="CreditCardNumber" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Authorization" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerCarsVouchersVoucherFareElementsPayment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Payment">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="PaymentMethod" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Franchise" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="CreditCardNumber" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Authorization" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerOthersVouchersVoucherFareElementsPayment">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Payment">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="PaymentMethod" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Franchise" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="CreditCardNumber" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Authorization" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Amount" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+  <xs:complexType name="ArrayOfRecordPassengerRemark">
+    <xs:sequence>
+      <xs:element minOccurs="0" maxOccurs="unbounded" name="Remark">
+        <xs:complexType>
+          <xs:sequence>
+            <xs:element minOccurs="0" maxOccurs="1" name="Id" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Type" type="xs:string" />
+            <xs:element minOccurs="0" maxOccurs="1" name="Raw" type="xs:string" />
+          </xs:sequence>
+        </xs:complexType>
+      </xs:element>
+    </xs:sequence>
+  </xs:complexType>
+</xs:schema>

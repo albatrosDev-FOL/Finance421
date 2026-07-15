@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://colcomercio.com.co/services/accounting/feactualizardocelect" name="FEActualizarDocElect" targetNamespace="http://colcomercio.com.co/services/accounting/feactualizardocelect" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:documentation>
+    <wsdl:appinfo source="WMQI_APPINFO">
+      <MRWSDLAppInfo imported="true">
+        <generatedXSD location="FEActualizarDocElect_InlineSchema1.xsd" />
+        <binding hasEncoding="false" imported="true" name="WS_FEACTUALIZARDOCELECTBinding" originalBindingStyle="document" />
+      </MRWSDLAppInfo>
+    </wsdl:appinfo>
+  </wsdl:documentation>
+  <wsdl:types>
+    <xsd:schema xmlns:ibmSchExtn="http://www.ibm.com/schema/extensions" targetNamespace="http://colcomercio.com.co/services/accounting/feactualizardocelect">
+      <xsd:include schemaLocation="http://10.181.0.10:7800/Accounting/Services/FEActualizarDocElect?xsd=xsd0" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="WS_FEACTUALIZARDOCELECTRequestMsg">
+    <wsdl:part name="WS_FEACTUALIZARDOCELECTParámetros" element="tns:WS_FEACTUALIZARDOCELECT" />
+  </wsdl:message>
+  <wsdl:message name="WS_FEACTUALIZARDOCELECTResponseMsg">
+    <wsdl:part name="WS_FEACTUALIZARDOCELECTResult" element="tns:WS_FEACTUALIZARDOCELECTResponse" />
+  </wsdl:message>
+  <wsdl:portType name="FEActualizarDocElectPortType">
+    <wsdl:operation name="WS_FEACTUALIZARDOCELECT">
+      <wsdl:input name="WS_FEACTUALIZARDOCELECTRequest" message="tns:WS_FEACTUALIZARDOCELECTRequestMsg" />
+      <wsdl:output name="WS_FEACTUALIZARDOCELECTResponse" message="tns:WS_FEACTUALIZARDOCELECTResponseMsg" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WS_FEACTUALIZARDOCELECTBinding" type="tns:FEActualizarDocElectPortType">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="WS_FEACTUALIZARDOCELECT">
+      <soap:operation soapAction="WS_FEACTUALIZARDOCELECT.V1" />
+      <wsdl:input name="WS_FEACTUALIZARDOCELECTRequest">
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output name="WS_FEACTUALIZARDOCELECTResponse">
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WS_FEACTUALIZARDOCELECTService">
+    <wsdl:port name="WS_FEACTUALIZARDOCELECTPort" binding="tns:WS_FEACTUALIZARDOCELECTBinding">
+      <soap:address location="http://10.181.0.10:7800/Accounting/Services/FEActualizarDocElect" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

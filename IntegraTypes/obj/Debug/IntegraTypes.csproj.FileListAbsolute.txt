@@ -1,0 +1,34 @@
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\bin\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\bin\Debug\IntegraTypes.pdb
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.csprojResolveAssemblyReference.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.dll
+C:\D\Integra 4.1.1 (Fix AZ)\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\bin\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.csprojAssemblyReference.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.dll
+C:\Proyectos\Codigo Fuente\Codigo Fuente\Integra 4.1.1\Integra 4.1.1\aitm-integra\Integra\IntegraTypes\obj\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.pdb
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.csprojAssemblyReference.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.dll
+C:\Proyectos\INTEGRA\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.pdb
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.dll
+D:\REPOSITORY\FINANCE\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraTypes\bin\Debug\IntegraTypes.pdb
+F:\Repositorio\Finance\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+F:\Repositorio\Finance\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.dll
+F:\Repositorio\Finance\IntegraProyect\IntegraTypes\obj\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\IntegraTypes\bin\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\IntegraTypes\bin\Debug\IntegraTypes.pdb
+F:\financesdocsupport\Finances42\IntegraTypes\obj\Debug\IntegraTypes.csproj.AssemblyReference.cache
+F:\financesdocsupport\Finances42\IntegraTypes\obj\Debug\IntegraTypes.csproj.CoreCompileInputs.cache
+F:\financesdocsupport\Finances42\IntegraTypes\obj\Debug\IntegraTypes.dll
+F:\financesdocsupport\Finances42\IntegraTypes\obj\Debug\IntegraTypes.pdb
